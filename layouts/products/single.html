@@ -1,21 +1,23 @@
 {{ define "main" }}
 
 {{ with .Params.banner }}
-<section class="section product-page animated-gradient-bg {{ with .background_class }}{{ . }} {{ end }}" style="position: relative; z-index: 1;">
-  <div class="container" style="position: relative; z-index: 3;">
+<section class="section product-page position-relative overflow-hidden text-white py-6" style="background: oklch(11% 0.008 240);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at 75% 25%, rgba(10,168,167,0.2) 0%, rgba(0,0,0,0) 70%); pointer-events: none;"></div>
+  <div class="container position-relative" style="z-index: 2;">
     <div class="row align-items-center justify-content-center">
-      <div class="col-lg-5 col-md-10 mb-5 mb-lg-0">
-        <div class="pe-0 pe-lg-5 text-center text-lg-start">
-          <h1 class="section-title h2 text-white">{{ .title | markdownify }}</h1>
-          <p class="mb-5 text-white-50" style="font-size:1.05rem;">{{ .content | markdownify }}</p>
-          {{ if .button.enable }}{{ with .button }}
-          {{ $external := or (hasPrefix .link "http://") (hasPrefix .link "https://") }}
-          <a href="{{ if $external }}{{ .link | safeURL }}{{ else }}{{ .link | relLangURL }}{{ end }}" title="{{ .label }}" class="btn btn-primary"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
-          {{ end }}{{ end }}
-        </div>
+      <div class="col-lg-6 mb-5 mb-lg-0 text-center text-lg-start">
+        <span class="text-primary fw-bold text-uppercase mb-2 d-block" style="font-size: .75rem; letter-spacing: .15em; color: #5eead4 !important;">DataFortress Product</span>
+        <h1 class="display-5 fw-bold mb-4 text-white" style="font-family: 'Fraunces', serif; letter-spacing: -0.02em;">{{ .title | markdownify }}</h1>
+        <p class="mb-5 text-white-50 lead" style="font-size: 1.1rem; line-height: 1.6;">{{ .content | markdownify }}</p>
+        {{ if .button.enable }}{{ with .button }}
+        {{ $external := or (hasPrefix .link "http://") (hasPrefix .link "https://") }}
+        <a href="{{ if $external }}{{ .link | safeURL }}{{ else }}{{ .link | relLangURL }}{{ end }}" title="{{ .label }}" class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-lg" style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;"{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+        {{ end }}{{ end }}
       </div>
-      <div class="col-lg-7 text-center">
-        {{ partial "image" (dict "Src" .image "Alt" .Title "Class" "rounded-2 shadow") }}
+      <div class="col-lg-6 text-center">
+        <div class="p-3 rounded-3 shadow-lg" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(12px);">
+          {{ partial "image" (dict "Src" .image "Alt" .Title "Class" "img-fluid rounded-2") }}
+        </div>
       </div>
     </div>
   </div>
@@ -23,25 +25,26 @@
 {{ end }}
 
 {{ with .Params.about_this_product }}
-<section class="section product-page {{ with .background_class }}{{ . }} {{ end }}" style="background:#ffffff;">
+<section class="section py-6 bg-light">
   <div class="container">
     <div class="row">
-      <div class="col-xl-7 mb-4 text-center mx-auto">
-        <h2 class="section-title h3" style="color:#222;">{{ .title | markdownify }}</h2>
-        <div class="content mb-5" style="color:#333;">
+      <div class="col-xl-8 mb-5 text-center mx-auto">
+        <span class="text-primary fw-bold text-uppercase mb-2 d-block" style="font-size: .75rem; letter-spacing: .15em;">Product Architecture</span>
+        <h2 class="section-title h3 fw-bold mb-3" style="font-family: 'Fraunces', serif; color: #111;">{{ .title | markdownify }}</h2>
+        <div class="content text-muted" style="font-size: 1.05rem; line-height: 1.7;">
           {{ .content | markdownify }}
         </div>
       </div>
     </div>
-    <div class="row gy-6 g-5">
+    <div class="row gy-4 g-4">
       {{ range .features }}
       <div class="col-lg-6">
-        <div class="px-5 px-lg-6 py-5 rounded-3 product-feature-card" style="background:#f7f9fa; border:1px solid #eef1f3;">
-          <div class="display-3 mb-3">
-            <i class="{{ .icon }} text-primary"></i>
+        <div class="p-5 rounded-3 h-100 bg-white shadow-sm border position-relative overflow-hidden" style="border-top: 4px solid #0aa8a7 !important;">
+          <div class="mb-4 d-inline-block p-3 rounded-2" style="background: rgba(10,168,167,0.1); color: #0aa8a7; font-size: 1.8rem;">
+            <i class="{{ .icon }}"></i>
           </div>
-          <h2 class="h4 mb-2" style="color:#222;">{{ .title | markdownify }}</h2>
-          <div class="content" style="color:#333;">{{ .content | markdownify }}</div>
+          <h3 class="h4 mb-3 fw-bold" style="color: #111; font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h3>
+          <div class="content text-muted" style="line-height: 1.6;">{{ .content | markdownify }}</div>
         </div>
       </div>
       {{ end }}
@@ -51,11 +54,11 @@
 {{ end }}
 
 {{ if .Content }}
-<section class="section product-page" style="background:#ffffff;">
+<section class="section py-6 bg-white">
   <div class="container">
     <div class="row justify-content-center">
-      <div class="col-lg-9">
-        <div class="content product-content border-top pt-5">
+      <div class="col-lg-8">
+        <div class="content product-content border-top pt-5" style="font-size: 1.1rem; line-height: 1.75; color: #222;">
           {{ .Content }}
         </div>
       </div>
@@ -65,38 +68,69 @@
 {{ end }}
 
 <style>
-.product-content { color: #222; }
-.product-content h1, .product-content h2, .product-content h3,
-.product-content h4, .product-content h5, .product-content h6 {
-  color: #0aa8a7;
-  margin-top: 2rem;
+.product-content h1, .product-content h2, .product-content h3, .product-content h4 {
+  color: #111;
+  font-family: 'Fraunces', serif;
+  margin-top: 2.5rem;
   margin-bottom: 1rem;
 }
-.product-content h2 { font-size: 1.6rem; }
-.product-content h3 { font-size: 1.3rem; }
-.product-content p, .product-content li { color: #333; line-height: 1.65; }
-.product-content a { color: #0aa8a7; }
-.product-content strong { color: #111; }
-.product-content hr { border-color: #e5e7eb; }
-.product-content img { max-width: 100%; height: auto; border-radius: .5rem; margin: 1.5rem 0; }
-.product-content ul, .product-content ol { padding-left: 1.4rem; }
+.product-content h2 { font-size: 1.75rem; border-bottom: 2px solid #0aa8a7; padding-bottom: 0.4rem; }
+.product-content h3 { font-size: 1.35rem; color: #0aa8a7; }
+.product-content p { margin-bottom: 1.4rem; }
+.product-content ul, .product-content ol { padding-left: 1.5rem; margin-bottom: 1.5rem; }
+.product-content li { margin-bottom: 0.5rem; }
+.product-content blockquote {
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-left: 4px solid #0aa8a7;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+  color: #333;
+  font-style: italic;
+}
+.product-content code {
+  background: #f1f5f9;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+  color: #0aa8a7;
+}
+.product-content pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-family: 'JetBrains Mono', monospace;
+  margin: 1.5rem 0;
+}
+.product-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
 </style>
 
 <!-- CTA -->
-<section class="section animated-gradient-bg">
-  <div class="container">
+<section class="section py-6 text-white position-relative overflow-hidden" style="background: oklch(11% 0.008 240);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, rgba(10,168,167,0.2) 0%, rgba(0,0,0,0) 70%); pointer-events: none;"></div>
+  <div class="container position-relative" style="z-index: 2;">
     <div class="row align-items-center justify-content-center text-center">
-      <div class="col-md-8">
-        <h2 class="section-title text-white mb-3">Interested in this product?</h2>
-        <p class="mb-4 text-white-50">Book a free 1-hour conversation — we'll figure out fit fast.</p>
-        <button type="button" class="btn btn-primary" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a free intro call</button>
+      <div class="col-lg-8">
+        <h2 class="section-title text-white fw-bold mb-3 display-5" style="font-family: 'Fraunces', serif;">Interested in this product?</h2>
+        <p class="mb-4 text-white-50 lead" style="line-height: 1.6;">Book a free 1-hour conversation — we'll figure out fit and implementation roadmap fast.</p>
+        <button type="button" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;">
+          <i class="fas fa-calendar-alt me-2"></i> Book a Free Intro Call
+        </button>
       </div>
     </div>
   </div>
 </section>
 
 <script type="text/javascript">
-(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ar);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
 Cal("init", "30min", {origin:"https://app.cal.com"});
 Cal.ns["30min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
 </script>

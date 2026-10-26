@@ -1,0 +1,143 @@
+{{ define "main" }}
+
+<!-- Blog Article Hero Header -->
+<section class="section position-relative overflow-hidden text-white py-6" style="background: oklch(11% 0.008 240);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at 50% 30%, rgba(10,168,167,0.18) 0%, rgba(0,0,0,0) 70%); pointer-events: none;"></div>
+  <div class="container position-relative" style="z-index: 2;">
+    <div class="row justify-content-center">
+      <div class="col-lg-9 text-center">
+        <div class="mb-3 d-inline-flex align-items-center gap-2">
+          <span class="badge px-3 py-2" style="background: rgba(10,168,167,0.2); color: #5eead4; font-weight: 700; font-size: .75rem; letter-spacing: .08em; border: 1px solid rgba(10,168,167,0.4);">
+            <i class="far fa-calendar-alt me-1"></i> {{ time.Format ":date_long" .PublishDate }}
+          </span>
+          <span class="badge px-3 py-2" style="background: rgba(255,255,255,0.08); color: #fff; font-weight: 600; font-size: .75rem; letter-spacing: .06em;">
+            <i class="far fa-clock me-1"></i> {{ .ReadingTime }} min read
+          </span>
+        </div>
+        <h1 class="display-4 fw-bold mb-4 text-white" style="font-family: 'Fraunces', serif; letter-spacing: -0.02em; line-height: 1.2;">{{ .Title | markdownify }}</h1>
+
+        {{ with site.GetPage (string .Params.Author | urlize | lower) }}
+        <div class="d-flex justify-content-center align-items-center mt-4">
+          {{ if .Params.image }}
+          {{ partial "image" (dict "Src" .Params.image "Alt" .Title "Class" "rounded-circle me-3" "Command" "Fill" "Size" "45x45") }}
+          {{ else }}
+          <i class="far fa-user-circle fs-3 me-2 text-primary"></i>
+          {{ end }}
+          <div class="text-start">
+            <div class="fw-bold text-white" style="font-size: .95rem;">{{ if .Title }}{{ .Title }}{{ else }}Justin Güse{{ end }}</div>
+            <div class="text-white-50" style="font-size: .8rem;">Enterprise Infrastructure Architect</div>
+          </div>
+        </div>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Article Body -->
+<section class="section py-6 bg-white">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+
+        {{ if .Params.image }}
+        <div class="mb-5 rounded-3 overflow-hidden shadow-sm border">
+          {{ partial "image" (dict "Src" .Params.image "Alt" .Title "Class" "w-100") }}
+        </div>
+        {{ end }}
+
+        <div class="content blog-article-body" style="color: #222; font-size: 1.12rem; line-height: 1.8;">
+          {{ .Content }}
+        </div>
+
+        <hr class="my-6">
+
+        <!-- Author Bio Box -->
+        {{ with site.GetPage (string .Params.Author | urlize | lower) }}
+        <div class="p-4 p-md-5 rounded-3 bg-light border d-flex flex-column flex-sm-row align-items-center gap-4 my-5">
+          <div style="min-width: 90px;">
+            {{ if .Params.image }}
+            {{ partial "image" (dict "Src" .Params.image "Alt" .Title "Class" "rounded-circle shadow-sm" "Command" "Fill" "Size" "90x90") }}
+            {{ else }}
+            <i class="far fa-user-circle text-primary" style="font-size: 84px;"></i>
+            {{ end }}
+          </div>
+          <div>
+            <h4 class="h5 mb-1 fw-bold" style="color: #111;">{{ .Title }}</h4>
+            <p class="text-muted small mb-3">{{ .Content | truncate 140 }}</p>
+            <a href="{{ .RelPermalink }}" class="btn btn-outline-primary btn-sm fw-bold">View Author Profile →</a>
+          </div>
+        </div>
+        {{ end }}
+
+        <!-- Bottom Consultation Box -->
+        <div class="p-5 rounded-3 text-white position-relative overflow-hidden mt-5" style="background: oklch(14% 0.01 240); border: 1px solid rgba(10,168,167,0.3);">
+          <div style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: rgba(10,168,167,0.15); border-radius: 50%; pointer-events: none;"></div>
+          <h3 class="h4 text-white fw-bold mb-3" style="font-family: 'Fraunces', serif;">Need Expert Infrastructure Guidance?</h3>
+          <p class="text-white-50 mb-4" style="font-size: 1.05rem;">
+            In 60 minutes I'll surface €100K+ in compliance risk, cloud waste, or scaling headroom — or I walk.
+          </p>
+          <button type="button" class="btn btn-primary btn-lg px-4 py-3 fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;">
+            <i class="fas fa-bolt me-2"></i> Book Free Architecture Review
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.blog-article-body h1, .blog-article-body h2, .blog-article-body h3, .blog-article-body h4 {
+  color: #111;
+  font-family: 'Fraunces', serif;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+.blog-article-body h2 { font-size: 1.75rem; border-bottom: 2px solid #0aa8a7; padding-bottom: 0.4rem; }
+.blog-article-body h3 { font-size: 1.35rem; color: #0aa8a7; }
+.blog-article-body p { margin-bottom: 1.4rem; }
+.blog-article-body ul, .blog-article-body ol { padding-left: 1.5rem; margin-bottom: 1.5rem; }
+.blog-article-body li { margin-bottom: 0.5rem; }
+.blog-article-body blockquote {
+  padding: 1.5rem;
+  background: #f8fafc;
+  border-left: 4px solid #0aa8a7;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+  color: #333;
+  font-style: italic;
+}
+.blog-article-body code {
+  background: #f1f5f9;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+  color: #0aa8a7;
+}
+.blog-article-body pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-family: 'JetBrains Mono', monospace;
+  margin: 1.5rem 0;
+}
+.blog-article-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin: 1.5rem 0;
+}
+</style>
+
+<!-- Cal.com embed script -->
+<script type="text/javascript">
+(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "30min", {origin:"https://app.cal.com"});
+Cal.ns["30min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
+</script>
+
+{{ end }}

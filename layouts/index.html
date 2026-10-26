@@ -1,52 +1,70 @@
 {{ define "main" }}
 
-<!-- banner -->
+<!-- Hero Banner with Interactive Three.js 3D Data Fortress Constellation -->
 {{ with .Params.banner }}
-<section class="banner animated-gradient-bg" style="position: relative; z-index: 1;">
-  <div class="container" style="position: relative; z-index: 3;">
-    <div class="row">
-      <div class="col-lg-10 mx-auto text-center">
+<section class="banner position-relative overflow-hidden" style="background: oklch(11% 0.008 240); min-height: 92vh; display: flex; align-items: center; padding: 6rem 0 4rem; color: #fff;">
+  <!-- Three.js 3D WebGL Canvas Background -->
+  <canvas id="hero-3d-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; opacity: 0.85;"></canvas>
 
-        <!-- trusted-by mini strip (above the fold) -->
-        <div class="mb-4" style="opacity:.95;">
-          <div style="font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:rgba(255,255,255,.7); margin-bottom:.6rem;">Trusted by</div>
-          <div class="d-flex flex-wrap justify-content-center align-items-center" style="gap:1.4rem; color:#fff; font-weight:700; font-size:.92rem; opacity:.92;">
-            <span>VW</span><span>·</span><span>BMW</span><span>·</span><span>Porsche</span><span>·</span><span>HPE</span><span>·</span><span>Atruvia (120+ banks)</span>
-          </div>
+  <!-- Ambient Glow Gradients -->
+  <div style="position: absolute; top: -20%; right: -10%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(10,168,167,0.18) 0%, rgba(0,0,0,0) 70%); z-index: 2; pointer-events: none; border-radius: 50%;"></div>
+  <div style="position: absolute; bottom: -10%; left: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(168,120,31,0.12) 0%, rgba(0,0,0,0) 70%); z-index: 2; pointer-events: none; border-radius: 50%;"></div>
+
+  <div class="container position-relative" style="z-index: 3;">
+    <div class="row align-items-center">
+      <div class="col-lg-11 mx-auto text-center">
+
+        <!-- Trusted Badge -->
+        <div class="mb-4 d-inline-block px-3 py-1 rounded-pill" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); backdrop-filter: blur(12px);">
+          <span style="font-size:.72rem; letter-spacing:.15em; text-transform:uppercase; color:rgba(255,255,255,0.8); font-weight: 700;">Trusted Enterprise Engineering</span>
+          <span class="mx-2 text-primary">·</span>
+          <span style="font-size:.82rem; color:#fff; font-weight:600;">VW, BMW, Porsche, HPE, Atruvia (120+ Banks)</span>
         </div>
 
-        <h1 class="mb-4 pb-2 text-white">{{ .title | markdownify }}</h1>
-        <p class="mb-4 text-white-50" style="font-size:1.1rem; max-width:780px; margin-left:auto; margin-right:auto;">{{ .content | markdownify }}</p>
+        <!-- Main Headline -->
+        <h1 class="mb-4 display-4 text-white fw-bold" style="letter-spacing: -0.03em; line-height: 1.15; font-family: 'Fraunces', serif, system-ui;">
+          Uncompromising Engineering for <span style="background: linear-gradient(135deg, #0aa8a7, #5eead4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Mission-Critical Systems</span>
+        </h1>
 
-        <!-- specificity offer -->
-        <p class="mb-4 text-white" style="font-weight:600; font-size:1.02rem; max-width:780px; margin-left:auto; margin-right:auto;">
-          In 60 minutes I'll find €100K+ in compliance risk, cloud waste, or scaling headroom — or I walk.
+        <!-- Subtitle -->
+        <p class="mb-4 text-white-50 lead mx-auto" style="font-size: 1.15rem; max-width: 820px; line-height: 1.6;">
+          {{ .content | markdownify }}
         </p>
 
-        <!-- hero proof-numbers -->
-        <div class="row justify-content-center text-white mb-4 g-2" style="max-width:780px; margin-left:auto; margin-right:auto;">
-          <div class="col-4">
-            <div style="font-size:1.6rem; font-weight:800; line-height:1;">120+</div>
-            <div style="font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; opacity:.85;">German banks served<br>(Atruvia network)</div>
-          </div>
-          <div class="col-4" style="border-left:1px solid rgba(255,255,255,.25); border-right:1px solid rgba(255,255,255,.25);">
-            <div style="font-size:1.6rem; font-weight:800; line-height:1;">100 PB+</div>
-            <div style="font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; opacity:.85;">Replicated for VW / BMW / HPE</div>
-          </div>
-          <div class="col-4">
-            <div style="font-size:1.6rem; font-weight:800; line-height:1;">5+</div>
-            <div style="font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; opacity:.85;">Core OSS contributions</div>
-          </div>
+        <!-- Specificity Offer / Guarantee -->
+        <div class="mb-5 p-3 rounded-3 mx-auto" style="max-width: 780px; background: rgba(10,168,167,0.08); border: 1px solid rgba(10,168,167,0.3); backdrop-filter: blur(8px);">
+          <span class="text-primary fw-bold text-uppercase" style="font-size: 0.72rem; letter-spacing: 0.1em; display: block; margin-bottom: 0.3rem;">The 60-Minute Guarantee</span>
+          <p class="mb-0 text-white" style="font-weight: 600; font-size: 1.05rem;">
+            In 60 minutes I'll surface €100K+ in compliance risk, cloud waste, or scaling headroom — or I walk.
+          </p>
         </div>
-        <!-- /hero proof-numbers -->
 
-        <div class="mb-5">
-          <button type="button" class="btn btn-primary m-2" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a free 1-hr architecture review</button>
-          <a href="/case-studies/" title="See selected case studies" class="btn btn-outline-light m-2">See selected case studies →</a>
+        <!-- Hero Proof Numbers -->
+        <div class="row justify-content-center text-white mb-5 g-3 mx-auto" style="max-width: 840px;">
+          <div class="col-4 p-3 rounded-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+            <div style="font-size: 2rem; font-weight: 800; color: #0aa8a7; font-family: 'JetBrains Mono', monospace;">120+</div>
+            <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">German banks served<br>(Atruvia network)</div>
+          </div>
+          <div class="col-4 p-3 rounded-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); margin: 0 10px;">
+            <div style="font-size: 2rem; font-weight: 800; color: #0aa8a7; font-family: 'JetBrains Mono', monospace;">100 PB+</div>
+            <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">Replicated for VW / BMW / HPE</div>
+          </div>
+          <div class="col-4 p-3 rounded-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
+            <div style="font-size: 2rem; font-weight: 800; color: #0aa8a7; font-family: 'JetBrains Mono', monospace;">5+</div>
+            <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">Core OSS contributions<br>(Google TimesFM, Pandas)</div>
+          </div>
         </div>
-        <div class="floating">
-        {{ partial "image" (dict "Src" .imagetwo "Alt" "second banner image" "Size" "750x") }}
+
+        <!-- Action CTAs -->
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
+          <button type="button" class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-lg magnetic" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.05rem; border-radius: 8px;">
+            <i class="fas fa-calendar-alt me-2"></i> Book a Free 1-Hr Architecture Review
+          </button>
+          <a href="/case-studies/" title="See selected case studies" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold magnetic" style="border-color: rgba(255,255,255,0.3); font-size: 1.05rem; border-radius: 8px;">
+            Explore Case Studies <i class="fas fa-arrow-right ms-2"></i>
+          </a>
         </div>
+
       </div>
     </div>
   </div>
@@ -54,20 +72,131 @@
 {{ end }}
 <!-- /banner -->
 
+<!-- Three.js Interactive 3D Hero Script -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const canvas = document.getElementById("hero-3d-canvas");
+  if (!canvas || typeof THREE === "undefined") return;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+  camera.position.z = 7;
+
+  const renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  // Lighting
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.8);
+  scene.add(ambientLight);
+
+  const pointLight = new THREE.PointLight(0x0aa8a7, 3, 50);
+  pointLight.position.set(5, 5, 5);
+  scene.add(pointLight);
+
+  // Core 3D Wireframe Icosahedron (Data Fortress Core)
+  const geometry = new THREE.IcosahedronGeometry(2.2, 2);
+  const material = new THREE.MeshPhysicalMaterial({
+    color: 0x0aa8a7,
+    emissive: 0x064e4e,
+    wireframe: true,
+    transparent: true,
+    opacity: 0.45,
+    roughness: 0.1,
+    metalness: 0.8
+  });
+  const icosahedron = new THREE.Mesh(geometry, material);
+  scene.add(icosahedron);
+
+  // Inner Glowing Sphere
+  const innerGeo = new THREE.SphereGeometry(1.2, 32, 32);
+  const innerMat = new THREE.MeshBasicMaterial({
+    color: 0x5eead4,
+    transparent: true,
+    opacity: 0.15,
+    wireframe: false
+  });
+  const innerSphere = new THREE.Mesh(innerGeo, innerMat);
+  scene.add(innerSphere);
+
+  // Orbiting Particle Constellation
+  const particleCount = 400;
+  const particleGeo = new THREE.BufferGeometry();
+  const particlePositions = new Float32Array(particleCount * 3);
+
+  for (let i = 0; i < particleCount * 3; i += 3) {
+    const radius = 3 + Math.random() * 2.5;
+    const theta = Math.random() * Math.PI * 2;
+    const phi = Math.acos((Math.random() * 2) - 1);
+    particlePositions[i] = radius * Math.sin(phi) * Math.cos(theta);
+    particlePositions[i + 1] = radius * Math.sin(phi) * Math.sin(theta);
+    particlePositions[i + 2] = radius * Math.cos(phi);
+  }
+
+  particleGeo.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
+  const particleMat = new THREE.PointsMaterial({
+    color: 0x2afbc0,
+    size: 0.05,
+    transparent: true,
+    opacity: 0.7
+  });
+  const particles = new THREE.Points(particleGeo, particleMat);
+  scene.add(particles);
+
+  // Mouse Parallax
+  let mouseX = 0, mouseY = 0;
+  let targetX = 0, targetY = 0;
+
+  window.addEventListener('mousemove', (event) => {
+    mouseX = (event.clientX / window.innerWidth) - 0.5;
+    mouseY = (event.clientY / window.innerHeight) - 0.5;
+  });
+
+  // Animation Loop
+  const clock = new THREE.Clock();
+  function animate() {
+    requestAnimationFrame(animate);
+    const elapsedTime = clock.getElapsedTime();
+
+    targetX += (mouseX - targetX) * 0.05;
+    targetY += (mouseY - targetY) * 0.05;
+
+    icosahedron.rotation.x = elapsedTime * 0.15 + targetY * 1.5;
+    icosahedron.rotation.y = elapsedTime * 0.2 + targetX * 1.5;
+
+    innerSphere.rotation.x = -elapsedTime * 0.1;
+    innerSphere.rotation.y = -elapsedTime * 0.15;
+
+    particles.rotation.y = elapsedTime * 0.05 + targetX * 0.8;
+    particles.rotation.x = elapsedTime * 0.03 + targetY * 0.8;
+
+    renderer.render(scene, camera);
+  }
+  animate();
+
+  // Resize Handler
+  window.addEventListener('resize', () => {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+});
+</script>
+
 <!-- clients_logo_slider -->
 {{ if .Params.clients_logo_slider.enable }}
 {{ with .Params.clients_logo_slider }}
-<section class="section overflow-hidden" style="background:#ffffff;">
+<section class="py-5 overflow-hidden border-bottom" style="background:#ffffff;">
   <div class="container">
     <div class="row">
-      <div class="col-12 text-center mb-5">
-        <h2 class="h6 section-title" style="color:#222;">{{.title | markdownify}}</h2>
+      <div class="col-12 text-center mb-4">
+        <h2 class="h6 text-uppercase tracking-wider text-muted fw-bold" style="letter-spacing: .12em;">{{.title | markdownify}}</h2>
       </div>
       <div class="col-12">
         <div class="brand-strip">
           <div class="brand-strip-inner">
             {{ range .logos }}
-            <div class="brand-item d-flex align-items-center justify-content-center">
+            <div class="brand-item d-flex align-items-center justify-content-center p-3">
               {{ partial "image" (dict "Src" . "Alt" "Brands logo" "Size" "x35") }}
             </div>
             {{ end }}
@@ -82,11 +211,11 @@
 <!-- clients_logo_slider -->
 
 <!-- ecosystem proof strip -->
-<section class="py-3 border-top border-bottom fade-in-up" style="background: rgba(10,168,167,0.04);">
+<section class="py-3 border-bottom" style="background: rgba(10,168,167,0.03);">
   <div class="container">
     <div class="text-center">
-      <small class="text-muted d-block mb-2" style="letter-spacing:.08em; text-transform:uppercase; font-size:.7rem;">Ecosystem-level contributions</small>
-      <div class="d-flex flex-wrap justify-content-center align-items-center gap-3" style="font-size:.85rem; font-weight:600;">
+      <small class="text-muted d-block mb-2" style="letter-spacing:.12em; text-transform:uppercase; font-size:.72rem; font-weight:700;">Ecosystem-level contributions & Open Source</small>
+      <div class="d-flex flex-wrap justify-content-center align-items-center gap-3" style="font-size:.88rem; font-weight:600;">
         <a href="https://github.com/google-research/timesfm" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Google Research / TimesFM</a>
         <span class="text-muted">·</span>
         <a href="https://github.com/pandas-dev/pandas" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Pandas</a>
@@ -105,31 +234,31 @@
 <!-- /ecosystem proof strip -->
 
 <!-- results stats strip -->
-<section class="py-5 fade-in-up">
+<section class="py-5 bg-white">
   <div class="container">
     <div class="row text-center gy-4">
       <div class="col-6 col-md-3">
-        <div class="p-3">
-          <div style="font-size:2.4rem; font-weight:800; color:var(--primary-color, #0aa8a7); line-height:1;">64%</div>
-          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em;">Faster time-to-market<br><span style="font-weight:400;">VW sampling process</span></div>
+        <div class="p-3 border-end">
+          <div style="font-size:2.6rem; font-weight:800; color:#0aa8a7; line-height:1; font-family: 'JetBrains Mono', monospace;">64%</div>
+          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">Faster time-to-market<br><span style="font-weight:400; color:#666;">VW sampling process</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="p-3 border-end">
+          <div style="font-size:2.6rem; font-weight:800; color:#0aa8a7; line-height:1; font-family: 'JetBrains Mono', monospace;">45%</div>
+          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">Data warehouse cost cut<br><span style="font-weight:400; color:#666;">Atruvia / Volksbank</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="p-3 border-end">
+          <div style="font-size:2.6rem; font-weight:800; color:#0aa8a7; line-height:1; font-family: 'JetBrains Mono', monospace;">120+</div>
+          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">German banks served<br><span style="font-weight:400; color:#666;">Atruvia banking network</span></div>
         </div>
       </div>
       <div class="col-6 col-md-3">
         <div class="p-3">
-          <div style="font-size:2.4rem; font-weight:800; color:var(--primary-color, #0aa8a7); line-height:1;">45%</div>
-          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em;">Data warehouse cost cut<br><span style="font-weight:400;">Atruvia / Volksbank</span></div>
-        </div>
-      </div>
-      <div class="col-6 col-md-3">
-        <div class="p-3">
-          <div style="font-size:2.4rem; font-weight:800; color:var(--primary-color, #0aa8a7); line-height:1;">120+</div>
-          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em;">German banks served<br><span style="font-weight:400;">Atruvia banking network</span></div>
-        </div>
-      </div>
-      <div class="col-6 col-md-3">
-        <div class="p-3">
-          <div style="font-size:2.4rem; font-weight:800; color:var(--primary-color, #0aa8a7); line-height:1;">100PB+</div>
-          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:600; text-transform:uppercase; letter-spacing:.06em;">Data managed globally<br><span style="font-weight:400;">BMW worldwide backup</span></div>
+          <div style="font-size:2.6rem; font-weight:800; color:#0aa8a7; line-height:1; font-family: 'JetBrains Mono', monospace;">100 PB+</div>
+          <div class="mt-2 text-muted" style="font-size:.82rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em;">Data managed globally<br><span style="font-weight:400; color:#666;">BMW worldwide backup</span></div>
         </div>
       </div>
     </div>
@@ -137,40 +266,42 @@
 </section>
 <!-- /results stats strip -->
 
-<!-- feature -->
+<!-- feature (Rethought USPs / Three Pillars Bento Grid) -->
 {{ with .Params.feature }}
 {{ if .enable }}
-<section class="section bg-light fade-in-up">
+<section class="section bg-light py-6">
   <div class="container">
-    <div class="row">
-      <div class="col-xl-4 mb-5 mb-xl-0 fade-in-left">
-        <div class="pe-0 pe-xl-3">
-          <h2 class="section-title h3 mb-4">{{ .title | markdownify }}</h2>
-          <div class="content mb-4">
-            {{.content | markdownify}}
-          </div>
-          {{ if .button.enable }}
-          {{ with .button }}
-          <a href="{{ .link | safeURL }}" title="{{ .label }}" class="btn btn-outline-primary magnetic">{{ .label }}</a>
-          {{ end }}
-          {{ end }}
+    <div class="row mb-5">
+      <div class="col-lg-8 mx-auto text-center">
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.75rem; letter-spacing:.15em;">Core Architecture Pillars</span>
+        <h2 class="section-title h3 mb-3 fw-bold mt-2" style="font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h2>
+        <div class="content text-muted" style="font-size: 1.05rem;">
+          {{.content | markdownify}}
         </div>
       </div>
-      <div class="col-xl-8 fade-in-right">
-        <div class="row gx-md-5 gy-5">
-          {{ range .feature_item }}
-            <div class="col-md-6">
-              <div class="feature-card is-hoverable bg-white rounded-1 d-block d-sm-flex glass-card card-3d">
-                <i class="icon {{.icon}} text-primary mb-4 icon-glow"></i>
-                <div class="block">
-                  <h4 class="mb-3 h5">{{ .name | title }}</h4>
-                  <p class="mb-0">{{ .content | markdownify }}</p>
-                </div>
+    </div>
+
+    <div class="row gx-4 gy-4">
+      {{ range .feature_item }}
+        <div class="col-md-6 col-lg-3">
+          <div class="p-4 bg-white rounded-3 h-100 shadow-sm d-flex flex-column justify-content-between position-relative overflow-hidden border-top border-4 border-primary" style="transition: transform 0.3s ease, box-shadow 0.3s ease;">
+            <div>
+              <div class="mb-4 d-inline-block p-3 rounded-2" style="background: rgba(10,168,167,0.1); color: #0aa8a7; font-size: 1.4rem;">
+                <i class="icon {{.icon}}"></i>
               </div>
+              <h4 class="mb-3 h5 fw-bold" style="color: #111;">{{ .name | title }}</h4>
+              <p class="mb-0 text-muted small" style="line-height: 1.6;">{{ .content | markdownify }}</p>
             </div>
-          {{ end }}
+          </div>
         </div>
-      </div>
+      {{ end }}
+    </div>
+
+    <!-- Extra CTA button below feature items -->
+    <div class="text-center mt-5">
+      <button type="button" class="btn btn-primary px-4 py-3 fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;">
+        Discuss Your Architecture Stack →
+      </button>
     </div>
   </div>
 </section>
@@ -181,23 +312,24 @@
 <!-- intro_video -->
 {{ with .Params.intro_video }}
 {{ if .enable }}
-<section class="section scale-in">
+<section class="section py-5">
   <div class="container">
     <div class="row justify-content-center">
-      <div class="col-xl-6 text-center">
-        <h2 class="section-title h3 fade-in-up">{{ .title | markdownify }}</h2>
-        <div class="content mb-5 fade-in-up" style="animation-delay: 0.2s;">
+      <div class="col-xl-7 text-center">
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.72rem; letter-spacing:.15em;">Visual Tour</span>
+        <h2 class="section-title h3 mt-2 mb-3 fw-bold" style="font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h2>
+        <div class="content mb-5 text-muted" style="font-size: 1.05rem;">
           {{.content | markdownify}}
         </div>
       </div>
     </div>
     <div class="row justify-content-center">
-      <div class="col-xl-9 fade-in-up" style="animation-delay: 0.4s;">
-        <div class="has-video rounded-2 shadow video-loader glass-card">
+      <div class="col-xl-9">
+        <div class="has-video rounded-3 shadow-lg video-loader position-relative overflow-hidden" style="border: 1px solid rgba(0,0,0,0.08);">
           <button type="button" aria-label="video play button" class="video-loader-btn rounded-2 magnetic" data-src="{{.video_url}}">
             <i class="fas fa-play icon-glow"></i>
           </button>
-          {{ partial "image" (dict "Src" .video_thumbnail "Alt" "video thumbnail" "Size" "850x" "Class" "w-100 video-thumb rounded-2") }}
+          {{ partial "image" (dict "Src" .video_thumbnail "Alt" "video thumbnail" "Size" "850x" "Class" "w-100 video-thumb rounded-3") }}
         </div>
       </div>
     </div>
@@ -210,24 +342,25 @@
 <!-- service: tabbed case-study showcase -->
 {{ with .Params.service }}
 {{ if .enable }}
-<section class="section bg-light">
+<section class="section bg-light py-6">
   <div class="container">
-    <div class="row mb-4">
+    <div class="row mb-5">
       <div class="col-lg-8 mx-auto text-center">
-        <h2 class="section-title h3 mb-2">Selected client case studies</h2>
-        <p class="text-muted">Click a logo to read the war story. Each is a real engagement — clients named with permission where possible.</p>
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.72rem; letter-spacing:.15em;">Proven Execution</span>
+        <h2 class="section-title h3 mb-2 fw-bold mt-2" style="font-family: 'Fraunces', serif;">Selected client case studies</h2>
+        <p class="text-muted">Click a logo to read the war story. Each is a real enterprise engagement — clients named with permission.</p>
       </div>
     </div>
 
     <!-- tab nav: logo grid -->
-    <div class="d-flex flex-wrap justify-content-center mb-4 case-study-tabs" role="tablist" style="gap:.75rem;">
+    <div class="d-flex flex-wrap justify-content-center mb-5 case-study-tabs" role="tablist" style="gap:.75rem;">
       {{ range $i,$p := .service_item }}
       <button type="button"
-              class="btn {{if eq $i 0}}btn-primary active{{else}}btn-outline-secondary{{end}} case-study-tab"
+              class="btn {{if eq $i 0}}btn-primary active{{else}}btn-outline-secondary{{end}} case-study-tab px-3 py-2 shadow-sm"
               data-cs-target="cs-{{ $i }}"
               role="tab"
               aria-selected="{{if eq $i 0}}true{{else}}false{{end}}"
-              style="font-size:.85rem; font-weight:600;">
+              style="font-size:.85rem; font-weight:600; border-radius: 6px;">
         {{ .title | plainify | truncate 36 }}
       </button>
       {{ end }}
@@ -235,19 +368,22 @@
 
     <!-- tab panels -->
     {{ range $i,$p := .service_item }}
-    <div id="cs-{{ $i }}" class="case-study-panel" {{if ne $i 0}}style="display:none;"{{end}} role="tabpanel">
+    <div id="cs-{{ $i }}" class="case-study-panel bg-white p-4 p-md-5 rounded-3 shadow-sm border" {{if ne $i 0}}style="display:none;"{{end}} role="tabpanel">
       <div class="row align-items-center gy-5">
         <div class="col-lg-6 order-1 order-lg-0">
-          <h3 class="h4 mb-3">{{ .title | markdownify }}</h3>
-          <p class="mb-4">{{ .content | markdownify }}</p>
+          <span class="text-primary fw-bold text-uppercase" style="font-size:.7rem; letter-spacing:.1em; display: block; margin-bottom: 0.5rem;">Enterprise Case Study</span>
+          <h3 class="h4 mb-3 fw-bold" style="color: #111;">{{ .title | markdownify }}</h3>
+          <p class="mb-4 text-muted" style="line-height: 1.7;">{{ .content | markdownify }}</p>
           {{ if .button.enable }}{{ with .button }}
-          <a href="{{ .link | relLangURL }}" title="{{ .label }}" class="btn-link">{{ .label }} <i class="fas fa-arrow-right"></i></a>
+          <a href="{{ .link | relLangURL }}" title="{{ .label }}" class="btn btn-outline-primary btn-sm px-3 py-2 fw-bold">{{ .label }} <i class="fas fa-arrow-right ms-1"></i></a>
           {{ end }}{{ end }}
         </div>
-        <div class="col-lg-6 order-0 order-lg-1">
+        <div class="col-lg-6 order-0 order-lg-1 text-center">
           {{ $title:= .title }}
           {{ with index .images 0 }}
-          {{ partial "image" (dict "Src" . "Alt" $title) }}
+          <div class="p-4 bg-light rounded-2 d-inline-block shadow-inner">
+            {{ partial "image" (dict "Src" . "Alt" $title "Class" "img-fluid rounded" "Size" "500x") }}
+          </div>
           {{ end }}
         </div>
       </div>
@@ -278,83 +414,21 @@
 {{ end }}
 <!-- /service -->
 
-{{with .Params.testimonials}}
-{{if .enable}}
-<section class="section bg-light fade-in-up">
-  <div class="container">
-    <div class="row mb-5">
-      <div class="col-lg-6 mx-auto">
-        <div class="text-center">
-          <h2 class="section-title h3 fade-in-up">{{.title | markdownify}}</h2>
-          <p class="fade-in-up" style="animation-delay: 0.2s;">{{.content | markdownify}}</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="row justify-content-center">
-      <div class="col-xl-10 scale-in">
-        <div class="swiper testimonial-carousel">
-          <div class="swiper-wrapper mb-3">
-            {{range .testimonials_quotes}}
-            <div class="swiper-slide text-center glass-card">
-              <p class="lead mb-5 text-dark">{{.quote}}</p>
-              {{ partial "image" (dict "Src" .image "Alt" .name "Size" "90x" "Class" "rounded-circle mb-3 floating") }}
-              <h5 class="mb-1">{{.name | markdownify}}</h5>
-              <p>{{.designation | markdownify}}</p>
-            </div>
-            {{end}}
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-{{end}}
-{{end}}
-
-<!-- tools_intregrate -->
-{{ with .Params.tools_intregrate }}
-{{ if .enable }}
-<section class="section pb-0 fade-in-up">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-6 text-center mx-auto">
-        <h2 class="section-title h3 fade-in-up">{{ .title | markdownify }}</h2>
-        <p class="fade-in-up" style="animation-delay: 0.2s;">{{.content | markdownify}}</p>
-      </div>
-      <div class="col-12 text-center">
-        {{ range .tools }}
-        <div class="is-hoverable p-4 shadow rounded-2 d-inline-block m-3 glass-card scale-in magnetic" style="background-color: rgba(255, 255, 255, 0.9);">
-          {{ partial "image" (dict "Src" . "Alt" . "Size" "x45" "Class" "w-100 rounded-2") }}
-        </div>
-        {{ end }}
-      </div>
-    </div>
-  </div>
-  <div class="section pb-0 fade-in-up">
-    {{ partial "image" (dict "Src" .image "Alt" "call to action" "Class" "w-100") }}
-  </div>
-</section>
-{{ end }}
-{{ end }}
-<!-- /tools_intregrate -->
-
 <!-- featured testimonial -->
-<section class="section" style="background:#f7f9fa;">
+<section class="section py-6" style="background:#ffffff;">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-9">
-        <figure class="p-4 p-md-5 rounded-3 shadow-sm" style="background:#ffffff; border-left:4px solid var(--primary-color,#0aa8a7);">
-          <i class="fas fa-quote-left text-primary mb-3" style="font-size:1.6rem; opacity:.4;"></i>
-          <blockquote class="mb-4" style="font-size:1.2rem; font-weight:500; color:#222; line-height:1.55; background:transparent;">
+        <figure class="p-5 rounded-3 shadow-lg position-relative" style="background:#fafafa; border-left:5px solid #0aa8a7; border: 1px solid rgba(0,0,0,0.06);">
+          <i class="fas fa-quote-left text-primary mb-3" style="font-size:2rem; opacity:.3;"></i>
+          <blockquote class="mb-4" style="font-size:1.25rem; font-weight:500; color:#1a1a1a; line-height:1.6; font-style: italic;">
             "Justin built the trading infrastructure that lets us sleep at night. He's that rare engineer who understands both the wire-level details and the business risk — the kind of work that quietly compounds for years."
           </blockquote>
-          <figcaption class="d-flex align-items-center gap-3" style="gap:.9rem;">
-            <div style="width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,#0aa8a7,#066b6b); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.05rem;">PL</div>
+          <figcaption class="d-flex align-items-center gap-3">
+            <div style="width:52px; height:52px; border-radius:50%; background:linear-gradient(135deg,#0aa8a7,#066b6b); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.1rem;">PL</div>
             <div>
-              <div style="font-weight:700; color:#222;">Peter Lindberg</div>
-              <div style="font-size:.88rem; color:#6c757d;">Engineering Lead, Vios Investments</div>
+              <div style="font-weight:700; color:#111; font-size:1.05rem;">Peter Lindberg</div>
+              <div style="font-size:.9rem; color:#6c757d;">Engineering Lead, Vios Investments</div>
             </div>
           </figcaption>
         </figure>
@@ -365,35 +439,45 @@
 <!-- /featured testimonial -->
 
 <!-- pricing transparency -->
-<section class="section bg-light">
+<section class="section bg-light py-6">
   <div class="container">
     <div class="row mb-5">
       <div class="col-lg-8 mx-auto text-center">
-        <h2 class="section-title h3 mb-2">Transparent pricing</h2>
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.72rem; letter-spacing:.15em;">Clear & Predictable</span>
+        <h2 class="section-title h3 mb-2 fw-bold mt-2" style="font-family: 'Fraunces', serif;">Transparent pricing</h2>
         <p class="text-muted">No SAP-style "request a quote." Three engagement tiers. You know what you're paying before we start.</p>
       </div>
     </div>
     <div class="row gy-4 justify-content-center">
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-sm">
-          <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Discovery Call</div>
-          <div class="mb-2" style="font-size:1.8rem; font-weight:800; color:var(--primary-color,#0aa8a7);">Free</div>
-          <p class="text-muted small mb-0">A 1-hour conversation. If there's no fit, I tell you and refer someone better.</p>
+        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-sm border d-flex flex-column justify-content-between">
+          <div>
+            <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Discovery Call</div>
+            <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">Free</div>
+            <p class="text-muted small mb-4" style="line-height: 1.6;">A 1-hour conversation. If there's no fit, I tell you and refer someone better.</p>
+          </div>
+          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book Discovery</button>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-sm" style="border:2px solid var(--primary-color,#0aa8a7); position:relative;">
-          <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:var(--primary-color,#0aa8a7); color:#fff; padding:2px 10px; border-radius:10px; font-size:.7rem; font-weight:700; letter-spacing:.06em;">MOST COMMON</div>
-          <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Hourly Consulting</div>
-          <div class="mb-2" style="font-size:1.8rem; font-weight:800; color:var(--primary-color,#0aa8a7);">€190 / hr</div>
-          <p class="text-muted small mb-0">Architecture reviews, code audits, BaFin / GDPR design sessions. Billed in 1-hour blocks, no minimum retainer.</p>
+        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-md position-relative d-flex flex-column justify-content-between" style="border:2px solid #0aa8a7 !important;">
+          <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:#0aa8a7; color:#fff; padding:3px 12px; border-radius:12px; font-size:.7rem; font-weight:700; letter-spacing:.08em;">MOST COMMON</div>
+          <div>
+            <div class="text-uppercase text-muted mb-2 mt-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Hourly Consulting</div>
+            <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">€190 <span style="font-size:1rem; font-weight:600; color:#666;">/ hr</span></div>
+            <p class="text-muted small mb-4" style="line-height: 1.6;">Architecture reviews, code audits, BaFin / GDPR design sessions. Billed in 1-hour blocks, no minimum retainer.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background:#0aa8a7; border-color:#0aa8a7;">Book Hourly Review</button>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-sm">
-          <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Fixed-Scope Engagement</div>
-          <div class="mb-2" style="font-size:1.8rem; font-weight:800; color:var(--primary-color,#0aa8a7);">From €15K</div>
-          <p class="text-muted small mb-0">1–3 week deep-dive with written deliverable, or longer fractional-architect retainer. Quoted per scope.</p>
+        <div class="p-4 bg-white rounded-3 h-100 text-center shadow-sm border d-flex flex-column justify-content-between">
+          <div>
+            <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Fixed-Scope Engagement</div>
+            <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">From €15K</div>
+            <p class="text-muted small mb-4" style="line-height: 1.6;">1–3 week deep-dive with written deliverable, or longer fractional-architect retainer. Quoted per scope.</p>
+          </div>
+          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Request Scope Quote</button>
         </div>
       </div>
     </div>
@@ -402,34 +486,35 @@
 <!-- /pricing transparency -->
 
 <!-- how we work -->
-<section class="section">
+<section class="section py-6 bg-white">
   <div class="container">
     <div class="row mb-5">
       <div class="col-lg-8 mx-auto text-center">
-        <h2 class="section-title h3">How we work</h2>
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.72rem; letter-spacing:.15em;">Simple & Accountable</span>
+        <h2 class="section-title h3 fw-bold mt-2" style="font-family: 'Fraunces', serif;">How we work</h2>
         <p class="text-muted">Three steps. Fixed-price discovery. No open-ended retainers unless you ask for one.</p>
       </div>
     </div>
     <div class="row gy-4">
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-2 h-100 glass-card">
-          <div class="mb-3" style="font-size:2rem; font-weight:800; color:var(--primary-color,#0aa8a7);">01</div>
-          <h4 class="h5 mb-2">Discovery Call</h4>
-          <p class="mb-0 text-muted small">A 1-hour conversation. Your stack, your constraints, the goal. We leave with a sharp problem statement — or we tell you this isn't a fit and refer someone better.</p>
+        <div class="p-4 bg-light rounded-3 h-100 border">
+          <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">01</div>
+          <h4 class="h5 mb-3 fw-bold" style="color:#111;">Discovery Call</h4>
+          <p class="mb-0 text-muted small" style="line-height: 1.6;">A 1-hour conversation. Your stack, your constraints, the goal. We leave with a sharp problem statement — or we tell you this isn't a fit and refer someone better.</p>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-2 h-100 glass-card">
-          <div class="mb-3" style="font-size:2rem; font-weight:800; color:var(--primary-color,#0aa8a7);">02</div>
-          <h4 class="h5 mb-2">Fixed-Price Audit</h4>
-          <p class="mb-0 text-muted small">A scoped 1–3 week deep-dive: architecture review, risk register, cost-optimization roadmap, compliance gap analysis. You get a written deliverable you can act on — with or without us.</p>
+        <div class="p-4 bg-light rounded-3 h-100 border">
+          <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">02</div>
+          <h4 class="h5 mb-3 fw-bold" style="color:#111;">Fixed-Price Audit</h4>
+          <p class="mb-0 text-muted small" style="line-height: 1.6;">A scoped 1–3 week deep-dive: architecture review, risk register, cost-optimization roadmap, compliance gap analysis. You get a written deliverable you can act on — with or without us.</p>
         </div>
       </div>
       <div class="col-md-4">
-        <div class="p-4 bg-white rounded-2 h-100 glass-card">
-          <div class="mb-3" style="font-size:2rem; font-weight:800; color:var(--primary-color,#0aa8a7);">03</div>
-          <h4 class="h5 mb-2">Engagement</h4>
-          <p class="mb-0 text-muted small">If we both want to keep going: fixed-scope implementation, embedded staff-augmentation, or fractional architect retainer. We own the outcome — not just the design doc.</p>
+        <div class="p-4 bg-light rounded-3 h-100 border">
+          <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">03</div>
+          <h4 class="h5 mb-3 fw-bold" style="color:#111;">Engagement</h4>
+          <p class="mb-0 text-muted small" style="line-height: 1.6;">If we both want to keep going: fixed-scope implementation, embedded staff-augmentation, or fractional architect retainer. We own the outcome — not just the design doc.</p>
         </div>
       </div>
     </div>
@@ -437,42 +522,19 @@
 </section>
 <!-- /how we work -->
 
-<!-- featured engagement strip -->
-<section class="section" style="background:#ffffff;">
-  <div class="container">
-    <div class="row mb-4">
-      <div class="col-lg-8 mx-auto text-center">
-        <h2 class="section-title h3 mb-2" style="color:#222;">Featured engagement</h2>
-        <p class="text-muted">Architecture deep-dives from real, named client engagements.</p>
-      </div>
-    </div>
-    <div class="row gy-4">
-      <div class="col-md-6 mx-auto">
-        <a href="/portfolio/atruvia-devops-modernization/" class="d-block p-4 bg-white rounded-3 shadow-sm text-decoration-none" style="border-left:3px solid var(--primary-color,#0aa8a7);">
-          <div class="text-uppercase text-muted mb-2" style="font-size:.7rem; letter-spacing:.1em; font-weight:700;">Case study · Banking · DevOps</div>
-          <h3 class="h5 mb-2" style="color:#222;">Atruvia DevOps Modernization: Spring Boot Microservices, Jenkins → GitLab, Finanzamt Integration</h3>
-          <p class="text-muted mb-2" style="font-size:.92rem;">Multi-year DevOps engagement at the IT backbone of Germany's 120+ cooperative banks. Pipeline modernization, microservice refactoring on OpenShift, and the secure Finanzamt reporting layer — engineered to be boring under audit.</p>
-          <span class="text-primary" style="font-weight:600; font-size:.9rem;">Read the case study →</span>
-        </a>
-      </div>
-    </div>
-    <div class="text-center mt-4">
-      <a href="/case-studies/" class="btn-link text-primary" style="font-weight:600;">All case studies <i class="fas fa-arrow-right"></i></a>
-    </div>
-  </div>
-</section>
-<!-- /featured engagement strip -->
-
 <!-- call to action -->
 {{ with .Params.call_to_action }}
 {{ if .enable }}
-<section class="section animated-gradient-bg">
-  <div class="container">
+<section class="section py-6 text-white position-relative overflow-hidden" style="background: oklch(11% 0.008 240);">
+  <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, rgba(10,168,167,0.2) 0%, rgba(0,0,0,0) 70%); pointer-events: none;"></div>
+  <div class="container position-relative" style="z-index: 2;">
     <div class="row align-items-center justify-content-center text-center">
-      <div class="col-lgy-5 col-md-8">
-        <h2 class="section-title text-white">{{ .title | markdownify }}</h2>
-        {{with .content }}<p class="mb-4 text-white-50">{{ . | markdownify }}</p>{{ end }}
-        <button type="button" class="btn btn-primary" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a free 1-hr architecture review</button>
+      <div class="col-lg-8">
+        <h2 class="section-title text-white fw-bold mb-4 display-5" style="font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h2>
+        {{with .content }}<p class="mb-5 text-white-50 lead" style="line-height: 1.6;">{{ . | markdownify }}</p>{{ end }}
+        <button type="button" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg magnetic" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.1rem; border-radius: 8px;">
+          <i class="fas fa-bolt me-2"></i> Book Your Free 1-Hour Architecture Review
+        </button>
       </div>
     </div>
   </div>
@@ -482,14 +544,14 @@
 <!-- /call to action -->
 
 <!-- scroll-triggered mini-CTA -->
-<div id="scroll-cta" style="position:fixed; bottom:20px; right:20px; z-index:9999; background:#0aa8a7; color:#fff; padding:.85rem 1.2rem; border-radius:.6rem; box-shadow:0 8px 24px rgba(0,0,0,.18); cursor:pointer; transform:translateY(120%); opacity:0; transition:transform .3s ease, opacity .3s ease; max-width:300px; font-size:.92rem; font-weight:600;"
+<div id="scroll-cta" style="position:fixed; bottom:20px; right:20px; z-index:9999; background:#0aa8a7; color:#fff; padding:1rem 1.4rem; border-radius:.8rem; box-shadow:0 10px 30px rgba(0,0,0,0.25); cursor:pointer; transform:translateY(120%); opacity:0; transition:transform .3s ease, opacity .3s ease; max-width:320px; font-size:.9rem; font-weight:600;"
      data-cal-link="datafortress-justin/30min"
      data-cal-namespace="30min"
      data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
      role="button"
      aria-label="Book a free 1-hour architecture review">
-  <button type="button" id="scroll-cta-close" aria-label="Dismiss" style="position:absolute; top:4px; right:8px; background:none; border:none; color:rgba(255,255,255,.85); font-size:1rem; cursor:pointer; padding:0;">×</button>
-  <div style="line-height:1.3;"><i class="fas fa-bolt me-1"></i> Free 1-hr architecture review<br><span style="font-weight:400; font-size:.82rem; opacity:.9;">€100K+ in findings — or I walk.</span></div>
+  <button type="button" id="scroll-cta-close" aria-label="Dismiss" style="position:absolute; top:6px; right:10px; background:none; border:none; color:rgba(255,255,255,0.85); font-size:1.1rem; cursor:pointer; padding:0;">×</button>
+  <div style="line-height:1.4;"><i class="fas fa-bolt me-1"></i> Free 1-hr architecture review<br><span style="font-weight:400; font-size:.8rem; opacity:.92;">€100K+ in findings — or I walk.</span></div>
 </div>
 <script>
 (function(){
@@ -503,7 +565,7 @@
     if(shown) return;
     var h = document.documentElement;
     var p = (h.scrollTop || document.body.scrollTop) / ((h.scrollHeight || document.body.scrollHeight) - h.clientHeight);
-    if(p > 0.3){
+    if(p > 0.25){
       shown = true;
       cta.style.transform='translateY(0)';
       cta.style.opacity='1';
