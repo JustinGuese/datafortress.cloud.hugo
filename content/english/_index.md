@@ -1,11 +1,12 @@
 ---
-title: "BaFin-Compliant Kubernetes & Petabyte Data Engineering | DataFortress.cloud"
+title: "Freelance Data Engineer & Cloud Infrastructure Architect | DataFortress.cloud"
+description: "Senior freelance data engineer & cloud architect bridging petabyte data pipelines, BaFin-compliant Kubernetes, and autonomous AI systems. Munich & remote."
 ####################### Banner #########################
 banner:
-  title : "Enterprise-Grade Infrastructure for the AI Era"
+  title : "Senior Freelance Data Engineer & Enterprise Cloud Consultant"
   image : "images/banner-art.svg"
   imagetwo: "images/justin-guese-bg-removed.png"
-  content : "Scaling secure, high-performance Data Engineering and DevOps for the world's most demanding industries - from automotive giants to BaFin-compliant banking networks. Certified AWS Solutions Architect bridging on-premise Kubernetes/OpenShift with autonomous agentic workflows."
+  content : "Senior freelance data engineer & consultant bridging petabyte data engineering, BaFin compliance, and autonomous AI. Scaling secure, high-performance infrastructure and data platforms for automotive giants, banking networks, and regulated enterprises."
   button:
     enable : true
     label : "Book an Architecture Review"
@@ -43,21 +44,25 @@ We architect mission-critical systems across three disciplines: <strong>BaFin-co
   - name : "Big Data"
     icon : "fa fa-database"
     content : "Data Warehousing, Data Lakes, Data Marts, ETL Pipelines and Trino/Hadoop. We can ingest and process any data!"
+    link : "/services/data-engineering-analytics/"
     
   # feature item loop
   - name : "Cloud/Kubernetes"
     icon : "fa fa-cloud"
     content : "Kubernetes on bare-metal and in the (Hybrid-)Cloud. Not sure which to choose? Give us a call!"
+    link : "/services/cloud-infrastructure-devops/"
     
   # feature item loop
   - name : "AI/ML"
     icon : "fas fa-robot"
     content : "EU compliant and scalable AI solutions. ML Ops to scale your AI workloads."
+    link : "/services/agentic-ai-automation/"
     
   # feature item loop
   - name : "end-to-end services"
     icon : "far fa-thumbs-up"
     content : "We offer comprehensive, end-to-end services, covering everything from consulting and architecture to programming."
+    link : "/services/"
       
       
 ######################### Intro Video #####################
@@ -170,6 +175,22 @@ tools_intregrate:
     - "images/tools/python.svg.png"
 
   
+
+##################### FAQ Section #####################
+faq_section:
+  enable : true
+  title : "Frequently Asked Questions"
+  subtitle : "Clear answers on BaFin compliance, hybrid cloud architecture, on-premise AI, and pricing."
+  items:
+  - question: "Do you work on-premise or only in public cloud?"
+    answer: "Both. A large share of our work is 100% on-premise Kubernetes/OpenShift for clients in regulated industries (BaFin-supervised banking, healthcare, automotive) where public cloud is either too costly or not permitted. We also architect AWS, GCP, Hetzner, and hybrid deployments where the constraints allow it."
+  - question: "Are you BaFin- and GDPR-aware?"
+    answer: "Yes. We have run BaFin-supervised infrastructure for Germany's largest cooperative banking network and survived reportable-event windows under 2-hour federal deadlines. Defense-in-depth, audit trails, data residency, and on-premise deployments are core to how we work."
+  - question: "How does pricing work?"
+    answer: "Engagements start with a free 1-hour discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one."
+  - question: "Can you fine-tune LLMs on private data without sending it to public APIs?"
+    answer: "Yes. We run fine-tuning workloads on Kubernetes-managed GPU clusters fully on-premise for clients whose data cannot leave the building. This includes the orchestration, evaluation harnesses, and ongoing model lifecycle management."
+
 
 ##################### Call to action #####################
 call_to_action:

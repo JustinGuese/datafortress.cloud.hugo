@@ -158,6 +158,56 @@ weight = 9
 weight = 13
 name = "Blog"
 url = "/blog"
+hasChildren = true
+
+[[main]]
+parent = "Blog"
+name = "Alle Artikel"
+pre = "<i class='dropdown-icon text-primary fas fa-arrow-right'></i>"
+url = "/blog"
+weight = 1
+
+[[main]]
+parent = "Blog"
+name = "Airflow vs Dagster vs Prefect"
+pre = "<i class='dropdown-icon fas fa-code-branch'></i>"
+url = "/blog/airflow-vs-dagster-vs-prefect"
+weight = 2
+
+[[main]]
+parent = "Blog"
+name = "Fivetran vs Airbyte vs dlt"
+pre = "<i class='dropdown-icon fas fa-database'></i>"
+url = "/blog/fivetran-vs-airbyte-vs-dlt"
+weight = 3
+
+[[main]]
+parent = "Blog"
+name = "AWS ECS vs EKS für Startups"
+pre = "<i class='dropdown-icon fas fa-server'></i>"
+url = "/blog/ecs-vs-eks-startups"
+weight = 4
+
+[[main]]
+parent = "Blog"
+name = "Top 10 Open-Source Data Tools"
+pre = "<i class='dropdown-icon fas fa-tools'></i>"
+url = "/blog/top-open-source-data-engineering-tools"
+weight = 5
+
+[[main]]
+parent = "Blog"
+name = "Self-Hosted Datadog Alternativen"
+pre = "<i class='dropdown-icon fas fa-chart-line'></i>"
+url = "/blog/self-hosted-datadog-alternatives"
+weight = 6
+
+[[main]]
+parent = "Blog"
+name = "Freelance Data Engineer Pricing Guide"
+pre = "<i class='dropdown-icon fas fa-euro-sign'></i>"
+url = "/blog/fractional-data-engineer-cost"
+weight = 7
 
 [[main]]
 weight = 15

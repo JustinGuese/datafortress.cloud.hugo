@@ -5,6 +5,7 @@ theme = "bigspring-hugo"
 # Default time zone for time stamps; use any valid tz database name: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List
 timeZone = "Europe/Berlin"
 ignoreErrors = ["deprecated"]
+enableRobotsTXT = true
 
 ########################### Taxonomies #############################
 [taxonomies]
@@ -25,7 +26,7 @@ hasCJKLanguage = true # If hasCJKLanguage true, auto-detect Chinese/Japanese/Kor
 ########################### Services #############################
 [services]
 [services.googleAnalytics]
-ID = 'G-TQJWDVKV9N"' # see https://gohugo.io/templates/internal/#configure-google-analytics
+ID = 'G-TQJWDVKV9N' # see https://gohugo.io/templates/internal/#configure-google-analytics
 
 [services.disqus]
 shortname = 'datafortresscloud' # we use disqus to show comments in blog posts . To install disqus please follow this tutorial https://portfolio.peter-baumgartner.net/2017/09/10/how-to-install-disqus-on-hugo/

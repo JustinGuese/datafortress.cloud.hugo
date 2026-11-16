@@ -23,7 +23,7 @@
 
         <!-- Main Headline -->
         <h1 class="mb-4 display-4 text-white fw-bold" style="letter-spacing: -0.03em; line-height: 1.15; font-family: 'Fraunces', serif, system-ui;">
-          Uncompromising Engineering for <span style="background: linear-gradient(135deg, #0aa8a7, #5eead4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Mission-Critical Systems</span>
+          Freelance Data Engineering &amp; Enterprise Cloud Architecture for <span style="background: linear-gradient(135deg, #0aa8a7, #5eead4); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Mission-Critical Systems</span>
         </h1>
 
         <!-- Subtitle -->
@@ -196,8 +196,19 @@ document.addEventListener("DOMContentLoaded", function () {
         <div class="brand-strip">
           <div class="brand-strip-inner">
             {{ range .logos }}
+            {{ $altName := "Company logo" }}
+            {{ if in . "bmw" }}{{ $altName = "BMW" }}
+            {{ else if in . "volksbank" }}{{ $altName = "Volksbank" }}
+            {{ else if in . "hpe" }}{{ $altName = "HPE" }}
+            {{ else if in . "porsche" }}{{ $altName = "Porsche" }}
+            {{ else if in . "vw" }}{{ $altName = "VW" }}
+            {{ else if in . "atruvia" }}{{ $altName = "Atruvia" }}
+            {{ else if in . "buchinger" }}{{ $altName = "Buchinger Wilhelmi" }}
+            {{ else if in . "ottoai" }}{{ $altName = "Otto AI" }}
+            {{ else if in . "summai" }}{{ $altName = "Summ AI" }}
+            {{ end }}
             <div class="brand-item d-flex align-items-center justify-content-center p-3">
-              {{ partial "image" (dict "Src" . "Alt" "Brands logo" "Size" "x35") }}
+              {{ partial "image" (dict "Src" . "Alt" $altName "Size" "x35") }}
             </div>
             {{ end }}
           </div>
@@ -282,16 +293,39 @@ document.addEventListener("DOMContentLoaded", function () {
     </div>
 
     <div class="row gx-4 gy-4">
-      {{ range .feature_item }}
+      {{ range $index, $item := .feature_item }}
+        {{ $cardLink := $item.link }}
+        {{ if not $cardLink }}
+          {{ if or (eq $index 0) (in (lower $item.name) "big data") (in (lower $item.name) "data") }}
+            {{ $cardLink = "/services/data-engineering-analytics/" }}
+          {{ else if or (eq $index 1) (in (lower $item.name) "cloud") (in (lower $item.name) "kubernetes") }}
+            {{ $cardLink = "/services/cloud-infrastructure-devops/" }}
+          {{ else if or (eq $index 2) (in (lower $item.name) "ai") }}
+            {{ $cardLink = "/services/agentic-ai-automation/" }}
+          {{ end }}
+        {{ end }}
         <div class="col-md-6 col-lg-3">
           <div class="p-4 bg-white rounded-3 h-100 shadow-sm d-flex flex-column justify-content-between position-relative overflow-hidden border-top border-4 border-primary" style="transition: transform 0.3s ease, box-shadow 0.3s ease;">
             <div>
               <div class="mb-4 d-inline-block p-3 rounded-2" style="background: rgba(10,168,167,0.1); color: #0aa8a7; font-size: 1.4rem;">
                 <i class="icon {{.icon}}"></i>
               </div>
-              <h4 class="mb-3 h5 fw-bold" style="color: #111;">{{ .name | title }}</h4>
+              <h4 class="mb-3 h5 fw-bold" style="color: #111;">
+                {{ if $cardLink }}
+                  <a href="{{ $cardLink }}" class="text-dark text-decoration-none">{{ .name | title }}</a>
+                {{ else }}
+                  {{ .name | title }}
+                {{ end }}
+              </h4>
               <p class="mb-0 text-muted small" style="line-height: 1.6;">{{ .content | markdownify }}</p>
             </div>
+            {{ if $cardLink }}
+            <div class="mt-4 pt-2">
+              <a href="{{ $cardLink }}" class="text-primary fw-bold small text-decoration-none d-inline-flex align-items-center">
+                Explore Service <i class="fas fa-arrow-right ms-2"></i>
+              </a>
+            </div>
+            {{ end }}
           </div>
         </div>
       {{ end }}
@@ -521,6 +555,51 @@ document.addEventListener("DOMContentLoaded", function () {
   </div>
 </section>
 <!-- /how we work -->
+
+<!-- faq section (matching FAQPage schema) -->
+<section class="section py-6 bg-light border-top" id="faq">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-8 mx-auto text-center">
+        <span class="text-primary fw-bold text-uppercase" style="font-size:.72rem; letter-spacing:.15em;">Direct Answers</span>
+        <h2 class="section-title h3 fw-bold mt-2" style="font-family: 'Fraunces', serif;">Frequently Asked Questions</h2>
+        <p class="text-muted">Clear answers on architecture, BaFin compliance, pricing, and on-premise AI deployments.</p>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="accordion" id="homepageFaq">
+          {{ $faqList := slice
+            (dict "question" "Do you work on-premise or only in public cloud?" "answer" "Both. A large share of our work is 100% on-premise Kubernetes/OpenShift for clients in regulated industries (BaFin-supervised banking, healthcare, automotive) where public cloud is either too costly or not permitted. We also architect AWS, GCP, Hetzner, and hybrid deployments where the constraints allow it.")
+            (dict "question" "Are you BaFin- and GDPR-aware?" "answer" "Yes. We have run BaFin-supervised infrastructure for Germany's largest cooperative banking network and survived reportable-event windows under 2-hour federal deadlines. Defense-in-depth, audit trails, data residency, and on-premise deployments are core to how we work.")
+            (dict "question" "How does pricing work?" "answer" "Engagements start with a free 1-hour discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one.")
+            (dict "question" "Can you fine-tune LLMs on private data without sending it to public APIs?" "answer" "Yes. We run fine-tuning workloads on Kubernetes-managed GPU clusters fully on-premise for clients whose data cannot leave the building. This includes the orchestration, evaluation harnesses, and ongoing model lifecycle management.")
+          }}
+          {{ with .Params.faq_section }}
+            {{ with .items }}
+              {{ $faqList = . }}
+            {{ end }}
+          {{ end }}
+          {{ range $i, $faq := $faqList }}
+          <div class="accordion-item bg-white border mb-3 rounded-2 shadow-sm overflow-hidden">
+            <h3 class="accordion-header mb-0" id="faq-heading-{{ $i }}">
+              <button class="accordion-button fw-bold text-dark {{ if ne $i 0 }}collapsed{{ end }}" type="button" data-bs-toggle="collapse" data-bs-target="#faq-collapse-{{ $i }}" aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}" aria-controls="faq-collapse-{{ $i }}" style="font-size: 1.05rem;">
+                {{ $faq.question }}
+              </button>
+            </h3>
+            <div id="faq-collapse-{{ $i }}" class="accordion-collapse collapse {{ if eq $i 0 }}show{{ end }}" aria-labelledby="faq-heading-{{ $i }}" data-bs-parent="#homepageFaq">
+              <div class="accordion-body text-muted" style="line-height: 1.7; font-size: 0.98rem;">
+                {{ $faq.answer | markdownify }}
+              </div>
+            </div>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- /faq section -->
 
 <!-- call to action -->
 {{ with .Params.call_to_action }}
