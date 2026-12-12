@@ -3,8 +3,9 @@
 
     1. the Cal.com popup embed (previously pasted into seven layouts),
     2. last-tagged-touch attribution (UTM / fbclid) kept in localStorage,
-    3. contact + landing forms -> funnel API, with a shared event_id so the
-       browser pixel and the server-side Conversions API count ONE lead,
+    3. contact + landing + guide forms -> funnel API, with a shared event_id so
+       the browser pixel and the server-side Conversions API count ONE event
+       (Lead by default; a form overrides it with data-df-event),
     4. Cal.com clicks -> Contact, successful bookings -> Lead + Schedule.
 
   Server half: shared-marketing-email-ecommerce-endpoint, site `datafortress`
@@ -91,14 +92,14 @@
     zh: '谢谢。我们已收到您的留言，将在一个工作日内回复。',
     hi: 'धन्यवाद। हमें आपका संदेश मिल गया है; हम एक कार्यदिवस में उत्तर देंगे।'
   };
-  function banner() {
+  function banner(text) {
     var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
     var el = document.createElement('div');
     el.setAttribute('role', 'status');
     el.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:99999;' +
       'max-width:92vw;background:#0aa8a7;color:#fff;padding:14px 22px;border-radius:10px;' +
       'box-shadow:0 8px 30px rgba(0,0,0,.25);font-weight:600;text-align:center';
-    el.textContent = THANKS[lang] || THANKS.en;
+    el.textContent = text || THANKS[lang] || THANKS.en;
     document.body.appendChild(el);
     setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 9000);
   }
@@ -121,6 +122,8 @@
         try {
           sessionStorage.setItem('df_lead_eid', eventId);
           sessionStorage.setItem('df_lead_src', (src && src.value) || 'contact_form');
+          sessionStorage.setItem('df_lead_ev', form.getAttribute('data-df-event') || 'Lead');
+          sessionStorage.setItem('df_lead_thanks', form.getAttribute('data-df-thanks') || '');
         } catch (e) {}
         // The funnel API reads these straight off the post (see attribution.py).
         setField(form, 'event_id', eventId);
@@ -139,18 +142,22 @@
     // Back from the funnel API: the lead is stored. Fire the browser half now,
     // with the id the server used, then clean the URL so a reload cannot refire it.
     if (q(SENT_FLAG) === '1') {
-      var eventId = null, source = 'contact_form';
+      var eventId = null, source = 'contact_form', name = 'Lead', thanks = '';
       try {
         eventId = sessionStorage.getItem('df_lead_eid');
         source = sessionStorage.getItem('df_lead_src') || source;
+        name = sessionStorage.getItem('df_lead_ev') || name;
+        thanks = sessionStorage.getItem('df_lead_thanks') || thanks;
         sessionStorage.removeItem('df_lead_eid');
+        sessionStorage.removeItem('df_lead_ev');
+        sessionStorage.removeItem('df_lead_thanks');
         sessionStorage.removeItem('df_lead_src');
       } catch (e) {}
       if (eventId) {
-        track('Lead', { source: source }, eventId);
-        gaEvent('generate_lead', { source: source });
+        track(name, { source: source }, eventId);
+        gaEvent(name === 'Lead' ? 'generate_lead' : 'sign_up', { source: source });
       }
-      banner();
+      banner(thanks);
       try {
         var u = new URL(location.href);
         u.searchParams.delete(SENT_FLAG);

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<!--
+  Source of static/downloads/private-ai-checklist.pdf. Re-render after editing:
+  google-chrome --headless --disable-gpu --no-pdf-header-footer \
+    --print-to-pdf=static/downloads/private-ai-checklist.pdf lead-magnets/private-ai-checklist.html
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Private AI Checklist for Regulated Teams</title>
+<style>
+  @page { size: Letter; margin: 18mm 18mm 20mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Arial, "Liberation Sans", sans-serif; color: #14232b; font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 27pt; line-height: 1.15; margin: 0 0 10px; color: #0b3440; }
+  h2 { font-size: 13.5pt; color: #0b3440; border-bottom: 2px solid #0aa8a7; padding-bottom: 3px; margin: 22px 0 8px; break-after: avoid; }
+  p { margin: 0 0 8px; }
+  .brand { font-weight: 700; color: #0aa8a7; letter-spacing: .04em; font-size: 10pt; margin-bottom: 22px; }
+  .lead { font-size: 12pt; color: #33505c; }
+  .note { font-size: 8.8pt; color: #5b7079; }
+  ul.check { list-style: none; padding: 0; margin: 6px 0 10px; }
+  ul.check li { position: relative; padding-left: 22px; margin-bottom: 6px; break-inside: avoid; }
+  ul.check li::before { content: ""; position: absolute; left: 1px; top: 3px; width: 10px; height: 10px; border: 1.5px solid #0aa8a7; border-radius: 2px; }
+  .ref { color: #5b7079; font-size: 8.8pt; white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 9.6pt; break-inside: avoid; }
+  th, td { border: 1px solid #c9dadd; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #e8f6f6; }
+  .box { background: #e8f6f6; border-left: 4px solid #0aa8a7; padding: 10px 14px; margin: 12px 0; break-inside: avoid; }
+  .cta { break-inside: avoid; }
+  a { color: #087f7e; }
+</style>
+</head>
+<body>
+
+<div class="brand">DATAFORTRESS.CLOUD</div>
+<h1>The Private AI Checklist for Regulated Teams</h1>
+<p class="lead">Questions to answer before patient or client data reaches a language model. Written for technology, data and compliance leads in healthcare, biotech, fintech and wealth management.</p>
+<p class="note">Engineering guidance, not legal advice. Confirm your obligations with your counsel or privacy officer. Regulatory status as of December 2026.</p>
+
+<div class="box"><strong>How to use it.</strong> Go through it with one concrete use case in mind (for example "summarise intake notes" or "answer questions over client files"). Every box you cannot tick is a task for your project plan, and most are far cheaper to solve before the pilot than after it.</div>
+
+<h2>1. Map where the data goes</h2>
+<p>A language-model feature creates more copies of your data than the database behind it.</p>
+<ul class="check">
+  <li>We have listed every place regulated data lands: prompts, retrieved documents, model outputs, application and proxy logs, traces, embeddings, vector indexes, caches and backups.</li>
+  <li>We treat derived data (embeddings, summaries, fine-tuning sets) with the same care as its source.</li>
+  <li>Each of those places has an owner, a retention period and a tested way to delete a record.</li>
+  <li>We know which region the model runs in and whether prompts are stored or used for training.</li>
+</ul>
+
+<h2>2. Contracts before the first prompt</h2>
+<ul class="check">
+  <li>Every vendor that creates, receives, maintains or transmits PHI for us has signed a Business Associate Agreement, including model, hosting, logging and monitoring vendors. <span class="ref">45 CFR 164.502(e), 164.504(e)</span></li>
+  <li>We checked that the BAA covers the specific product and features we use. Many vendors exclude preview features or consumer plans.</li>
+  <li>Cloud storage counts even when the data is encrypted and the provider holds no key (HHS guidance on cloud computing).</li>
+  <li>Engineers cannot switch a new model endpoint on without it being reviewed.</li>
+</ul>
+
+<h2>3. Technical safeguards</h2>
+<p>The HIPAA Security Rule names five. <span class="ref">45 CFR 164.312</span></p>
+<ul class="check">
+  <li><strong>Access control:</strong> every person and service has its own identity; there is an emergency-access procedure; sessions expire; data is encrypted at rest, or we documented why not and what we do instead.</li>
+  <li><strong>Audit controls:</strong> we can answer "who asked what, which records were retrieved, what came back" for a given day.</li>
+  <li><strong>Integrity:</strong> records cannot be altered or destroyed without it being detected.</li>
+  <li><strong>Authentication:</strong> we verify that a person or service is who it claims to be before it reaches the model or the index.</li>
+  <li><strong>Transmission security:</strong> data is encrypted in transit, including between internal services.</li>
+</ul>
+<p class="note">"Addressable" does not mean optional: implement the measure, or document why it is not reasonable and appropriate and what you do instead (45 CFR 164.306(d)).</p>
+
+<h2>4. Risk analysis</h2>
+<ul class="check">
+  <li>The AI system appears in our written security risk analysis, with its data flows and threats. <span class="ref">45 CFR 164.308(a)(1)(ii)(A)</span></li>
+  <li>We considered prompt injection through documents and emails the system reads.</li>
+  <li>The model cannot take actions (send, write, delete) with more rights than the person it acts for.</li>
+  <li>We have a date to review this again, and a trigger list: new model, new data source, new tool.</li>
+</ul>
+
+<h2>5. Minimum necessary, enforced by retrieval</h2>
+<p>If the search index can see everything, every user of the assistant can see everything. <span class="ref">45 CFR 164.502(b)</span></p>
+<ul class="check">
+  <li>Retrieval applies the asking user's permissions before any text reaches the model, not afterwards.</li>
+  <li>Permission changes in the source system reach the index within a known time.</li>
+  <li>Only the fields the task needs are sent to the model.</li>
+</ul>
+
+<h2>6. De-identification, if you rely on it</h2>
+<ul class="check">
+  <li>We use one of the two methods HIPAA recognises: Safe Harbor (all 18 identifier types removed) or a documented Expert Determination. <span class="ref">45 CFR 164.514(b)</span></li>
+  <li>For free text we measured how often identifiers slip through, on our own documents.</li>
+  <li>Until that is proven, we treat the text as PHI.</li>
+</ul>
+
+<h2>7. Wealth managers, broker-dealers and other SEC-covered firms</h2>
+<p>The 2024 amendments to Regulation S-P apply to larger entities since December 3, 2025 and to smaller ones since June 3, 2026.</p>
+<ul class="check">
+  <li>Our incident response program covers the AI system and the customer information in it.</li>
+  <li>We can notify affected individuals as soon as practicable and no later than 30 days after becoming aware of unauthorised access or use.</li>
+  <li>Our service providers, including AI vendors, are overseen and must notify us within 72 hours of a breach.</li>
+</ul>
+
+<h2>8. What may change next</h2>
+<p>In January 2025 HHS proposed an overhaul of the HIPAA Security Rule that would, among other things, remove most of the "addressable" flexibility and require encryption and multi-factor authentication. It is <strong>not final</strong> as of December 2026. Building encryption and MFA in now avoids rework.</p>
+
+<h2>9. Pick the architecture last</h2>
+<table>
+  <tr><th>Option</th><th>Fits when</th><th>Watch for</th></tr>
+  <tr><td><strong>Vendor model API</strong> under a BAA, with no or short retention</td><td>You need the strongest models and want to ship quickly.</td><td>Which endpoints and features the agreement covers; what is logged for abuse monitoring.</td></tr>
+  <tr><td><strong>Managed model inside your cloud tenant</strong></td><td>Your data already lives in that cloud and its BAA covers the model service.</td><td>Region availability, cross-region routing, your own logging.</td></tr>
+  <tr><td><strong>Open-weight model on your own infrastructure</strong></td><td>Data must not leave your environment, or volume is high and steady.</td><td>You operate GPUs, patching, access control and evaluation yourself.</td></tr>
+</table>
+<ul class="check">
+  <li>We have a test set from our own documents and a pass mark, so we can compare options and notice regressions.</li>
+  <li>We can swap the model without rebuilding the application.</li>
+</ul>
+
+<div class="cta">
+<h2>Want a second pair of eyes?</h2>
+<p>DataFortress builds data platforms and private AI for organisations where compliance has a veto. Selected work:</p>
+<ul>
+  <li>A medical data warehouse for the Buchinger Wilhelmi clinic group.</li>
+  <li>A Trino data warehouse for Atruvia, under BaFin-regulated conditions.</li>
+  <li>Data-flow architecture for Volkswagen and a worldwide VM backup solution for BMW, both via HPE.</li>
+  <li>Contributions to Google's TimesFM time-series model.</li>
+</ul>
+<p>In a <strong>free 30-minute audit</strong> we take one of your use cases, go through the boxes you could not tick and tell you what we would do first. We sign BAAs.</p>
+<p><a href="https://cal.com/datafortress-justin/audit">cal.com/datafortress-justin/audit</a> &nbsp;·&nbsp; <a href="mailto:info@datafortress.cloud">info@datafortress.cloud</a> &nbsp;·&nbsp; <a href="https://datafortress.cloud">datafortress.cloud</a></p>
+<p class="note">Justin Güse, DataFortress.cloud GmbH, Gewerbestraße 13, 82064 Straßlach-Dingharting, Germany.</p>
+</div>
+</body>
+</html>
