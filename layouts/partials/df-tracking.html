@@ -5,7 +5,7 @@
     2. last-tagged-touch attribution (UTM / fbclid) kept in localStorage,
     3. contact + landing forms -> funnel API, with a shared event_id so the
        browser pixel and the server-side Conversions API count ONE lead,
-    4. Cal.com clicks -> Contact, successful bookings -> Schedule.
+    4. Cal.com clicks -> Contact, successful bookings -> Lead + Schedule.
 
   Server half: shared-marketing-email-ecommerce-endpoint, site `datafortress`
   (forms: /v1/forms/datafortress/*, bookings: /v1/calcom/datafortress).
@@ -42,18 +42,19 @@
   Cal("init", CAL_NS, { origin: "https://app.cal.com" });
   Cal.ns[CAL_NS]("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
 
-  // A booking is reported once by the browser (with the booking uid as eventID)
-  // and once by Cal.com's webhook -> funnel API (event_id "cal-<uid>"). Same id,
-  // so Meta keeps one. Without a uid the browser stays silent and the server
-  // event is the only one: firing without an id would count the booking twice.
+  // A booking is a Lead (what the ads optimise on) plus a Schedule. With the
+  // booking uid the Lead eventID is "cal-<uid>", the same id Cal.com's webhook ->
+  // funnel API uses, so Meta keeps one. Without a uid a local id is used: the
+  // booking must never go untracked just because the embed hides its uid.
   var booked = {};
   function onBooked(e) {
     var d = (e && e.detail && e.detail.data) || {};
     var b = d.booking || {};
-    var id = d.uid || b.uid || d.bookingUid || '';
-    if (!id || booked[id]) return;
+    var id = d.uid || b.uid || d.bookingUid || ('local-' + Date.now());
+    if (booked[id]) return;
     booked[id] = 1;
-    track('Schedule', { content_name: 'cal_booking' }, 'cal-' + id);
+    track('Lead', { source: 'cal_booking', content_name: 'cal_booking' }, 'cal-' + id);
+    track('Schedule', { content_name: 'cal_booking' }, 'cal-sched-' + id);
     gaEvent('schedule', { source: 'cal_booking' });
   }
   Cal.ns[CAL_NS]("on", { action: "bookingSuccessfulV2", callback: onBooked });
