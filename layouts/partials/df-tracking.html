@@ -1,0 +1,188 @@
+{{- /*
+  DataFortress conversion tracking. One copy for the whole site:
+
+    1. the Cal.com popup embed (previously pasted into seven layouts),
+    2. last-tagged-touch attribution (UTM / fbclid) kept in localStorage,
+    3. contact + landing forms -> funnel API, with a shared event_id so the
+       browser pixel and the server-side Conversions API count ONE lead,
+    4. Cal.com clicks -> Contact, successful bookings -> Schedule.
+
+  Server half: shared-marketing-email-ecommerce-endpoint, site `datafortress`
+  (forms: /v1/forms/datafortress/*, bookings: /v1/calcom/datafortress).
+*/ -}}
+<script>
+(function () {
+  var CAL_NS = "30min"; // embed instance label (data-cal-namespace); not the event slug
+
+  // ---------------------------------------------------------------- helpers
+  function track(name, params, eventId) {
+    try {
+      if (!window.fbq) return;
+      if (eventId) fbq('track', name, params || {}, { eventID: eventId });
+      else fbq('track', name, params || {});
+    } catch (e) {}
+  }
+  function gaEvent(name, params) {
+    try { if (window.gtag) gtag('event', name, params || {}); } catch (e) {}
+  }
+  function q(key) {
+    try { return new URLSearchParams(location.search).get(key) || ''; } catch (e) { return ''; }
+  }
+  function cookie(name) {
+    var m = document.cookie.match('(?:^|; )' + name + '=([^;]*)');
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+  function uid() {
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    return String(Date.now()) + Math.random().toString(16).slice(2);
+  }
+
+  // ------------------------------------------------ 1. Cal.com popup embed
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+  Cal("init", CAL_NS, { origin: "https://app.cal.com" });
+  Cal.ns[CAL_NS]("ui", { "hideEventTypeDetails": false, "layout": "month_view" });
+
+  // A booking is reported once by the browser (with the booking uid as eventID)
+  // and once by Cal.com's webhook -> funnel API (event_id "cal-<uid>"). Same id,
+  // so Meta keeps one. Without a uid the browser stays silent and the server
+  // event is the only one: firing without an id would count the booking twice.
+  var booked = {};
+  function onBooked(e) {
+    var d = (e && e.detail && e.detail.data) || {};
+    var b = d.booking || {};
+    var id = d.uid || b.uid || d.bookingUid || '';
+    if (!id || booked[id]) return;
+    booked[id] = 1;
+    track('Schedule', { content_name: 'cal_booking' }, 'cal-' + id);
+    gaEvent('schedule', { source: 'cal_booking' });
+  }
+  Cal.ns[CAL_NS]("on", { action: "bookingSuccessfulV2", callback: onBooked });
+  Cal.ns[CAL_NS]("on", { action: "bookingSuccessful", callback: onBooked });
+
+  // ------------------------------------------- 2. last-tagged-touch for ads
+  var TOUCH_KEY = 'df_touch';
+  function readTouch() {
+    try { return JSON.parse(localStorage.getItem(TOUCH_KEY) || 'null'); } catch (e) { return null; }
+  }
+  var touch = readTouch();
+  var tagged = {
+    utm_source: q('utm_source'), utm_medium: q('utm_medium'), utm_campaign: q('utm_campaign'),
+    utm_content: q('utm_content'), utm_term: q('utm_term')
+  };
+  var clickId = q('fbclid') || q('gclid');
+  // A tagged visit replaces the stored touch; an untagged one only fills an empty slot.
+  if (tagged.utm_source || clickId || !touch) {
+    touch = Object.assign({}, tagged, {
+      ad_click_id: clickId, referrer: document.referrer,
+      landing_page: location.pathname, first_seen: new Date().toISOString()
+    });
+    try { localStorage.setItem(TOUCH_KEY, JSON.stringify(touch)); } catch (e) {}
+  }
+  touch = touch || {};
+
+  // --------------------------------------- 3. forms -> funnel API (+ pixel)
+  var SENT_FLAG = 'lead_sent';
+  var THANKS = {
+    en: 'Thank you. We received your message and will reply within one business day.',
+    de: 'Vielen Dank. Wir haben Ihre Nachricht erhalten und melden uns innerhalb eines Werktags.',
+    fr: 'Merci. Nous avons bien reçu votre message et répondrons sous un jour ouvré.',
+    es: 'Gracias. Hemos recibido su mensaje y responderemos en un día hábil.',
+    zh: '谢谢。我们已收到您的留言，将在一个工作日内回复。',
+    hi: 'धन्यवाद। हमें आपका संदेश मिल गया है; हम एक कार्यदिवस में उत्तर देंगे।'
+  };
+  function banner() {
+    var lang = (document.documentElement.lang || 'en').toLowerCase().split('-')[0];
+    var el = document.createElement('div');
+    el.setAttribute('role', 'status');
+    el.style.cssText = 'position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:99999;' +
+      'max-width:92vw;background:#0aa8a7;color:#fff;padding:14px 22px;border-radius:10px;' +
+      'box-shadow:0 8px 30px rgba(0,0,0,.25);font-weight:600;text-align:center';
+    el.textContent = THANKS[lang] || THANKS.en;
+    document.body.appendChild(el);
+    setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 9000);
+  }
+  function setField(form, name, value) {
+    var el = form.querySelector('input[name="' + name + '"]');
+    if (!el) {
+      el = document.createElement('input');
+      el.type = 'hidden';
+      el.name = name;
+      form.appendChild(el);
+    }
+    el.value = value || '';
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('form.contact-form-card').forEach(function (form) {
+      form.addEventListener('submit', function () {
+        var eventId = 'lead-' + uid();
+        var src = form.querySelector('input[name="source"]');
+        try {
+          sessionStorage.setItem('df_lead_eid', eventId);
+          sessionStorage.setItem('df_lead_src', (src && src.value) || 'contact_form');
+        } catch (e) {}
+        // The funnel API reads these straight off the post (see attribution.py).
+        setField(form, 'event_id', eventId);
+        setField(form, 'fbp', cookie('_fbp'));
+        setField(form, 'fbc', cookie('_fbc'));
+        setField(form, 'source_url', location.href);
+        ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term',
+         'ad_click_id', 'referrer', 'landing_page', 'first_seen'].forEach(function (k) {
+          setField(form, k, touch[k]);
+        });
+        // The API answers a form post with a 303 back to this page.
+        setField(form, '_next', location.pathname + '?' + SENT_FLAG + '=1');
+      });
+    });
+
+    // Back from the funnel API: the lead is stored. Fire the browser half now,
+    // with the id the server used, then clean the URL so a reload cannot refire it.
+    if (q(SENT_FLAG) === '1') {
+      var eventId = null, source = 'contact_form';
+      try {
+        eventId = sessionStorage.getItem('df_lead_eid');
+        source = sessionStorage.getItem('df_lead_src') || source;
+        sessionStorage.removeItem('df_lead_eid');
+        sessionStorage.removeItem('df_lead_src');
+      } catch (e) {}
+      if (eventId) {
+        track('Lead', { source: source }, eventId);
+        gaEvent('generate_lead', { source: source });
+      }
+      banner();
+      try {
+        var u = new URL(location.href);
+        u.searchParams.delete(SENT_FLAG);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    }
+  });
+
+  // --------------------------------------------- 4. Cal.com clicks -> Contact
+  // Capture phase: runs before Cal's own handler reads data-cal-config, so the
+  // click ids below ride along into the booking.
+  document.addEventListener('click', function (ev) {
+    var el = ev.target && ev.target.closest
+      ? ev.target.closest('[data-cal-link], a[href*="cal.com/datafortress-justin"]') : null;
+    if (!el) return;
+    var link = el.getAttribute('data-cal-link') || el.getAttribute('href') || 'cal';
+    track('Contact', { source: link });
+    gaEvent('schedule', { source: link });
+
+    if (!el.hasAttribute('data-cal-link')) return;
+    var cfg = {};
+    try { cfg = JSON.parse(el.getAttribute('data-cal-config') || '{}'); } catch (e) {}
+    var ids = {
+      fbc: cookie('_fbc'), fbp: cookie('_fbp'),
+      utm_source: touch.utm_source, utm_medium: touch.utm_medium,
+      utm_campaign: touch.utm_campaign, utm_content: touch.utm_content
+    };
+    Object.keys(ids).forEach(function (k) {
+      if (!ids[k]) return;
+      cfg[k] = ids[k];                    // prefills a hidden booking question of that name
+      cfg['metadata[' + k + ']'] = ids[k]; // or lands in the booking's metadata
+    });
+    el.setAttribute('data-cal-config', JSON.stringify(cfg));
+  }, true);
+})();
+</script>

@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: '预约免费企业战略咨询'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
     label: '查看案例研究'
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: '预约企业战略咨询'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
 ---
 
 ## 为什么选择 DataFortress.cloud？
@@ -206,4 +206,4 @@ final_cta:
 - **PB 级规模**：利用微服务和自动扩展处理海量数据。
 - **快速投资回报**：90-120 天内产生可衡量的结果。
 
-准备好变革您的数据基础设施了吗？立即[预约免费企业战略咨询](https://cal.com/datafortress-justin/15min)。
+准备好变革您的数据基础设施了吗？立即[预约免费企业战略咨询](https://cal.com/datafortress-justin/audit)。

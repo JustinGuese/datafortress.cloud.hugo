@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: 'Kostenloses Strategiegespräch buchen'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
     label: 'Fallstudien ansehen'
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: 'Kostenloses Strategiegespräch buchen'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
 ---
 
 ## Warum DataFortress.cloud wählen?
@@ -206,4 +206,4 @@ Wir helfen compliance-orientierten globalen Unternehmen, verborgene Umsätze in 
 - **Petabyte-Bereich**: Bewältigen Sie massive Datenvolumina mit Microservices und Autoscaling.
 - **Schneller ROI**: Messbare Ergebnisse innerhalb von 90-120 Tagen.
 
-Bereit, Ihre Dateninfrastruktur zu transformieren? [Buchen Sie noch heute Ihr kostenloses Strategiegespräch](https://cal.com/datafortress-justin/15min).
+Bereit, Ihre Dateninfrastruktur zu transformieren? [Buchen Sie noch heute Ihr kostenloses Strategiegespräch](https://cal.com/datafortress-justin/audit).

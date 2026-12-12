@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: 'Book Your Free Enterprise Strategy Call'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
     label: 'See Case Studies'
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: 'Book Your Enterprise Strategy Call'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
 ---
 
 ## Why Choose DataFortress.cloud?
@@ -206,4 +206,4 @@ We help compliance-driven global enterprises unlock hidden revenue in their data
 - **Petabyte-Scale**: Handle massive data volumes with microservices and autoscaling
 - **Quick ROI**: Measurable results within 90-120 days
 
-Ready to transform your data infrastructure? [Book your free enterprise strategy call](https://cal.com/datafortress-justin/15min) today.
+Ready to transform your data infrastructure? [Book your free enterprise strategy call](https://cal.com/datafortress-justin/audit) today.

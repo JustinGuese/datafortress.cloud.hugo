@@ -21,7 +21,15 @@ enable_hero3d = true
 # Main Sections
 mainSections = ["blog"]
 # contact form action
-contact_form_action = "https://formspree.io/mknvkdpr" # contact form works with [https://airform.io/] or [https://formspree.io]
+# Contact forms post to the funnel API (shared-marketing-email-ecommerce-endpoint, site `datafortress`):
+# stores the lead, mails it, and reports it to Meta server-side (Conversions API).
+contact_form_action = "https://ecommerce-api.datafortress.cloud/v1/forms/datafortress/contact"
+# the enterprise landing page's forms
+landing_form_action = "https://ecommerce-api.datafortress.cloud/v1/forms/datafortress/landing"
+# Cal.com event type behind every "book a call" button (free 30-min audit).
+# Its own event type on purpose: konforme-ki books on 30min, and a shared slug
+# would credit this site's bookings to that pixel.
+cal_link = "datafortress-justin/audit"
 # demo form action
 demo_form_action = "https://formspree.io/mknvkdpr" # demo form works with [https://airform.io/] or [https://formspree.io]
 # career form action

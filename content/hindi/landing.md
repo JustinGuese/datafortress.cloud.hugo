@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: 'अपनी निःशुल्क एंटरप्राइज रणनीति कॉल बुक करें'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
     label: 'केस स्टडीज देखें'
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: 'अपनी एंटरप्राइज रणनीति कॉल बुक करें'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
 ---
 
 ## DataFortress.cloud क्यों चुनें?
@@ -206,4 +206,4 @@ final_cta:
 - **पेटाबाइट-स्केल**: माइक्रोसर्विसेज और ऑटोस्केलिंग के साथ विशाल डेटा वॉल्यूम को संभालें
 - **त्वरित ROI**: 90-120 दिनों के भीतर मापने योग्य परिणाम
 
-अपने डेटा इन्फ्रास्ट्रक्चर को बदलने के लिए तैयार हैं? आज ही [अपनी निःशुल्क एंटरप्राइज रणनीति कॉल बुक करें](https://cal.com/datafortress-justin/15min)।
+अपने डेटा इन्फ्रास्ट्रक्चर को बदलने के लिए तैयार हैं? आज ही [अपनी निःशुल्क एंटरप्राइज रणनीति कॉल बुक करें](https://cal.com/datafortress-justin/audit)।

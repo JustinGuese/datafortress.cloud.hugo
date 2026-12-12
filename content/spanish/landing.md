@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: "Reserve su llamada gratuita de estrategia empresarial"
-    link: "https://cal.com/datafortress-justin/15min"
+    link: "https://cal.com/datafortress-justin/audit"
   button_secondary:
     enable: true
     label: "Ver casos de estudio"
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: "Reserve su llamada de estrategia empresarial"
-    link: "https://cal.com/datafortress-justin/15min"
+    link: "https://cal.com/datafortress-justin/audit"
 
 ---
 
@@ -207,4 +207,4 @@ Ayudamos a las empresas globales impulsadas por el cumplimiento a desbloquear in
 - **Escala de Petabytes**: maneje volúmenes masivos de datos con microservicios y escalado automático.
 - **ROI rápido**: resultados medibles en 90-120 días.
 
-¿Listo para transformar su infraestructura de datos? [Reserve hoy mismo su llamada de estrategia empresarial gratuita](https://cal.com/datafortress-justin/15min).
+¿Listo para transformar su infraestructura de datos? [Reserve hoy mismo su llamada de estrategia empresarial gratuita](https://cal.com/datafortress-justin/audit).

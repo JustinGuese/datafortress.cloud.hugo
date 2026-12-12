@@ -57,7 +57,7 @@
 
         <!-- Action CTAs -->
         <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
-          <button type="button" class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-lg magnetic" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.05rem; border-radius: 8px;">
+          <button type="button" class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-lg magnetic" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.05rem; border-radius: 8px;">
             <i class="fas fa-calendar-alt me-2"></i> Book a Free 1-Hr Architecture Review
           </button>
           <a href="/case-studies/" title="See selected case studies" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold magnetic" style="border-color: rgba(255,255,255,0.3); font-size: 1.05rem; border-radius: 8px;">
@@ -333,7 +333,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     <!-- Extra CTA button below feature items -->
     <div class="text-center mt-5">
-      <button type="button" class="btn btn-primary px-4 py-3 fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;">
+      <button type="button" class="btn btn-primary px-4 py-3 fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; border-radius: 8px;">
         Discuss Your Architecture Stack →
       </button>
     </div>
@@ -490,7 +490,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">Free</div>
             <p class="text-muted small mb-4" style="line-height: 1.6;">A 1-hour conversation. If there's no fit, I tell you and refer someone better.</p>
           </div>
-          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book Discovery</button>
+          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book Discovery</button>
         </div>
       </div>
       <div class="col-md-4">
@@ -501,7 +501,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">€190 <span style="font-size:1rem; font-weight:600; color:#666;">/ hr</span></div>
             <p class="text-muted small mb-4" style="line-height: 1.6;">Architecture reviews, code audits, BaFin / GDPR design sessions. Billed in 1-hour blocks, no minimum retainer.</p>
           </div>
-          <button type="button" class="btn btn-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background:#0aa8a7; border-color:#0aa8a7;">Book Hourly Review</button>
+          <button type="button" class="btn btn-primary btn-sm fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background:#0aa8a7; border-color:#0aa8a7;">Book Hourly Review</button>
         </div>
       </div>
       <div class="col-md-4">
@@ -511,7 +511,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">From €15K</div>
             <p class="text-muted small mb-4" style="line-height: 1.6;">1–3 week deep-dive with written deliverable, or longer fractional-architect retainer. Quoted per scope.</p>
           </div>
-          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Request Scope Quote</button>
+          <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Request Scope Quote</button>
         </div>
       </div>
     </div>
@@ -611,7 +611,7 @@ document.addEventListener("DOMContentLoaded", function () {
       <div class="col-lg-8">
         <h2 class="section-title text-white fw-bold mb-4 display-5" style="font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h2>
         {{with .content }}<p class="mb-5 text-white-50 lead" style="line-height: 1.6;">{{ . | markdownify }}</p>{{ end }}
-        <button type="button" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg magnetic" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.1rem; border-radius: 8px;">
+        <button type="button" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg magnetic" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.1rem; border-radius: 8px;">
           <i class="fas fa-bolt me-2"></i> Book Your Free 1-Hour Architecture Review
         </button>
       </div>
@@ -624,7 +624,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <!-- scroll-triggered mini-CTA -->
 <div id="scroll-cta" style="position:fixed; bottom:20px; right:20px; z-index:9999; background:#0aa8a7; color:#fff; padding:1rem 1.4rem; border-radius:.8rem; box-shadow:0 10px 30px rgba(0,0,0,0.25); cursor:pointer; transform:translateY(120%); opacity:0; transition:transform .3s ease, opacity .3s ease; max-width:320px; font-size:.9rem; font-weight:600;"
-     data-cal-link="datafortress-justin/30min"
+     data-cal-link="{{ site.Params.cal_link }}"
      data-cal-namespace="30min"
      data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
      role="button"
@@ -659,13 +659,6 @@ document.addEventListener("DOMContentLoaded", function () {
     try { sessionStorage.setItem('df_scroll_cta_dismissed','1'); } catch(e){}
   });
 })();
-</script>
-
-<!-- Cal.com embed (popup on data-cal-link buttons) -->
-<script type="text/javascript">
-(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-Cal("init", "30min", {origin:"https://app.cal.com"});
-Cal.ns["30min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
 </script>
 
 {{ end }}

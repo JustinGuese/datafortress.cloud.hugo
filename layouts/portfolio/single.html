@@ -84,17 +84,11 @@
       <div class="col-md-8">
         <h2 class="section-title text-white mb-3">Have a project like this?</h2>
         <p class="mb-4 text-white-50">In 60 minutes I'll find €100K+ in compliance risk, cloud waste, or scaling headroom — or I tell you so and walk away.</p>
-        <button type="button" class="btn btn-primary m-1" data-cal-link="datafortress-justin/30min" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a free 1-hr architecture review</button>
+        <button type="button" class="btn btn-primary m-1" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a free 1-hr architecture review</button>
         <a href="{{ "contact/" | relLangURL }}" class="btn btn-outline-light m-1">Contact us</a>
       </div>
     </div>
   </div>
 </section>
-
-<script type="text/javascript">
-(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ar);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
-Cal("init", "30min", {origin:"https://app.cal.com"});
-Cal.ns["30min"]("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
-</script>
 
 {{ end }}

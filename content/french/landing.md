@@ -14,7 +14,7 @@ banner:
   button_primary:
     enable: true
     label: 'Réservez votre appel stratégique gratuit'
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
     label: 'Voir les études de cas'
@@ -181,7 +181,7 @@ final_cta:
   button:
     enable: true
     label: "Réservez votre appel stratégique d'entreprise"
-    link: 'https://cal.com/datafortress-justin/15min'
+    link: 'https://cal.com/datafortress-justin/audit'
 ---
 
 ## Pourquoi choisir DataFortress.cloud ?
@@ -206,4 +206,4 @@ Nous aidons les entreprises mondiales axées sur la conformité à libérer les 
 - **Échelle pétaoctet** : Gérez des volumes de données massifs avec des microservices et l'autoscaling.
 - **ROI rapide** : Résultats mesurables en 90 à 120 jours.
 
-Prêt à transformer votre infrastructure de données ? [Réservez votre appel stratégique gratuit](https://cal.com/datafortress-justin/15min) dès aujourd'hui.
+Prêt à transformer votre infrastructure de données ? [Réservez votre appel stratégique gratuit](https://cal.com/datafortress-justin/audit) dès aujourd'hui.
