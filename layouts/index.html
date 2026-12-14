@@ -33,9 +33,9 @@
 
         <!-- Specificity Offer / Guarantee -->
         <div class="mb-5 p-3 rounded-3 mx-auto" style="max-width: 780px; background: rgba(10,168,167,0.08); border: 1px solid rgba(10,168,167,0.3); backdrop-filter: blur(8px);">
-          <span class="text-primary fw-bold text-uppercase" style="font-size: 0.72rem; letter-spacing: 0.1em; display: block; margin-bottom: 0.3rem;">The 60-Minute Guarantee</span>
+          <span class="text-primary fw-bold text-uppercase" style="font-size: 0.72rem; letter-spacing: 0.1em; display: block; margin-bottom: 0.3rem;">The 30-Minute Guarantee</span>
           <p class="mb-0 text-white" style="font-weight: 600; font-size: 1.05rem;">
-            In 60 minutes I'll surface €100K+ in compliance risk, cloud waste, or scaling headroom — or I walk.
+            In 30 minutes I'll surface €100K+ in compliance risk, cloud waste, or scaling headroom — or I walk.
           </p>
         </div>
 
@@ -50,15 +50,15 @@
             <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">Replicated for VW / BMW / HPE</div>
           </div>
           <div class="col-4 p-3 rounded-2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);">
-            <div style="font-size: 2rem; font-weight: 800; color: #0aa8a7; font-family: 'JetBrains Mono', monospace;">4</div>
-            <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">Open-source contributions<br>(Google TimesFM)</div>
+            <div style="font-size: 2rem; font-weight: 800; color: #0aa8a7; font-family: 'JetBrains Mono', monospace;">5.0★</div>
+            <div style="font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,0.7); font-weight: 600; margin-top: 0.2rem;">Client rating<br>on Upwork</div>
           </div>
         </div>
 
         <!-- Action CTAs -->
         <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
           <button type="button" class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-lg magnetic" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.05rem; border-radius: 8px;">
-            <i class="fas fa-calendar-alt me-2"></i> Book a Free 1-Hr Architecture Review
+            <i class="fas fa-calendar-alt me-2"></i> Book a Free 30-Min Architecture Review
           </button>
           <a href="/case-studies/" title="See selected case studies" class="btn btn-outline-light btn-lg px-4 py-3 fw-bold magnetic" style="border-color: rgba(255,255,255,0.3); font-size: 1.05rem; border-radius: 8px;">
             Explore Case Studies <i class="fas fa-arrow-right ms-2"></i>
@@ -227,11 +227,11 @@ document.addEventListener("DOMContentLoaded", function () {
     <div class="text-center">
       <small class="text-muted d-block mb-2" style="letter-spacing:.12em; text-transform:uppercase; font-size:.72rem; font-weight:700;">Open-source contributions</small>
       <div class="d-flex flex-wrap justify-content-center align-items-center gap-3" style="font-size:.88rem; font-weight:600;">
-        <a href="https://github.com/google-research/timesfm" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Google Research / TimesFM</a>
+        <a href="https://github.com/google-research/timesfm/pull/52" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Google Research / TimesFM</a>
         <span class="text-muted">·</span>
-        <a href="https://github.com/hetznercloud/csi-driver" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Hetzner CSI Driver</a>
+        <a href="https://github.com/hetznercloud/csi-driver/pull/342" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Hetzner CSI Driver</a>
         <span class="text-muted">·</span>
-        <a href="https://github.com/bitnami/charts" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Bitnami Helm Charts</a>
+        <a href="https://github.com/bitnami/charts/pull/8072" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fab fa-github me-1 text-primary"></i>Bitnami Helm Charts</a>
         <span class="text-muted">·</span>
         <a href="https://www.anthropic.com/" target="_blank" rel="noopener" class="text-decoration-none text-dark me-2"><i class="fas fa-brain me-1 text-primary"></i>Anthropic OSS Program</a>
         <span class="text-muted">·</span>
@@ -464,6 +464,7 @@ document.addEventListener("DOMContentLoaded", function () {
             </div>
           </figcaption>
         </figure>
+        <div class="mt-4">{{ partial "client-review.html" . }}</div>
       </div>
     </div>
   </div>
@@ -486,7 +487,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <div>
             <div class="text-uppercase text-muted mb-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Discovery Call</div>
             <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">Free</div>
-            <p class="text-muted small mb-4" style="line-height: 1.6;">A 1-hour conversation. If there's no fit, I tell you and refer someone better.</p>
+            <p class="text-muted small mb-4" style="line-height: 1.6;">A 30-minute conversation. If there's no fit, I tell you and refer someone better.</p>
           </div>
           <button type="button" class="btn btn-outline-primary btn-sm fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book Discovery</button>
         </div>
@@ -496,7 +497,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:#0aa8a7; color:#fff; padding:3px 12px; border-radius:12px; font-size:.7rem; font-weight:700; letter-spacing:.08em;">MOST COMMON</div>
           <div>
             <div class="text-uppercase text-muted mb-2 mt-2" style="font-size:.75rem; letter-spacing:.1em; font-weight:700;">Hourly Consulting</div>
-            <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">€190 <span style="font-size:1rem; font-weight:600; color:#666;">/ hr</span></div>
+            <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">$250 <span style="font-size:1rem; font-weight:600; color:#666;">/ hr</span></div>
             <p class="text-muted small mb-4" style="line-height: 1.6;">Architecture reviews, code audits, BaFin / GDPR design sessions. Billed in 1-hour blocks, no minimum retainer.</p>
           </div>
           <button type="button" class="btn btn-primary btn-sm fw-bold" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background:#0aa8a7; border-color:#0aa8a7;">Book Hourly Review</button>
@@ -532,7 +533,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <div class="p-4 bg-light rounded-3 h-100 border">
           <div class="mb-3" style="font-size:2.2rem; font-weight:800; color:#0aa8a7; font-family: 'JetBrains Mono', monospace;">01</div>
           <h4 class="h5 mb-3 fw-bold" style="color:#111;">Discovery Call</h4>
-          <p class="mb-0 text-muted small" style="line-height: 1.6;">A 1-hour conversation. Your stack, your constraints, the goal. We leave with a sharp problem statement — or we tell you this isn't a fit and refer someone better.</p>
+          <p class="mb-0 text-muted small" style="line-height: 1.6;">A 30-minute conversation. Your stack, your constraints, the goal. We leave with a sharp problem statement — or we tell you this isn't a fit and refer someone better.</p>
         </div>
       </div>
       <div class="col-md-4">
@@ -570,7 +571,7 @@ document.addEventListener("DOMContentLoaded", function () {
           {{ $faqList := slice
             (dict "question" "Do you work on-premise or only in public cloud?" "answer" "Both. A large share of our work is 100% on-premise Kubernetes/OpenShift for clients in regulated industries (BaFin-supervised banking, healthcare, automotive) where public cloud is either too costly or not permitted. We also architect AWS, GCP, Hetzner, and hybrid deployments where the constraints allow it.")
             (dict "question" "Are you BaFin- and GDPR-aware?" "answer" "Yes. We have run BaFin-supervised infrastructure for Germany's largest cooperative banking network and survived reportable-event windows under 2-hour federal deadlines. Defense-in-depth, audit trails, data residency, and on-premise deployments are core to how we work.")
-            (dict "question" "How does pricing work?" "answer" "Engagements start with a free 1-hour discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one.")
+            (dict "question" "How does pricing work?" "answer" "Engagements start with a free 30-minute discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one.")
             (dict "question" "Can you fine-tune LLMs on private data without sending it to public APIs?" "answer" "Yes. We run fine-tuning workloads on Kubernetes-managed GPU clusters fully on-premise for clients whose data cannot leave the building. This includes the orchestration, evaluation harnesses, and ongoing model lifecycle management.")
           }}
           {{ with .Params.faq_section }}
@@ -610,7 +611,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <h2 class="section-title text-white fw-bold mb-4 display-5" style="font-family: 'Fraunces', serif;">{{ .title | markdownify }}</h2>
         {{with .content }}<p class="mb-5 text-white-50 lead" style="line-height: 1.6;">{{ . | markdownify }}</p>{{ end }}
         <button type="button" class="btn btn-primary btn-lg px-5 py-3 fw-bold shadow-lg magnetic" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' style="background: #0aa8a7; border-color: #0aa8a7; font-size: 1.1rem; border-radius: 8px;">
-          <i class="fas fa-bolt me-2"></i> Book Your Free 1-Hour Architecture Review
+          <i class="fas fa-bolt me-2"></i> Book Your Free 30-Minute Architecture Review
         </button>
       </div>
     </div>
@@ -626,9 +627,9 @@ document.addEventListener("DOMContentLoaded", function () {
      data-cal-namespace="30min"
      data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
      role="button"
-     aria-label="Book a free 1-hour architecture review">
+     aria-label="Book a free 30-minute architecture review">
   <button type="button" id="scroll-cta-close" aria-label="Dismiss" style="position:absolute; top:6px; right:10px; background:none; border:none; color:rgba(255,255,255,0.85); font-size:1.1rem; cursor:pointer; padding:0;">×</button>
-  <div style="line-height:1.4;"><i class="fas fa-bolt me-1"></i> Free 1-hr architecture review<br><span style="font-weight:400; font-size:.8rem; opacity:.92;">€100K+ in findings — or I walk.</span></div>
+  <div style="line-height:1.4;"><i class="fas fa-bolt me-1"></i> Free 30-min architecture review<br><span style="font-weight:400; font-size:.8rem; opacity:.92;">€100K+ in findings — or I walk.</span></div>
 </div>
 <script>
 (function(){

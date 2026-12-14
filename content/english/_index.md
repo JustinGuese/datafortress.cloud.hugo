@@ -187,7 +187,7 @@ faq_section:
   - question: "Are you BaFin- and GDPR-aware?"
     answer: "Yes. We have run BaFin-supervised infrastructure for Germany's largest cooperative banking network and survived reportable-event windows under 2-hour federal deadlines. Defense-in-depth, audit trails, data residency, and on-premise deployments are core to how we work."
   - question: "How does pricing work?"
-    answer: "Engagements start with a free 1-hour discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one."
+    answer: "Engagements start with a free 30-minute discovery call. If there's fit, we propose a fixed-price 1-3 week audit with a written deliverable. Implementation engagements are scoped fixed-price or fractional architect retainer — no open-ended retainers unless you ask for one."
   - question: "Can you fine-tune LLMs on private data without sending it to public APIs?"
     answer: "Yes. We run fine-tuning workloads on Kubernetes-managed GPU clusters fully on-premise for clients whose data cannot leave the building. This includes the orchestration, evaluation harnesses, and ongoing model lifecycle management."
 
@@ -196,7 +196,7 @@ faq_section:
 call_to_action:
   enable : true
   title : "I don't just write code. I build fortresses for your data."
-  content : "<strong>Free 1-hour infrastructure audit.</strong> If we don't surface at least €100K in cost savings, compliance risk, or scaling headroom - we tell you so, and walk away. Based in Munich, available globally for BaFin-regulated, automotive, healthcare, and agentic-AI engagements."
+  content : "<strong>Free 30-minute infrastructure audit.</strong> If we don't surface at least €100K in cost savings, compliance risk, or scaling headroom - we tell you so, and walk away. Based in Munich, available globally for BaFin-regulated, automotive, healthcare, and agentic-AI engagements."
   button:
     enable : true
     label : "Book an Architecture Review"
