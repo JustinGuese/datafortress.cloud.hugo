@@ -1,0 +1,12 @@
+<header class="navigation">
+  <div class="container">
+    <nav class="navbar navbar-light d-flex justify-content-between align-items-center flex-nowrap">
+      <a class="navbar-brand" href="{{ site.BaseURL | relLangURL }}">
+        {{ partial "logo.html" }}
+      </a>
+      {{ if eq .Type "landing" }}
+      <button type="button" class="btn btn-sm btn-primary" data-cal-link="{{ site.Params.cal_link }}" data-cal-namespace="30min" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book my free audit</button>
+      {{ end }}
+    </nav>
+  </div>
+</header>

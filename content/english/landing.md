@@ -1,14 +1,14 @@
 ---
 date: '2024-12-20'
 draft: false
-title: 'Private AI & Data Platforms for Regulated Companies | DataFortress'
+title: 'Cut Your Data Platform and Cloud Costs | DataFortress'
 type: 'landing'
-description: 'Legal stopped your AI pilot? Senior engineers who built regulated data platforms for VW, BMW, Atruvia and a medical clinic group. Private LLMs, data warehouses and custom Kubernetes on your own infrastructure. BAAs signed. Fixed-price sprints, starting with a free 30-minute audit.'
+description: 'Your data platform costs too much. We replace expensive Hadoop and cloud setups with open-source data warehouses and Kubernetes, as we did for Atruvia. Fixed-price sprints, starting with a free 30-minute audit.'
 
 ######################### Banner / Hero #####################
 banner:
-  title: 'Legal Stopped Your AI Pilot? We Ship AI and Data Platforms That Compliance Signs Off On'
-  content: 'Private LLMs, data warehouses and custom Kubernetes that run **inside your environment**, so sensitive data never leaves your control. Built by the engineers behind regulated platforms at **VW, BMW, Atruvia and a medical clinic group**. **BAAs signed.** Fixed-price sprints, starting with a free 30-minute audit.'
+  title: 'Your Data Platform Costs Too Much. We Rebuild It for Less.'
+  content: 'We replace expensive Hadoop and cloud setups with **open-source data warehouses and Kubernetes**, as we did for **Atruvia**. Fixed-price sprints, starting with a free 30-minute audit.'
   video: 'videos/landing/dataprofitexpert.com - case study - vw solution.webm'
   video_thumbnail: 'images/video-popup.png'
   button_primary:
@@ -56,9 +56,19 @@ metrics:
 ######################### Case Studies #####################
 case_studies:
   enable: true
-  title: 'Regulated Platforms We Have Already Built'
+  title: 'Data Platforms We Have Already Built'
   content: "See how we've transformed data operations for global leaders"
   items:
+    - title: 'Atruvia / Volksbank: Expensive Hadoop Replaced With Open Source'
+      video: 'videos/landing/dataprofitexpert.com - case study - atruvia.webm'
+      challenge: 'Atruvia needed to replace an expensive Hadoop stack while handling millions of customer financial records.'
+      solution: 'We replaced the costly infrastructure with a modern open-source warehouse (Trino + S3), designed with microservice architecture.'
+      results: '**Reduced total TCO** while preserving regulatory compliance and handling vast amounts of finance data.'
+      cta:
+        enable: true
+        label: 'Learn More'
+        link: '/portfolio/atruvia--volksbank-data-warehouse'
+
     - title: 'VW / HPE: 64% Faster Sampling Process'
       video: 'videos/landing/dataprofitexpert.com - case study - vw solution.webm'
       challenge: 'VW needed to accelerate their material sampling process while maintaining strict VDA compliance standards.'
@@ -68,16 +78,6 @@ case_studies:
         enable: true
         label: 'Learn More'
         link: '/portfolio/vw-hpe-solution-architecture'
-
-    - title: 'Atruvia / Volksbank: BaFin-Compliant Cost Optimization'
-      video: 'videos/landing/dataprofitexpert.com - case study - atruvia.webm'
-      challenge: 'Atruvia needed to replace an expensive Hadoop stack while handling millions of customer financial records.'
-      solution: 'We replaced the costly infrastructure with a modern open-source warehouse (Trino + S3), designed with microservice architecture.'
-      results: '**Reduced total TCO** while preserving regulatory compliance and handling vast amounts of finance data.'
-      cta:
-        enable: true
-        label: 'Learn More'
-        link: '/portfolio/atruvia--volksbank-data-warehouse'
 
     - title: 'BMW / HPE: Global VM Backup at Scale'
       video: 'videos/landing/dataprofitexpert.com - case study - bmw.webm'
@@ -91,7 +91,7 @@ case_studies:
 
 ######################### Mid-Page Contact Form #####################
 contact_form_mid:
-  enable: true
+  enable: false
   title: 'Not Sure What Is Feasible on Your Data?'
   content: 'Tell us what you are trying to build. We reply within one business day with an honest read on what can be done without a compliance problem. Free, no obligation.'
   button_label: 'Request my free audit'
@@ -169,15 +169,15 @@ faq:
 ######################### Final Contact Form #####################
 contact_form_final:
   enable: true
-  title: 'Tell Us What You Want to Build'
+  title: 'Rather Write? Tell Us What You Run Today'
   content: "Send a few lines. We reply within one business day with an honest read on feasibility and a fixed-price quote if it makes sense."
   button_label: 'Send Message'
 
 ######################### Final CTA #####################
 final_cta:
   enable: true
-  title: "AI and Data Platforms Your Compliance Team Will Actually Approve"
-  content: 'Join VW, BMW, Porsche Holding and Atruvia in running regulated data on infrastructure they control. Book your free 30-minute audit.'
+  title: "Find Out What You Can Cut"
+  content: 'In 30 minutes I tell you what you can cut, what is risky and what to fix first. Free, no slides.'
   button:
     enable: true
     label: 'Book my free 30-min audit'

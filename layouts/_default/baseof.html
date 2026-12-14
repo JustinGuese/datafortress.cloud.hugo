@@ -1,0 +1,47 @@
+{{- /* Ad landing pages get a logo-only header and a legal-only footer. */ -}}
+{{- $adPage := or (eq .Type "landing") (eq .Layout "guide") -}}
+<!DOCTYPE html>
+<html lang="{{ site.LanguageCode | default `en-US` }}" itemscope itemtype="http://schema.org/WebPage">
+
+<head>
+	<!-- head (don't cache it) -->
+	{{ partial "head.html" . }}
+
+	<!-- cache partial only in production -->
+	{{ if hugo.IsProduction }}
+	{{ partialCached "style.html" . }}
+	{{ else }}
+	{{ partial "style.html" . }}
+	{{ end }}
+</head>
+
+<body>
+	<!-- cache partial only in production -->
+	{{ if hugo.IsProduction }}
+	{{ partialCached "preloader.html" . }}
+	<!-- Google Tag Manager removed -->
+	{{ else }}
+	{{ partial "preloader.html" . }}
+	{{ end }}
+	
+	<!-- header (don't cache it) -->
+	{{ if $adPage }}{{ partial "header-slim.html" . }}{{ else }}{{ partial "header.html" . }}{{ end }}
+
+	<!-- Global Particles Background -->
+	<div id="particles-js" style="position:fixed;top:0;left:0;right:0;bottom:0;z-index:0;pointer-events:none;"></div>
+
+	<main>
+		{{ block "main" . }}{{ end }}
+	</main>
+
+	<!-- cache partial only in production -->
+	{{ if hugo.IsProduction }}
+	{{ if $adPage }}{{ partial "footer-slim.html" . }}{{ else }}{{ partialCached "footer.html" . }}{{ end }}
+	{{ partialCached "script.html" . }}
+	{{ else }}
+	{{ if $adPage }}{{ partial "footer-slim.html" . }}{{ else }}{{ partial "footer.html" . }}{{ end }}
+	{{ partial "script.html" . }}
+	{{ end }}
+</body>
+
+</html>

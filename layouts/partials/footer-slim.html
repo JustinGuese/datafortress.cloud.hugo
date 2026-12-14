@@ -1,0 +1,10 @@
+<footer class="bg-light py-4">
+  <div class="container text-center">
+    <ul class="list-inline mb-2">
+      {{ range site.Menus.footer_left }}
+      <li class="list-inline-item mx-2"><a href="{{ .URL | relLangURL }}" title="{{ .Name }}">{{ .Name }}</a></li>
+      {{ end }}
+    </ul>
+    <small class="content">{{ site.Params.copyright }}</small>
+  </div>
+</footer>
