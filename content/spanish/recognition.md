@@ -5,43 +5,37 @@ description: 'Premios, reconocimientos y contribuciones de código abierto de la
 
 # Huella Técnica e Impacto Global
 
-No solo utilizo la infraestructura; ayudo a construirla. Mi trabajo es reconocido y financiado por la comunidad tecnológica global, abarcando desde investigación de IA de vanguardia hasta interfaces de almacenamiento centrales de Kubernetes.
+Mi trabajo es reconocido y financiado por la comunidad tecnológica global.
 
 ---
 
-## 🏛️ Contribuciones al Ecosistema Central
+## 🏛️ Contribuciones de Código Abierto
 
-Contribuyo a las herramientas fundamentales que impulsan la infraestructura de Internet:
+Pull requests fusionados en repositorios públicos:
 
 ### Google Research
 
 **Repositorio:** [github.com/google-research/timesfm](https://github.com/google-research/timesfm)  
 **Proyecto:** TimesFM - Modelo fundacional de series temporales de última generación para pronósticos zero-shot.  
-**Contribución:** Mejoras en la infraestructura central y soporte para el despliegue en producción.
-
-### Desarrollo de Pandas
-
-**Repositorio:** [github.com/pandas-dev/pandas](https://github.com/pandas-dev/pandas)  
-**Proyecto:** Pandas - La biblioteca de manipulación de datos más utilizada del mundo.  
-**Contribución:** Mejoras en las estructuras de datos centrales y optimizaciones de rendimiento.
+**Contribución:** Un pull request fusionado que añadió el empaquetado para PyPI y la compatibilidad con Poetry.
 
 ### Hetzner Cloud CSI Driver
 
 **Repositorio:** [github.com/hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)  
 **Proyecto:** Driver de Interfaz de Almacenamiento de Contenedores de Kubernetes para Hetzner Cloud.  
-**Contribución:** Contribuciones de nivel mantenedor principal para la fiabilidad del almacenamiento.
+**Contribución:** Una pequeña corrección fusionada: la StorageClass cifrada tenía nombres erróneos.
 
 ### Bitnami Helm Charts
 
 **Repositorio:** [github.com/bitnami/charts](https://github.com/bitnami/charts)  
 **Proyecto:** Biblioteca de despliegue de aplicaciones Kubernetes estándar de la industria.  
-**Contribución:** Mejoras en la fiabilidad de los charts centrales y preparación para producción.
+**Contribución:** Una pequeña corrección fusionada en el README del chart de MinIO (`auth.existingSecret`).
 
 ### Paquetes Microsoft Winget
 
 **Repositorio:** [github.com/microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)  
 **Proyecto:** Repositorio de paquetes del Administrador de Paquetes de Windows.  
-**Contribución:** Colaborador activo en el mantenimiento de paquetes y estándares de versiones.
+**Contribución:** Un pull request fusionado que publica mi propio paquete, GOATLY Meeting Summarizer.
 
 ---
 
@@ -145,12 +139,12 @@ Presentado en discusiones y análisis técnicos profundos sobre:
 
 El reconocimiento de estas organizaciones y comunidades no se regala: se gana a través de:
 
-- **Contribuciones de calidad sostenidas** a proyectos de los que dependen millones de personas.
+- **Contribuciones fusionadas** en proyectos públicos de código abierto.
 - **Cicatrices de batalla en producción** de despliegues reales en los entornos más exigentes del mundo.
 - **Compromiso con el código abierto** sin expectativa de retorno comercial inmediato.
 - **Revisión por pares** de los ingenieros más brillantes del mundo.
 
-Cuando trabaja con DataFortress.cloud, no está contratando a alguien con un certificado en su pared. Está trabajando con alguien cuyo código se ejecuta en los proyectos de investigación de Google, cuyos diseños de Kubernetes manejan miles de millones en transacciones financieras y cuyo trabajo de código abierto cuenta con la confianza de empresas a nivel mundial.
+Cuando trabaja con DataFortress.cloud, no está contratando a alguien con un certificado en su pared. Está trabajando con alguien cuyo código está integrado en TimesFM de Google Research y cuyos diseños de Kubernetes manejan miles de millones en transacciones financieras.
 
 ---
 

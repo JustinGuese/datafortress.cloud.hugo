@@ -44,9 +44,9 @@ HPE इन्फ्रास्ट्रक्चर भागीदारों
 
 ## ओपन-सोर्स और अनुसंधान-संबंधित
 
-### [Google Research / TimesFM - CI/CD और Python Poetry आधुनिकीकरण](/hi/portfolio/google-timesfm/)
+### [Google Research / TimesFM - PyPI प्रकाशन पाइपलाइन और Python Poetry](/hi/portfolio/google-timesfm/)
 
-समय श्रृंखला पूर्वानुमान के लिए Google Research के TimesFM फाउंडेशन मॉडल में योगदान दिया - CI/CD पाइपलाइन, पैकेजिंग और डेवलपर-एर्गोनॉमिक्स सुधारों को सार्वजनिक रिपॉजिटरी में मर्ज किया गया।
+समय श्रृंखला पूर्वानुमान के लिए Google Research के TimesFM फाउंडेशन मॉडल में योगदान दिया - PyPI पैकेजिंग, Poetry सपोर्ट और GitHub Actions प्रकाशन पाइपलाइन को सार्वजनिक रिपॉजिटरी में मर्ज किया गया।
 
 ---
 
@@ -73,7 +73,7 @@ HPE इन्फ्रास्ट्रक्चर भागीदारों
 ## यह भी देखें
 
 - [पूर्ण पोर्टफोलियो](/hi/portfolio/) - हर जुड़ाव
-- [मान्यता और ओपन-सोर्स योगदान](/hi/recognition/) - TimesFM, Pandas, Hetzner CSI, Bitnami, Anthropic OSS
+- [मान्यता और ओपन-सोर्स योगदान](/hi/recognition/) - TimesFM, Hetzner CSI, Bitnami, Anthropic OSS
 - [सेवाएं](/hi/services/) - तीन स्तंभ (क्लाउड इन्फ्रा/DevOps, डेटा इंजीनियरिंग, एजेंटिक AI)
 
 ---

@@ -44,9 +44,9 @@ Ingeniería de extremo a extremo de una exhibición de asiento de movimiento VR 
 
 ## Código Abierto e Investigación
 
-### [Google Research / TimesFM - Modernización de CI/CD y Python Poetry](/es/portfolio/google-timesfm/)
+### [Google Research / TimesFM - Pipeline de publicación en PyPI y Python Poetry](/es/portfolio/google-timesfm/)
 
-Contribución al modelo fundacional TimesFM de Google Research para el pronóstico de series temporales: tubería de CI/CD, empaquetado y mejoras en la ergonomía del desarrollador integradas en el repositorio público.
+Contribución al modelo fundacional TimesFM de Google Research para el pronóstico de series temporales: empaquetado para PyPI, compatibilidad con Poetry y un pipeline de publicación con GitHub Actions integrados en el repositorio público.
 
 ---
 
@@ -73,7 +73,7 @@ Plataforma de trading algorítmico con entorno de backtesting, ejecución en viv
 ## Ver también
 
 - [Portafolio completo](/es/portfolio/): cada compromiso
-- [Reconocimientos y contribuciones de código abierto](/es/recognition/): TimesFM, Pandas, Hetzner CSI, Bitnami, Anthropic OSS
+- [Reconocimientos y contribuciones de código abierto](/es/recognition/): TimesFM, Hetzner CSI, Bitnami, Anthropic OSS
 - [Servicios](/es/services/): los tres pilares (Infraestructura de nube/DevOps, Ingeniería de datos, IA Agentic)
 
 ---

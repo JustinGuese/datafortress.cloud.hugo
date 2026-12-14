@@ -23,7 +23,7 @@ description: '高可用 Kubernetes 与 OpenShift、符合 BaFin 标准的安全�
 
 - **网络隔离**：具有地理锁定和严格出口网关授权的微服务网格 (Istio)。
 - **机密管理**：强化的 HashiCorp Vault 集成，具备针对多区域弹性设计的架构同步。
-- **贡献者影响力**：我们不只是使用工具，我们还构建工具。**Hetzner Cloud CSI 驱动程序**（主要 K8s 存储接口）和 **Bitnami Helm Charts** 的贡献者。
+- **贡献者影响力**：**Hetzner Cloud CSI 驱动程序**和 **Bitnami Helm Charts** 的贡献者。
 
 ## Atruvia DevOps 现代化
 

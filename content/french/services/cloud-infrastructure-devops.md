@@ -23,7 +23,7 @@ Nous nous spécialisons dans le pontage des environnements Kubernetes et OpenShi
 
 - **Isolation réseau** : Service Mesh (Istio) avec verrouillage géographique et autorisation stricte de la passerelle de sortie.
 - **Gestion des secrets** : Intégration renforcée de HashiCorp Vault avec synchronisation architecturale pour une résilience multi-régions.
-- **Influence des contributeurs** : Nous ne nous contentons pas d'utiliser des outils, nous les construisons. Contributeur au **pilote CSI Hetzner Cloud** (interface de stockage K8s principale) et aux **charts Helm de Bitnami**.
+- **Influence des contributeurs** : Contributeur au **pilote CSI Hetzner Cloud** et aux **charts Helm de Bitnami**.
 
 ## Modernisation DevOps chez Atruvia
 

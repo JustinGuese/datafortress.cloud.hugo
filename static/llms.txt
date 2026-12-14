@@ -14,7 +14,7 @@
 - [Atruvia / Volksbank Data Warehouse](https://datafortress.cloud/portfolio/atruvia--volksbank-data-warehouse/): 45% cost reduction across 120+ German cooperative banks. Trino + object-storage migration.
 - [VW / HPE Solution Architecture](https://datafortress.cloud/portfolio/vw-hpe-solution-architecture/): 64% faster time-to-market on VW sampling-process pipeline.
 - [BMW Worldwide VM Backup](https://datafortress.cloud/portfolio/bmw-worldwide-backup-solution/): 100PB+ replicated across 60+ countries.
-- [Google Research / TimesFM Open-Source Contribution](https://datafortress.cloud/portfolio/google-timesfm/): CI/CD + Python Poetry modernization merged upstream.
+- [Google Research / TimesFM Open-Source Contribution](https://datafortress.cloud/portfolio/google-timesfm/): PyPI publish pipeline + Python Poetry support merged upstream.
 
 ## In-House Products
 
@@ -30,7 +30,6 @@
 ## Open-Source & Ecosystem Contributions
 
 - Google Research / TimesFM (time-series foundation model)
-- Pandas (foundational Python data library)
 - Hetzner Cloud CSI Driver (Kubernetes storage)
 - Bitnami Helm Charts (industry-standard K8s deploys)
 - Microsoft / Winget-pkgs (Windows package manager)

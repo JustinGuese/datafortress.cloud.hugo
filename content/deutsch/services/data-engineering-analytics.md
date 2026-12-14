@@ -21,7 +21,6 @@ Wir entwerfen hochperformante distribuierte Engines und Replikationssysteme, die
 ### **Compliance-First Strategie**
 - **Datenmaskierung & Datenschutz**: Sichere Übertragung hochsensibler Gesundheitsdaten und Finanzbücher in Cloud-Umgebungen.
 - **Regulatorische Ausrichtung**: Architekturen, die von Tag eins an auf **GDPR & BaFin**-Konformität ausgelegt sind.
-- **Mitwirkungs-Einfluss**: Direkte technische Beiträge zu **Pandas**, der grundlegenden Bibliothek für globale Data Science.
 
 ---
 
@@ -41,7 +40,7 @@ Wir entwerfen hochperformante distribuierte Engines und Replikationssysteme, die
 - **Storage & Object Stores**: MinIO, S3, Azure Blob, Google Cloud Storage.
 - **Streaming & Messaging**: Kafka, RabbitMQ.
 - **Datenbanken**: PostgreSQL, OpenObserve, Snowflake.
-- **Sprachen**: Python (Pandas-Mitwirkender), Go, Java.
+- **Sprachen**: Python, Go, Java.
 
 ---
 

@@ -14,9 +14,9 @@ https://github.com/google-research/timesfm
 
 https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/
 
-## Résumé du projet : Amélioration du projet TimesFM de Google Research avec CI/CD et Python Poetry
+## Résumé du projet : Amélioration du projet TimesFM de Google Research avec le packaging PyPI et Python Poetry
 
-Contribution open source : Intégration continue/déploiement continu (CI/CD) et gestion de dépendances pour TimesFM
+Contribution open source : Pipeline de publication PyPI et gestion de dépendances pour TimesFM
 
 {{< youtube e3koi4ph_es >}}
 
@@ -28,15 +28,13 @@ Malgré ses performances robustes, TimesFM a connu des difficultés communes à 
 
 ### Mes contributions :
 
-Pour améliorer encore l'utilisabilité et l'accessibilité de TimesFM, j'ai contribué au projet en implémentant un pipeline d'intégration continue/déploiement continu (CI/CD) à l'aide d'actions GitHub et en intégrant Python Poetry pour la gestion des dépendances et le packaging. Ces contributions visaient à simplifier le processus d'installation et à rationaliser les flux de travail de développement.
+Pour améliorer encore l'utilisabilité et l'accessibilité de TimesFM, j'ai contribué au projet en ajoutant un workflow GitHub Actions qui construit le paquet et le publie sur PyPI, et en intégrant Python Poetry pour la gestion des dépendances et le packaging. Ces contributions visaient à simplifier le processus d'installation et à rationaliser la publication.
 
 ### Améliorations clés :
 
-#### Pipeline CI/CD avec actions GitHub :
+#### Pipeline de publication PyPI avec GitHub Actions :
 
-- **Automatisation**: Automatisation des processus de test, de construction et de déploiement, garantissant que tout changement apporté au code source est vérifié grâce à un flux de travail cohérent et fiable.
-- **Assurance qualité**: Amélioration de la qualité du code grâce à l'exécution de tests automatisés sur chaque demande de tirage, permettant de détecter les problèmes tôt dans le cycle de développement.
-- **Déploiement**: Simplification du processus de déploiement, permettant des mises à jour plus rapides et plus fiables du modèle TimesFM.
+- **Automatisation**: Le workflow GitHub Actions construit le paquet et le publie sur PyPI.
 
 #### Intégration de Python Poetry :
 
@@ -48,7 +46,6 @@ Pour améliorer encore l'utilisabilité et l'accessibilité de TimesFM, j'ai con
 
 - **Facilité d'utilisation**: Réduction du seuil d'entrée pour les nouveaux utilisateurs et les contributeurs, simplifiant l'utilisation de TimesFM.
 - **Productivité améliorée**: En automatisant les tâches de routine et en assurant un environnement de développement cohérent, les développeurs peuvent se concentrer davantage sur l'innovation et moins sur la configuration et la maintenance.
-- **Collaboration améliorée**: Le pipeline CI/CD automatisé favorise un processus de développement plus collaboratif et efficace, où les modifications de code sont intégrées et testées en continu.
 
 ### À propos de TimesFM :
 
@@ -58,4 +55,4 @@ Pour plus d'informations et accéder au modèle, veuillez consulter les dépôts
 
 ### Conclusion :
 
-Mes contributions au projet TimesFM ont considérablement amélioré son utilisabilité et son efficacité de développement. En implémentant un pipeline CI/CD et en intégrant Python Poetry, j'ai aidé à rationaliser les flux de travail et à rendre le modèle plus accessible aux utilisateurs et aux développeurs. Ces améliorations soutiennent le succès continu de TimesFM dans la fourniture de capacités de prévision robustes et en zéro-shot dans divers domaines.
+Mes contributions au projet TimesFM ont considérablement amélioré son utilisabilité et son efficacité de développement. En ajoutant un pipeline de publication PyPI et en intégrant Python Poetry, j'ai aidé à rationaliser les flux de travail et à rendre le modèle plus accessible aux utilisateurs et aux développeurs. Ces améliorations soutiennent le succès continu de TimesFM dans la fourniture de capacités de prévision robustes et en zéro-shot dans divers domaines.

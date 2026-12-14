@@ -111,12 +111,12 @@ Our solution leveraged a modular microservice architecture, enabling secure, com
 By designing a microservice architecture and providing user-friendly analytics environments, we empowered Atruvia’s teams to seamlessly analyze large datasets without complex configurations. Our solution not only enhanced scalability and data performance but also ensured regulatory compliance, positioning Atruvia for future growth. This project showcases our ability to deliver innovative, cost-efficient data architectures that meet the highest industry standards."
       
   # service item loop
-  - title : "Open Source: Enhancing Google’s TimesFM with CI/CD and Python Poetry"
+  - title : "Open Source: Enhancing Google’s TimesFM with PyPI Packaging and Python Poetry"
     images:
     - "images/client-logo/googleresearch.jpg"
     content : "As part of my open-source contributions to Google Research’s TimesFM project, I implemented key improvements that streamlined the development process and enhanced user accessibility. TimesFM, a cutting-edge forecasting model pre-trained on 100 billion real-world time points, offers impressive zero-shot performance for time-series forecasting across industries like retail, finance, and healthcare. Despite its robust capabilities, the project needed improvements in deployment and dependency management to maximize its impact.
 <br/><br/>
-I contributed by integrating a Continuous Integration/Continuous Deployment (CI/CD) pipeline using GitHub Actions, automating testing and deployment workflows, and ensuring consistent code quality. Additionally, I implemented Python Poetry for seamless dependency management, simplifying installation and enhancing reproducibility. These enhancements lowered the barrier for new users and developers, improved productivity, and fostered better collaboration, allowing TimesFM to remain at the forefront of time-series forecasting innovation.
+I contributed by adding a GitHub Actions workflow that builds the package and publishes it to PyPI. Additionally, I implemented Python Poetry for seamless dependency management, simplifying installation and enhancing reproducibility. These enhancements lowered the barrier for new users and developers, improved productivity, and fostered better collaboration, allowing TimesFM to remain at the forefront of time-series forecasting innovation.
 <br/><br/>
 By optimizing the development environment and deployment processes, my contributions have ensured that TimesFM can continue to deliver powerful forecasting capabilities with greater efficiency and ease."
       

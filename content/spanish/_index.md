@@ -105,12 +105,12 @@ Nuestra solución aprovechó una arquitectura de microservicios modular, lo que 
 Al diseñar una arquitectura de microservicios y proporcionar entornos de análisis fáciles de usar, capacitamos a los equipos de Atruvia para analizar sin problemas grandes conjuntos de datos sin configuraciones complejas. Nuestra solución no solo mejoró la escalabilidad y el rendimiento de los datos, sino que también garantizó el cumplimiento normativo, posicionando a Atruvia para el crecimiento futuro. Este proyecto muestra nuestra capacidad para ofrecer arquitecturas de datos innovadoras y rentables que cumplen con los más altos estándares de la industria."
       
   # service item loop
-  - title : "Código abierto: mejora de TimesFM de Google con CI/CD y Python Poetry"
+  - title : "Código abierto: mejora de TimesFM de Google con empaquetado para PyPI y Python Poetry"
     images:
     - "images/client-logo/googleresearch.jpg"
     content : "Como parte de mis contribuciones de código abierto al proyecto TimesFM de Google Research, implementé mejoras clave que agilizaron el proceso de desarrollo y mejoraron la accesibilidad para el usuario. TimesFM, un modelo de pronóstico de vanguardia pre-entrenado en 100 mil millones de puntos de tiempo del mundo real, ofrece un impresionante rendimiento zero-shot para el pronóstico de series temporales en industrias como el comercio minorista, las finanzas y la salud. A pesar de sus robustas capacidades, el proyecto necesitaba mejoras en el despliegue y la gestión de dependencias para maximizar su impacto.
 <br/><br/>
-Contribuí integrando un pipeline de integración continua/despliegue continuo (CI/CD) utilizando GitHub Actions, automatizando los flujos de trabajo de prueba y despliegue, y garantizando una calidad de código constante. Además, implementé Python Poetry para una gestión de dependencias sin fisuras, simplificando la instalación y mejorando la reproducibilidad. Estas mejoras redujeron la barrera para los nuevos usuarios y desarrolladores, mejoraron la productividad y fomentaron una mejor colaboración, permitiendo que TimesFM permanezca a la vanguardia de la innovación en el pronóstico de series temporales.
+Contribuí añadiendo un flujo de trabajo de GitHub Actions que compila el paquete y lo publica en PyPI. Además, implementé Python Poetry para una gestión de dependencias sin fisuras, simplificando la instalación y mejorando la reproducibilidad. Estas mejoras redujeron la barrera para los nuevos usuarios y desarrolladores, mejoraron la productividad y fomentaron una mejor colaboración, permitiendo que TimesFM permanezca a la vanguardia de la innovación en el pronóstico de series temporales.
 <br/><br/>
 Al optimizar el entorno de desarrollo y los procesos de despliegue, mis contribuciones han garantizado que TimesFM pueda seguir ofreciendo potentes capacidades de pronóstico con mayor eficiencia y facilidad."
       

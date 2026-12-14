@@ -5,43 +5,37 @@ description: 'Auszeichnungen, Anerkennungen und Open-Source-Beiträge aus der gl
 
 # Technischer Fußabdruck & Globale Wirkung
 
-Ich nutze Infrastruktur nicht nur; ich helfe dabei, sie aufzubauen. Meine Arbeit wird von der globalen Technologie-Community anerkannt und gefördert, von modernster KI-Forschung bis hin zu zentralen Kubernetes-Speicherschnittstellen.
+Meine Arbeit wird von der globalen Technologie-Community anerkannt und gefördert.
 
 ---
 
-## 🏛️ Beiträge zum Kern-Ökosystem
+## 🏛️ Open-Source-Beiträge
 
-Ich trage zu den grundlegenden Werkzeugen bei, die die Infrastruktur des Internets antreiben:
+Gemergte Pull Requests in öffentlichen Repositories:
 
 ### Google Research
 
 **Repository:** [github.com/google-research/timesfm](https://github.com/google-research/timesfm)  
 **Projekt:** TimesFM - Modernstes Zeitreihen-Basismodell für Zero-Shot-Vorhersagen.  
-**Beitrag:** Verbesserungen der Kerninfrastruktur und Unterstützung beim produktiven Deployment.
-
-### Pandas Entwicklung
-
-**Repository:** [github.com/pandas-dev/pandas](https://github.com/pandas-dev/pandas)  
-**Projekt:** Pandas - Die weltweit meistgenutzte Bibliothek zur Datenmanipulation.  
-**Beitrag:** Erweiterungen der Kerndatenstrukturen und Performance-Optimierungen.
+**Beitrag:** Ein gemergter Pull Request, der PyPI-Paketierung und Poetry-Unterstützung hinzugefügt hat.
 
 ### Hetzner Cloud CSI Driver
 
 **Repository:** [github.com/hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)  
 **Projekt:** Kubernetes Container Storage Interface Treiber für die Hetzner Cloud.  
-**Beitrag:** Maßgebliche Beiträge zur Speicherzuverlässigkeit auf Maintainer-Ebene.
+**Beitrag:** Ein kleiner gemergter Fix: Die verschlüsselte StorageClass hatte falsche Namen.
 
 ### Bitnami Helm Charts
 
 **Repository:** [github.com/bitnami/charts](https://github.com/bitnami/charts)  
 **Projekt:** Industriestandard-Bibliothek für das Deployment von Kubernetes-Anwendungen.  
-**Beitrag:** Verbesserungen der Zuverlässigkeit und Produktionsreife zentraler Charts.
+**Beitrag:** Ein kleiner gemergter Fix in der README des MinIO-Charts (`auth.existingSecret`).
 
 ### Microsoft Winget Packages
 
 **Repository:** [github.com/microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)  
 **Projekt:** Windows Package Manager Repository.  
-**Beitrag:** Aktiver Contributor zur Paketpflege und Versionierungsstandards.
+**Beitrag:** Ein gemergter Pull Request, der mein eigenes Paket GOATLY Meeting Summarizer veröffentlicht.
 
 ---
 
@@ -145,12 +139,12 @@ Vorgestellt in Diskussionen und technischen Analysen zu:
 
 Die Anerkennung durch diese Organisationen und Communities wird nicht einfach verschenkt – sie wird erarbeitet durch:
 
-- **Kontinuierlich hochwertige Beiträge** zu Projekten, auf die sich Millionen von Menschen verlassen
+- **Gemergte Beiträge** zu öffentlichen Open-Source-Projekten
 - **Praxiserfahrung aus echten Einsätzen** in den anspruchsvollsten Umgebungen der Welt
 - **Engagement für Open Source** ohne Erwartung eines unmittelbaren kommerziellen Nutzens
 - **Peer-Review** durch die besten Ingenieure der Welt
 
-Wenn Sie mit DataFortress.cloud zusammenarbeiten, stellen Sie nicht jemanden ein, der nur ein Zertifikat an der Wand hängen hat. Sie arbeiten mit jemandem, dessen Code in Google-Forschungsprojekten läuft, dessen Kubernetes-Designs Finanztransaktionen in Milliardenhöhe abwickeln und dessen Open-Source-Arbeit weltweit von Unternehmen geschätzt wird.
+Wenn Sie mit DataFortress.cloud zusammenarbeiten, stellen Sie nicht jemanden ein, der nur ein Zertifikat an der Wand hängen hat. Sie arbeiten mit jemandem, dessen Code in TimesFM von Google Research gemergt ist und dessen Kubernetes-Designs Finanztransaktionen in Milliardenhöhe abwickeln.
 
 ---
 

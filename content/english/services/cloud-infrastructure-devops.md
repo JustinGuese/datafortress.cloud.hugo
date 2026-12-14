@@ -23,7 +23,7 @@ We specialize in bridging secure, on-premise Kubernetes and OpenShift environmen
 
 - **Network Isolation**: Service Mesh (Istio) with geographic locking and strict egress gateway authorization.
 - **Secrets Management**: Hardened HashiCorp Vault integration with architectural synchronization for multi-region resilience.
-- **Contributor Influence**: We don't just use tools; we build them. Contributor to the **Hetzner Cloud CSI-Driver** (primary K8s storage interface) and **Bitnami Helm Charts**.
+- **Contributor Influence**: Contributor to the **Hetzner Cloud CSI-Driver** and **Bitnami Helm Charts**.
 
 ---
 

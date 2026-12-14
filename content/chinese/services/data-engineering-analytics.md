@@ -21,7 +21,6 @@ description: "PB 级数据管道、分布式分析引擎以及全球数据合规
 ### **合规优先战略**
 - **数据脱敏与隐私**：安全地将高度敏感的健康数据和金融账本传输到云环境中。
 - **监管对齐**：从第一天起就为 **GDPR 与 BaFin** 合规性设计的架构。
-- **贡献者影响力**：直接为 **Pandas** 做出技术贡献，这是驱动全球数据科学的基础库。
 
 ---
 
@@ -41,7 +40,7 @@ description: "PB 级数据管道、分布式分析引擎以及全球数据合规
 - **存储与对象存储**：MinIO, S3, Azure Blob, Google Cloud Storage。
 - **流处理与消息传递**：Kafka, RabbitMQ。
 - **数据库**：PostgreSQL, OpenObserve, Snowflake。
-- **语言**：Python (Pandas 贡献者), Go, Java。
+- **语言**：Python, Go, Java。
 
 ---
 

@@ -21,7 +21,6 @@ Nous concevons des moteurs distribués et des systèmes de réplication haute pe
 ### **Stratégie axée sur la conformité**
 - **Masquage des données & confidentialité** : Transfert sécurisé de données de santé hautement sensibles et de registres financiers vers des environnements cloud.
 - **Alignement réglementaire** : Architectures conçues pour la conformité **GDPR & BaFin** dès le premier jour.
-- **Influence des contributeurs** : Contributions techniques directes à **Pandas**, la bibliothèque fondamentale alimentant la science des données mondiale.
 
 ---
 
@@ -41,7 +40,7 @@ Nous concevons des moteurs distribués et des systèmes de réplication haute pe
 - **Stockage & magasins d'objets** : MinIO, S3, Azure Blob, Google Cloud Storage.
 - **Streaming & messagerie** : Kafka, RabbitMQ.
 - **Bases de données** : PostgreSQL, OpenObserve, Snowflake.
-- **Langages** : Python (contributeur Pandas), Go, Java.
+- **Langages** : Python, Go, Java.
 
 ---
 

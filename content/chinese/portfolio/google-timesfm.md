@@ -15,11 +15,11 @@ https://github.com/google-research/timesfm
 
 https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/
 
-## 项目总结：通过CI/CD和Python Poetry增强Google Research TimesFM项目
+## 项目总结：通过PyPI打包和Python Poetry增强Google Research TimesFM项目
 
 {{< youtube e3koi4ph_es >}}
 
-开源贡献：TimesFM的持续集成/持续部署（CI/CD）和依赖管理
+开源贡献：TimesFM的PyPI发布流水线和依赖管理
 
 ### 项目概述：
 
@@ -29,15 +29,13 @@ TimesFM是由Google Research开发的高级预测模型，预训练于1000亿个
 
 ### 我的贡献：
 
-为了进一步提高TimesFM的可用性和可访问性，我通过使用GitHub Actions实现持续集成/持续部署（CI/CD）管道，并集成Python Poetry进行依赖管理和打包，为项目做出了贡献。这些贡献旨在简化安装过程并优化开发工作流程。
+为了进一步提高TimesFM的可用性和可访问性，我通过添加一个构建软件包并发布到PyPI的GitHub Actions工作流，并集成Python Poetry进行依赖管理和打包，为项目做出了贡献。这些贡献旨在简化安装过程并优化发布流程。
 
 ### 主要增强：
 
-#### 使用GitHub Actions的CI/CD管道：
+#### 使用GitHub Actions的PyPI发布流水线：
 
-- **自动化**：自动化测试、构建和部署过程，确保对代码库的任何更改都通过一致且可靠的工作流程进行验证。
-- **质量保证**：通过在每个拉取请求上运行自动化测试，提高代码质量，及早发现问题。
-- **部署**：简化部署过程，使TimesFM模型的更新更快更可靠。
+- **自动化**：GitHub Actions工作流构建软件包并将其发布到PyPI。
 
 #### Python Poetry集成：
 
@@ -49,7 +47,6 @@ TimesFM是由Google Research开发的高级预测模型，预训练于1000亿个
 
 - **易用性**：降低新用户和贡献者的入门门槛，使得开始使用TimesFM更加简单。
 - **提高生产力**：通过自动化常规任务并确保一致的开发环境，开发人员可以更多地专注于创新，而不是设置和维护。
-- **增强协作**：自动化的CI/CD管道促进了更具协作性和高效的开发过程，代码更改得以持续集成和测试。
 
 ### 关于TimesFM：
 
@@ -59,4 +56,4 @@ TimesFM在时间序列预测方面代表了一个重要的进步。它比最新�
 
 ### 结论：
 
-我对TimesFM项目的贡献显著提高了其可用性和开发效率。通过实施CI/CD管道和集成Python Poetry，我帮助简化了工作流程，使模型对用户和开发人员更加可访问。这些改进支持了TimesFM在各个领域提供强大零样本预测能力的持续成功。
+我对TimesFM项目的贡献显著提高了其可用性和开发效率。通过添加PyPI发布流水线和集成Python Poetry，我帮助简化了工作流程，使模型对用户和开发人员更加可访问。这些改进支持了TimesFM在各个领域提供强大零样本预测能力的持续成功。

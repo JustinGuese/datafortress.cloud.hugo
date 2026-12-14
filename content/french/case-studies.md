@@ -44,9 +44,9 @@ Ingénierie de bout en bout d'une exposition de siège mobile VR pour l'activati
 
 ## Open-Source & Proche de la Recherche
 
-### [Google Research / TimesFM - Modernisation du CI/CD et de Python Poetry](/fr/portfolio/google-timesfm/)
+### [Google Research / TimesFM - Pipeline de publication PyPI et Python Poetry](/fr/portfolio/google-timesfm/)
 
-Contribution au modèle de fondation TimesFM de Google Research pour la prévision de séries chronologiques - pipeline CI/CD, packaging et améliorations de l'ergonomie des développeurs fusionnés dans le dépôt public.
+Contribution au modèle de fondation TimesFM de Google Research pour la prévision de séries chronologiques - packaging PyPI, prise en charge de Poetry et pipeline de publication GitHub Actions fusionnés dans le dépôt public.
 
 ---
 
@@ -73,7 +73,7 @@ Plateforme de trading algorithmique avec harnais de backtesting, exécution en d
 ## Voir aussi
 
 - [Portfolio complet](/fr/portfolio/) - chaque mission
-- [Reconnaissance & Contributions Open-Source](/fr/recognition/) - TimesFM, Pandas, Hetzner CSI, Bitnami, Anthropic OSS
+- [Reconnaissance & Contributions Open-Source](/fr/recognition/) - TimesFM, Hetzner CSI, Bitnami, Anthropic OSS
 - [Services](/fr/services/) - les trois piliers (Cloud Infra/DevOps, Data Engineering, Agentic AI)
 
 ---

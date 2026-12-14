@@ -32,7 +32,7 @@ I don't just consult. I **architect**. The difference:
 My background combines:
 
 - **Computational Neuroscience** - deep systems thinking and pattern recognition under uncertainty.
-- **Open-Source Foundation Contributions** - proven ability to influence and shape critical infrastructure (Pandas, Kubernetes, Google Research).
+- **Open-Source Foundation Contributions** - proven ability to influence and shape critical infrastructure (Kubernetes, Google Research).
 - **Enterprise Banking** - 5+ years navigating the world's strictest compliance regimes (BaFin, GDPR, VDA).
 - **Agentic AI** - building autonomous systems that scale beyond human manual effort.
 
@@ -64,7 +64,6 @@ DataFortress.cloud bridges all three.
 - Modern data platforms: Trino/Starburst, Hive, Hadoop, MinIO
 - ETL/ELT pipelines that handle 100B+ records/day
 - Real-time and batch processing unified
-- Contributor to Pandas (the world's most-used data library)
 
 ### **Agentic AI & LLMs**
 
@@ -85,8 +84,8 @@ DataFortress.cloud bridges all three.
 ## Recognition
 
 - **Anthropic OpenSource Program** - Funded for AI ecosystem contributions
-- **Google Research** - Active contributor to TimesFM (SOTA time series forecasting)
-- **Kubernetes Ecosystem** - Contributor to Hetzner CSI Driver (primary K8s storage interface)
+- **Google Research** - Contributor to TimesFM (SOTA time series forecasting)
+- **Kubernetes Ecosystem** - Contributor to Hetzner CSI Driver
 - **Data Science** - Kaggle Champion, top-tier competition placements
 - **AWS Certified Solutions Architect** - Professional-level cloud architecture certification
 

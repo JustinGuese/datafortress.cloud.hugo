@@ -21,7 +21,6 @@ We architect high-performance distributed engines and replication systems that s
 ### **Compliance-First Strategy**
 - **Data Masking & Privacy**: Securely transferring highly sensitive health data and financial ledgers into cloud environments.
 - **Regulatory Alignment**: Architectures designed for **GDPR & BaFin** compliance from day one.
-- **Contributor Influence**: Direct technical contributions to **Pandas**, the foundational library powering global data science.
 
 ---
 
@@ -41,7 +40,7 @@ We architect high-performance distributed engines and replication systems that s
 - **Storage & Object Stores**: MinIO, S3, Azure Blob, Google Cloud Storage.
 - **Streaming & Messaging**: Kafka, RabbitMQ.
 - **Databases**: PostgreSQL, OpenObserve, Snowflake.
-- **Languages**: Python (Pandas contributor), Go, Java.
+- **Languages**: Python, Go, Java.
 
 ---
 

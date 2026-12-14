@@ -32,7 +32,7 @@ Je ne me contente pas de conseiller. J'**architecture**. La différence :
 Mon parcours combine :
 
 - **Neurosciences computationnelles** - réflexion systémique profonde et reconnaissance de formes sous incertitude.
-- **Contributions aux fondations Open-Source** - capacité prouvée à influencer et façonner l'infrastructure critique (Pandas, Kubernetes, Google Research).
+- **Contributions aux fondations Open-Source** - capacité prouvée à influencer et façonner l'infrastructure critique (Kubernetes, Google Research).
 - **Banque d'entreprise** - plus de 5 ans à naviguer dans les régimes de conformité les plus stricts au monde (BaFin, GDPR, VDA).
 - **IA Agentique** - construction de systèmes autonomes qui s'étendent au-delà de l'effort manuel humain.
 
@@ -64,7 +64,6 @@ DataFortress.cloud fait le pont entre les trois.
 - Plateformes de données modernes : Trino/Starburst, Hive, Hadoop, MinIO
 - Pipelines ETL/ELT gérant plus de 100 milliards d'enregistrements/jour
 - Traitement temps réel et par lots unifié
-- Contributeur à Pandas (la bibliothèque de données la plus utilisée au monde)
 
 ### **IA Agentique & LLM**
 
@@ -85,8 +84,8 @@ DataFortress.cloud fait le pont entre les trois.
 ## Reconnaissance
 
 - **Programme OpenSource d'Anthropic** - Financé pour des contributions à l'écosystème de l'IA
-- **Google Research** - Contributeur actif à TimesFM (prévision de séries chronologiques SOTA)
-- **Écosystème Kubernetes** - Contributeur au pilote Hetzner CSI (interface de stockage K8s principale)
+- **Google Research** - Contributeur à TimesFM (prévision de séries chronologiques SOTA)
+- **Écosystème Kubernetes** - Contributeur au pilote Hetzner CSI
 - **Science des Données** - Champion Kaggle, classements de haut niveau en compétition
 - **AWS Certified Solutions Architect** - Certification d'architecture cloud de niveau professionnel
 

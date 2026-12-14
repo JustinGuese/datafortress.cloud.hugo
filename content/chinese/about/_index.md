@@ -32,7 +32,7 @@ description: '企业级基础设施架构师，专注于 OpenShift、Kubernetes�
 我的背景结合了：
 
 - **计算神经科学** - 深度系统思维和不确定性下的模式识别。
-- **开源基金会贡献** - 已证明的能够影响和塑造关键基础设施的能力（Pandas, Kubernetes, Google Research）。
+- **开源基金会贡献** - 已证明的能够影响和塑造关键基础设施的能力（Kubernetes, Google Research）。
 - **企业银行业务** - 5 年以上驾驭全球最严格合规制度（BaFin, GDPR, VDA）的经验。
 - **代理 AI (Agentic AI)** - 构建超越人类手动劳动的自主系统。
 
@@ -64,7 +64,6 @@ DataFortress.cloud 桥接了这三者。
 - 现代数据平台：Trino/Starburst, Hive, Hadoop, MinIO
 - 处理每日 1000 亿条以上记录的 ETL/ELT 管道
 - 统一的实时和批处理
-- Pandas（全球使用最广泛的数据库）的贡献者
 
 ### **代理 AI 与 LLM**
 
@@ -85,8 +84,8 @@ DataFortress.cloud 桥接了这三者。
 ## 认可
 
 - **Anthropic 开源项目** - 因对 AI 生态系统的贡献获得资助
-- **Google Research** - TimesFM（最先进的时间序列预测模型）的活跃贡献者
-- **Kubernetes 生态系统** - Hetzner CSI 驱动程序（主要 K8s 存储接口）的贡献者
+- **Google Research** - TimesFM（最先进的时间序列预测模型）的贡献者
+- **Kubernetes 生态系统** - Hetzner CSI 驱动程序的贡献者
 - **数据科学** - Kaggle 冠军，顶级竞赛排名
 - **AWS 认证解决方案架构师** - 专业级云架构认证
 

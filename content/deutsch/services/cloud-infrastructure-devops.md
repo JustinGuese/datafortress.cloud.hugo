@@ -23,7 +23,7 @@ Wir sind spezialisiert auf die Verbindung sicherer On-Premise-Kubernetes- und Op
 
 - **Netzwerk-Isolation**: Service Mesh (Istio) mit geografischer Sperrung und strenger Egress-Gateway-Autorisierung.
 - **Secrets Management**: Gehärtete HashiCorp Vault-Integration mit architektonischer Synchronisation für Multi-Region-Resilienz.
-- **Mitwirkungs-Einfluss**: Wir nutzen nicht nur Werkzeuge; wir bauen sie. Mitwirkender am **Hetzner Cloud CSI-Driver** und den **Bitnami Helm Charts**.
+- **Mitwirkungs-Einfluss**: Mitwirkender am **Hetzner Cloud CSI-Driver** und den **Bitnami Helm Charts**.
 
 ---
 

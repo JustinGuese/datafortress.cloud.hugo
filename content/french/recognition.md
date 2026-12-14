@@ -5,43 +5,37 @@ description: 'Prix, reconnaissances et contributions open-source de la communaut
 
 # Empreinte Technique & Impact Mondial
 
-Je ne me contente pas d'utiliser l'infrastructure, j'aide à la construire. Mon travail est reconnu et financé par la communauté technologique mondiale, allant de la recherche de pointe sur l'IA aux interfaces de stockage Kubernetes de base.
+Mon travail est reconnu et financé par la communauté technologique mondiale.
 
 ---
 
-## 🏛️ Contributions à l'Écosystème de Base
+## 🏛️ Contributions Open-Source
 
-Je contribue aux outils fondamentaux qui alimentent l'infrastructure d'Internet :
+Pull requests fusionnées dans des dépôts publics :
 
 ### Google Research
 
 **Dépôt :** [github.com/google-research/timesfm](https://github.com/google-research/timesfm)  
 **Projet :** TimesFM - Modèle de fondation de séries chronologiques de pointe pour la prévision zero-shot.  
-**Contribution :** Améliorations de l'infrastructure de base et support au déploiement en production.
-
-### Développement de Pandas
-
-**Dépôt :** [github.com/pandas-dev/pandas](https://github.com/pandas-dev/pandas)  
-**Projet :** Pandas - La bibliothèque de manipulation de données la plus utilisée au monde.  
-**Contribution :** Améliorations des structures de données de base et optimisations des performances.
+**Contribution :** Une pull request fusionnée qui a ajouté le packaging PyPI et la prise en charge de Poetry.
 
 ### Pilote Hetzner Cloud CSI
 
 **Dépôt :** [github.com/hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)  
 **Projet :** Pilote de l'interface de stockage de conteneurs Kubernetes pour le cloud Hetzner.  
-**Contribution :** Contributions majeures à la fiabilité du stockage au niveau du mainteneur.
+**Contribution :** Un petit correctif fusionné : la StorageClass chiffrée avait de mauvais noms.
 
 ### Charts Helm de Bitnami
 
 **Dépôt :** [github.com/bitnami/charts](https://github.com/bitnami/charts)  
 **Projet :** Bibliothèque de déploiement d'applications Kubernetes standard de l'industrie.  
-**Contribution :** Améliorations de la fiabilité des charts de base et de leur aptitude à la production.
+**Contribution :** Un petit correctif fusionné dans le README du chart MinIO (`auth.existingSecret`).
 
 ### Paquets Microsoft Winget
 
 **Dépôt :** [github.com/microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)  
 **Projet :** Dépôt de paquets du gestionnaire de paquets Windows.  
-**Contribution :** Contributeur actif à la maintenance des paquets et aux normes de versionnage.
+**Contribution :** Une pull request fusionnée publiant mon propre paquet, GOATLY Meeting Summarizer.
 
 ---
 
@@ -145,12 +139,12 @@ Présenté dans des discussions et des analyses techniques approfondies sur :
 
 La reconnaissance de ces organisations et communautés n'est pas distribuée à la légère - elle se mérite par :
 
-- **Des contributions de qualité soutenues** à des projets dont dépendent des millions de personnes
+- **Des contributions fusionnées** à des projets open-source publics
 - **Des cicatrices de combat en production** issues de déploiements réels dans les environnements les plus exigeants au monde
 - **Un engagement envers l'open-source** sans attente de retour commercial immédiat
 - **Une revue par les pairs** par les ingénieurs les plus brillants du monde
 
-Lorsque vous travaillez avec DataFortress.cloud, vous n'embauchez pas quelqu'un avec une certification sur son mur. Vous travaillez avec quelqu'un dont le code tourne dans les projets de recherche de Google, dont les designs Kubernetes gèrent des milliards de transactions financières et dont le travail open-source est approuvé par des entreprises du monde entier.
+Lorsque vous travaillez avec DataFortress.cloud, vous n'embauchez pas quelqu'un avec une certification sur son mur. Vous travaillez avec quelqu'un dont le code est intégré à TimesFM de Google Research et dont les designs Kubernetes gèrent des milliards de transactions financières.
 
 ---
 

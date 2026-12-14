@@ -44,9 +44,9 @@ layout: 'single'
 
 ## 开源与研究领域
 
-### [Google Research / TimesFM -- CI/CD 与 Python Poetry 现代化](/zh/portfolio/google-timesfm/)
+### [Google Research / TimesFM -- PyPI 发布流水线与 Python Poetry](/zh/portfolio/google-timesfm/)
 
-为 Google Research 的 TimesFM 时间序列预测基础模型做出贡献 -- 相关 CI/CD 管道、打包和开发者体验改进已合并至公共仓库。
+为 Google Research 的 TimesFM 时间序列预测基础模型做出贡献 -- PyPI 打包、Poetry 支持和 GitHub Actions 发布流水线已合并至公共仓库。
 
 ---
 
@@ -73,7 +73,7 @@ layout: 'single'
 ## 另请参阅
 
 - [完整作品集](/zh/portfolio/) -- 每一个合作案例
-- [认可与开源贡献](/zh/recognition/) -- TimesFM, Pandas, Hetzner CSI, Bitnami, Anthropic OSS
+- [认可与开源贡献](/zh/recognition/) -- TimesFM, Hetzner CSI, Bitnami, Anthropic OSS
 - [服务项目](/zh/services/) -- 三大支柱（云基础设施/DevOps、数据工程、代理 AI）
 
 ---

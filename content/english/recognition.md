@@ -5,43 +5,37 @@ description: 'Awards, recognitions, and open-source contributions from the globa
 
 # Technical Footprint & Global Impact
 
-I don't just use infrastructure; I help build it. My work is recognized and funded by the global technology community, spanning from state-of-the-art AI research to core Kubernetes storage interfaces.
+My work is recognized and funded by the global technology community.
 
 ---
 
-## 🏛️ Core Ecosystem Contributions
+## 🏛️ Open-Source Contributions
 
-I contribute to the foundational tools that power the internet's infrastructure:
+Merged pull requests in public repositories:
 
 ### Google Research
 
 **Repository:** [github.com/google-research/timesfm](https://github.com/google-research/timesfm)  
 **Project:** TimesFM - State-of-the-art Time Series Foundation Model for zero-shot forecasting.  
-**Contribution:** Core infrastructure improvements and production deployment support.
-
-### Pandas Development
-
-**Repository:** [github.com/pandas-dev/pandas](https://github.com/pandas-dev/pandas)  
-**Project:** Pandas - World's most-used data manipulation library.  
-**Contribution:** Core data structure enhancements and performance optimizations.
+**Contribution:** One merged pull request that added PyPI packaging and Poetry support.
 
 ### Hetzner Cloud CSI Driver
 
 **Repository:** [github.com/hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)  
 **Project:** Kubernetes Container Storage Interface driver for Hetzner Cloud.  
-**Contribution:** Primary maintainer-level contributions to storage reliability.
+**Contribution:** One small merged fix: the encrypted StorageClass had the wrong names.
 
 ### Bitnami Helm Charts
 
 **Repository:** [github.com/bitnami/charts](https://github.com/bitnami/charts)  
 **Project:** Industry-standard Kubernetes application deployment library.  
-**Contribution:** Core chart reliability and production-readiness improvements.
+**Contribution:** One small merged fix to the MinIO chart README (`auth.existingSecret`).
 
 ### Microsoft Winget Packages
 
 **Repository:** [github.com/microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)  
 **Project:** Windows Package Manager package repository.  
-**Contribution:** Active contributor to package maintenance and versioning standards.
+**Contribution:** One merged pull request publishing my own package, GOATLY Meeting Summarizer.
 
 ---
 
@@ -145,12 +139,12 @@ Featured in discussions and technical deep-dives on:
 
 Recognition from these organizations and communities isn't handed out-it's earned through:
 
-- **Sustained quality contributions** to projects millions of people depend on
+- **Merged contributions** to public open-source projects
 - **Production battle-scars** from real deployments in the world's most demanding environments
 - **Open-source commitment** without expectation of immediate commercial return
 - **Peer review** from the brightest engineers in the world
 
-When you work with DataFortress.cloud, you're not hiring someone with a certification on their wall. You're working with someone whose code runs in Google's research projects, whose Kubernetes designs handle billions in financial transactions, and whose open-source work is trusted by enterprises globally.
+When you work with DataFortress.cloud, you're not hiring someone with a certification on their wall. You're working with someone whose code is merged into Google Research's TimesFM and whose Kubernetes designs handle billions in financial transactions.
 
 ---
 

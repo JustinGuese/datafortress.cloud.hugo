@@ -32,7 +32,7 @@ No solo consulto. **Arquitecturo**. La diferencia:
 Mi trayectoria combina:
 
 - **Neurociencia Computacional**: pensamiento sistémico profundo y reconocimiento de patrones bajo incertidumbre.
-- **Contribuciones a fundaciones de código abierto**: capacidad demostrada para influir y dar forma a infraestructuras críticas (Pandas, Kubernetes, Google Research).
+- **Contribuciones a fundaciones de código abierto**: capacidad demostrada para influir y dar forma a infraestructuras críticas (Kubernetes, Google Research).
 - **Banca Corporativa**: más de 5 años navegando por los regímenes de cumplimiento más estrictos del mundo (BaFin, GDPR, VDA).
 - **IA Agentic**: construcción de sistemas autónomos que escalan más allá del esfuerzo manual humano.
 
@@ -62,7 +62,6 @@ DataFortress.cloud une las tres.
 - Plataformas de datos modernas: Trino/Starburst, Hive, Hadoop, MinIO
 - Pipelines ETL/ELT que manejan más de 100 mil millones de registros al día
 - Procesamiento en tiempo real y por lotes unificado
-- Colaborador de Pandas (la biblioteca de datos más utilizada del mundo)
 
 ### **IA Agentic y LLM**
 - Marcos autónomos multi-agente (OpenShrimp, AgenticSeek)
@@ -81,8 +80,8 @@ DataFortress.cloud une las tres.
 ## Reconocimientos
 
 - **Programa Anthropic OpenSource**: financiado por contribuciones al ecosistema de IA
-- **Google Research**: colaborador activo de TimesFM (pronóstico de series temporales SOTA)
-- **Ecosistema Kubernetes**: colaborador de Hetzner CSI Driver (interfaz de almacenamiento principal de K8s)
+- **Google Research**: colaborador de TimesFM (pronóstico de series temporales SOTA)
+- **Ecosistema Kubernetes**: colaborador de Hetzner CSI Driver
 - **Ciencia de Datos**: Campeón de Kaggle, puestos destacados en competiciones de alto nivel
 - **AWS Certified Solutions Architect**: certificación de arquitectura en la nube de nivel profesional
 

@@ -21,7 +21,6 @@ Diseñamos motores distribuidos y sistemas de replicación de alto rendimiento q
 ### **Estrategia de cumplimiento primero**
 - **Enmascaramiento de datos y privacidad**: transferencia segura de datos de salud altamente sensibles y libros de contabilidad financieros a entornos en la nube.
 - **Alineación normativa**: arquitecturas diseñadas para el cumplimiento de **GDPR y BaFin** desde el primer día.
-- **Influencia de colaborador**: contribuciones técnicas directas a **Pandas**, la biblioteca fundacional que impulsa la ciencia de datos global.
 
 ---
 
@@ -41,7 +40,7 @@ Diseñamos motores distribuidos y sistemas de replicación de alto rendimiento q
 - **Almacenamiento y almacenes de objetos**: MinIO, S3, Azure Blob, Google Cloud Storage.
 - **Streaming y mensajería**: Kafka, RabbitMQ.
 - **Bases de datos**: PostgreSQL, OpenObserve, Snowflake.
-- **Lenguajes**: Python (colaborador de Pandas), Go, Java.
+- **Lenguajes**: Python, Go, Java.
 
 ---
 

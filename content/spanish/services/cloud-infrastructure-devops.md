@@ -23,7 +23,7 @@ Nos especializamos en unir entornos seguros de Kubernetes y OpenShift on-premise
 
 - **Aislamiento de red**: Service Mesh (Istio) con bloqueo geográfico y autorización estricta de pasarela de salida.
 - **Gestión de secretos**: integración reforzada de HashiCorp Vault con sincronización arquitectónica para resiliencia multirregión.
-- **Influencia de colaborador**: no solo usamos herramientas; las construimos. Colaborador del **Hetzner Cloud CSI-Driver** (interfaz de almacenamiento principal de K8s) y de **Bitnami Helm Charts**.
+- **Influencia de colaborador**: Colaborador del **Hetzner Cloud CSI-Driver** y de **Bitnami Helm Charts**.
 
 ## Modernización de DevOps en Atruvia
 

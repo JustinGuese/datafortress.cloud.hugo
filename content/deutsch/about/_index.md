@@ -32,7 +32,7 @@ Ich berate nicht nur. Ich **architekturiere**. Der Unterschied:
 Mein Hintergrund kombiniert:
 
 - **Computational Neuroscience** - tiefes Systemdenken und Mustererkennung unter Unsicherheit.
-- **Beiträge zu Open-Source-Grundlagen** - nachgewiesene Fähigkeit, kritische Infrastrukturen zu beeinflussen und zu gestalten (Pandas, Kubernetes, Google Research).
+- **Beiträge zu Open-Source-Grundlagen** - nachgewiesene Fähigkeit, kritische Infrastrukturen zu beeinflussen und zu gestalten (Kubernetes, Google Research).
 - **Enterprise Banking** - 5+ Jahre Erfahrung in den weltweit strengsten Compliance-Regelungen (BaFin, DSGVO, VDA).
 - **Agentische KI** - Aufbau autonomer Systeme, die über menschliche manuelle Anstrengungen hinaus skalieren.
 
@@ -64,7 +64,6 @@ DataFortress.cloud verbindet alle drei.
 - Moderne Datenplattformen: Trino/Starburst, Hive, Hadoop, MinIO
 - ETL/ELT-Pipelines, die 100 Mrd.+ Datensätze/Tag verarbeiten
 - Java SpringBoot Microservices für Datenverarbeitung
-- Contributor zu Pandas (der weltweit meistgenutzten Datenbibliothek)
 
 ### **Agentische KI & LLMs**
 
@@ -85,8 +84,8 @@ DataFortress.cloud verbindet alle drei.
 ## Anerkennung
 
 - **Anthropic OpenSource Program** - Gefördert für Beiträge zum KI-Ökosystem
-- **Google Research** - Aktiver Contributor zu TimesFM (SOTA Zeitreihen-Vorhersage)
-- **Kubernetes-Ökosystem** - Contributor zum Hetzner CSI Driver (primäre K8s-Speicherschnittstelle)
+- **Google Research** - Contributor zu TimesFM (SOTA Zeitreihen-Vorhersage)
+- **Kubernetes-Ökosystem** - Contributor zum Hetzner CSI Driver
 - **Data Science** - Kaggle Champion, Top-Platzierungen in Wettbewerben
 - **AWS Certified Solutions Architect** - Cloud-Architektur-Zertifizierung auf Professional-Niveau
 

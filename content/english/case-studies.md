@@ -44,9 +44,9 @@ End-to-end engineering of a VR motion-seat exhibit for the Porsche Formula E act
 
 ## Open-Source & Research-Adjacent
 
-### [Google Research / TimesFM - CI/CD and Python Poetry Modernization](/portfolio/google-timesfm/)
+### [Google Research / TimesFM - PyPI Publish Pipeline and Python Poetry](/portfolio/google-timesfm/)
 
-Contributed to Google Research's TimesFM foundation model for time-series forecasting - CI/CD pipeline, packaging, and developer-ergonomics improvements merged into the public repository.
+Contributed to Google Research's TimesFM foundation model for time-series forecasting - PyPI packaging, Poetry support, and a GitHub Actions publish pipeline merged into the public repository.
 
 ---
 
@@ -73,7 +73,7 @@ Algorithmic trading platform with backtesting harness, live execution, and risk-
 ## See Also
 
 - [Full Portfolio](/portfolio/) - every engagement
-- [Recognition & Open-Source Contributions](/recognition/) - TimesFM, Pandas, Hetzner CSI, Bitnami, Anthropic OSS
+- [Recognition & Open-Source Contributions](/recognition/) - TimesFM, Hetzner CSI, Bitnami, Anthropic OSS
 - [Services](/services/) - the three pillars (Cloud Infra/DevOps, Data Engineering, Agentic AI)
 
 ---

@@ -105,12 +105,12 @@ Unsere Lösung setzte auf eine modulare Microservices-Architektur, die einen sic
 Durch den Entwurf einer Microservice-Architektur und die Bereitstellung benutzerfreundlicher Analyseumgebungen haben wir die Teams von Atruvia in die Lage versetzt, große Datensätze ohne komplexe Konfigurationen nahtlos zu analysieren. Unsere Lösung verbesserte nicht nur die Skalierbarkeit und Datenperformance, sondern stellte auch die Einhaltung regulatorischer Vorschriften sicher und positionierte Atruvia für zukünftiges Wachstum. Dieses Projekt zeigt unsere Fähigkeit, innovative, kosteneffiziente Datenarchitekturen zu liefern, die den höchsten Branchenstandards entsprechen."
       
   # service item loop
-  - title : "Open Source: Optimierung von Googles TimesFM mit CI/CD"
+  - title : "Open Source: PyPI-Paketierung für Googles TimesFM"
     images:
     - "images/client-logo/googleresearch.jpg"
     content : "Als Teil meiner Open-Source-Beiträge zu Googles TimesFM (einem SOTA-Modell für Zeitreihen-Vorhersagen) habe ich die Entwicklungs- und Deployment-Prozesse optimiert.
 <br/><br/>
-Durch die Integration von GitHub Actions für automatisierte Test- und Deployment-Workflows sowie die Einführung von Python Poetry für das Abhängigkeitsmanagement wurde das Projekt für Nutzer und Entwickler weltweit zugänglicher und produktiver gemacht."
+Durch einen GitHub-Actions-Workflow, der das Paket baut und auf PyPI veröffentlicht, sowie die Einführung von Python Poetry für das Abhängigkeitsmanagement wurde das Projekt für Nutzer und Entwickler weltweit zugänglicher und produktiver gemacht."
       
   # service item loop
   - title : "Enterprise Solution Architecture: Globale VM-Backup-Lösung für BMW / HPE"

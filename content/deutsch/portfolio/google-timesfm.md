@@ -15,9 +15,9 @@ https://github.com/google-research/timesfm
 
 https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/
 
-## Projektzusammenfassung: Verbesserung des Google Research TimesFM-Projekts mit CI/CD und Python Poetry
+## Projektzusammenfassung: Verbesserung des Google Research TimesFM-Projekts mit PyPI-Paketierung und Python Poetry
 
-Open-Source-Beitrag: Continuous Integration/Continuous Deployment (CI/CD) und Abhängigkeitsmanagement für TimesFM
+Open-Source-Beitrag: PyPI-Publish-Pipeline und Abhängigkeitsmanagement für TimesFM
 
 {{< youtube e3koi4ph_es >}}
 
@@ -29,15 +29,13 @@ Trotz seiner robusten Leistung stand TimesFM vor Herausforderungen, die vielen D
 
 ### Meine Beiträge:
 
-Um die Benutzerfreundlichkeit und Zugänglichkeit von TimesFM weiter zu verbessern, habe ich zum Projekt beigetragen, indem ich eine Continuous Integration/Continuous Deployment (CI/CD)-Pipeline mit GitHub Actions implementiert und Python Poetry für das Abhängigkeitsmanagement und die Paketierung integriert habe. Diese Beiträge zielten darauf ab, den Installationsprozess zu vereinfachen und die Entwicklungsabläufe zu optimieren.
+Um die Benutzerfreundlichkeit und Zugänglichkeit von TimesFM weiter zu verbessern, habe ich zum Projekt beigetragen, indem ich einen GitHub-Actions-Workflow, der das Paket baut und auf PyPI veröffentlicht, hinzugefügt und Python Poetry für das Abhängigkeitsmanagement und die Paketierung integriert habe. Diese Beiträge zielten darauf ab, den Installationsprozess zu vereinfachen und die Veröffentlichung zu optimieren.
 
 ### Wichtige Verbesserungen:
 
-#### CI/CD-Pipeline mit GitHub Actions:
+#### PyPI-Publish-Pipeline mit GitHub Actions:
 
-- **Automatisierung**: Automatisierte die Test-, Build- und Bereitstellungsprozesse, um sicherzustellen, dass Änderungen am Code durch einen konsistenten und zuverlässigen Workflow überprüft werden.
-- **Qualitätssicherung**: Verbesserte die Codequalität durch das Ausführen automatisierter Tests bei jedem Pull-Request, um Probleme frühzeitig im Entwicklungszyklus zu erkennen.
-- **Bereitstellung**: Optimierte den Bereitstellungsprozess, um schnellere und zuverlässigere Updates des TimesFM-Modells zu ermöglichen.
+- **Automatisierung**: Der GitHub-Actions-Workflow baut das Paket und veröffentlicht es auf PyPI.
 
 #### Python Poetry Integration:
 
@@ -49,7 +47,6 @@ Um die Benutzerfreundlichkeit und Zugänglichkeit von TimesFM weiter zu verbesse
 
 - **Benutzerfreundlichkeit**: Senkte die Einstiegshürde für neue Nutzer und Mitwirkende, wodurch es einfacher wurde, mit TimesFM zu beginnen.
 - **Produktivitätssteigerung**: Durch die Automatisierung routinemäßiger Aufgaben und die Sicherstellung einer konsistenten Entwicklungsumgebung können sich Entwickler mehr auf Innovation und weniger auf Einrichtung und Wartung konzentrieren.
-- **Verbesserte Zusammenarbeit**: Die automatisierte CI/CD-Pipeline fördert einen kollaborativeren und effizienteren Entwicklungsprozess, bei dem Codeänderungen kontinuierlich integriert und getestet werden.
 
 ### Über TimesFM:
 
@@ -59,4 +56,4 @@ Für weitere Informationen und um auf das Modell zuzugreifen, besuchen Sie bitte
 
 ### Fazit:
 
-Meine Beiträge zum TimesFM-Projekt haben dessen Benutzerfreundlichkeit und Entwicklungseffizienz erheblich verbessert. Durch die Implementierung einer CI/CD-Pipeline und die Integration von Python Poetry habe ich dazu beigetragen, Arbeitsabläufe zu optimieren und das Modell für Nutzer und Entwickler zugänglicher zu machen. Diese Verbesserungen unterstützen den anhaltenden Erfolg von TimesFM bei der Bereitstellung robuster Zero-Shot-Prognosefähigkeiten in verschiedenen Domänen.
+Meine Beiträge zum TimesFM-Projekt haben dessen Benutzerfreundlichkeit und Entwicklungseffizienz erheblich verbessert. Durch eine PyPI-Publish-Pipeline und die Integration von Python Poetry habe ich dazu beigetragen, Arbeitsabläufe zu optimieren und das Modell für Nutzer und Entwickler zugänglicher zu machen. Diese Verbesserungen unterstützen den anhaltenden Erfolg von TimesFM bei der Bereitstellung robuster Zero-Shot-Prognosefähigkeiten in verschiedenen Domänen.

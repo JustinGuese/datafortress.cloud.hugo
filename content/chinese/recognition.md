@@ -5,43 +5,37 @@ description: '来自全球技术社区的奖项、认可和开源贡献。'
 
 # 技术足迹与全球影响
 
-我不只是使用基础设施；我还参与构建它。我的工作得到了全球技术社区的认可和资助，涵盖了从最先进的 AI 研究到核心 Kubernetes 存储接口的各个领域。
+我的工作得到了全球技术社区的认可和资助。
 
 ---
 
-## 🏛️ 核心生态系统贡献
+## 🏛️ 开源贡献
 
-我为驱动互联网基础设施的基础工具做出贡献：
+已合并到公共仓库的拉取请求：
 
 ### Google Research
 
 **仓库：** [github.com/google-research/timesfm](https://github.com/google-research/timesfm)  
 **项目：** TimesFM - 用于零样本预测的最先进时间序列基础模型。  
-**贡献：** 核心基础设施改进和生产部署支持。
-
-### Pandas 开发
-
-**仓库：** [github.com/pandas-dev/pandas](https://github.com/pandas-dev/pandas)  
-**项目：** Pandas - 全球使用最广泛的数据处理库。  
-**贡献：** 核心数据结构增强和性能优化。
+**贡献：** 一个已合并的拉取请求，添加了 PyPI 打包和 Poetry 支持。
 
 ### Hetzner Cloud CSI 驱动程序
 
 **仓库：** [github.com/hetznercloud/csi-driver](https://github.com/hetznercloud/csi-driver)  
 **项目：** 用于 Hetzner Cloud 的 Kubernetes 容器存储接口驱动程序。  
-**贡献：** 对存储可靠性做出的主要维护者级贡献。
+**贡献：** 一个已合并的小修复：加密的 StorageClass 名称有误。
 
 ### Bitnami Helm Charts
 
 **仓库：** [github.com/bitnami/charts](https://github.com/bitnami/charts)  
 **项目：** 行业标准的 Kubernetes 应用部署库。  
-**贡献：** 核心图表可靠性和生产就绪性改进。
+**贡献：** 一个已合并的小修复，针对 MinIO chart 的 README（`auth.existingSecret`）。
 
 ### Microsoft Winget 软件包
 
 **仓库：** [github.com/microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)  
 **项目：** Windows 软件包管理器软件包仓库。  
-**贡献：** 对软件包维护和版本控制标准的活跃贡献。
+**贡献：** 一个已合并的拉取请求，发布了我自己的软件包 GOATLY Meeting Summarizer。
 
 ---
 
@@ -145,12 +139,12 @@ description: '来自全球技术社区的奖项、认可和开源贡献。'
 
 获得这些组织和社区的认可是凭实力赢得的，通过：
 
-- **持续的高质量贡献**，服务于数百万人赖以生存的项目
+- **已合并的贡献**，提交至公共开源项目
 - **生产环境的实战洗礼**，源于在全球最严苛环境中的真实部署
 - **对开源的承诺**，不期待眼前的商业回报
 - **来自全球最优秀工程师的同行评审**
 
-当您与 DataFortress.cloud 合作时，您雇佣的不只是一个墙上挂着证书的人。您是在与一个其代码运行在 Google 研究项目中、其 Kubernetes 设计处理着数十亿金融交易、其开源工作深受全球企业信赖的人合作。
+当您与 DataFortress.cloud 合作时，您雇佣的不只是一个墙上挂着证书的人。您是在与一个其代码已合并到 Google Research 的 TimesFM、其 Kubernetes 设计处理着数十亿金融交易的人合作。
 
 ---
 
