@@ -13,7 +13,7 @@ banner:
   video_thumbnail: 'images/video-popup.png'
   button_primary:
     enable: true
-    label: 'Book Your Free 30-Min AI & Data Audit'
+    label: 'Book my free 30-min audit'
     link: 'https://cal.com/datafortress-justin/audit'
   button_secondary:
     enable: true
@@ -94,7 +94,7 @@ contact_form_mid:
   enable: true
   title: 'Not Sure What Is Feasible on Your Data?'
   content: 'Tell us what you are trying to build. We reply within one business day with an honest read on what can be done without a compliance problem. Free, no obligation.'
-  button_label: 'Request Free Consultation'
+  button_label: 'Request my free audit'
 
 ######################### Comparison Table #####################
 comparison_table:
@@ -180,7 +180,7 @@ final_cta:
   content: 'Join VW, BMW, Porsche Holding and Atruvia in running regulated data on infrastructure they control. Book your free 30-minute audit.'
   button:
     enable: true
-    label: 'Book Your Free 30-Min Audit'
+    label: 'Book my free 30-min audit'
     link: 'https://cal.com/datafortress-justin/audit'
 ---
 
@@ -198,6 +198,7 @@ Most AI and data projects at companies with sensitive data do not fail on the te
 
 ### What you get from the free audit
 
+- Where you are overspending and what you can cut
 - A map of where your sensitive data lives and what is safe to use for AI
 - Which AI or data warehouse project is feasible, and what blocks it
 - A fixed-price quote if it makes sense, and an honest "don't build this" if it does not

@@ -9,7 +9,7 @@ banner:
   content : "Senior freelance data engineer & consultant bridging petabyte data engineering, BaFin compliance, and autonomous AI. Scaling secure, high-performance infrastructure and data platforms for automotive giants, banking networks, and regulated enterprises."
   button:
     enable : true
-    label : "Book an Architecture Review"
+    label : "Book my free audit"
     link : "contact/"
 
 
@@ -37,7 +37,7 @@ feature:
 We architect mission-critical systems across three disciplines: <strong>BaFin-compliant Kubernetes/OpenShift</strong> for regulated industries, <strong>petabyte-scale data engineering</strong> spanning 60+ countries, and <strong>agentic AI</strong> that runs autonomously on-premise. Public cloud is often too costly - and frequently off-limits under German finance and healthcare regulations. We bridge that gap for VW, HPE, BMW, Porsche, and Germany's largest banking network."
   button:
     enable : true
-    label : "Book an Architecture Review"
+    label : "Book my free audit"
     link : "contact/"
   feature_item:
   # feature item loop
@@ -196,9 +196,9 @@ faq_section:
 call_to_action:
   enable : true
   title : "I don't just write code. I build fortresses for your data."
-  content : "<strong>Free 30-minute infrastructure audit.</strong> If we don't surface at least €100K in cost savings, compliance risk, or scaling headroom - we tell you so, and walk away. Based in Munich, available globally for BaFin-regulated, automotive, healthcare, and agentic-AI engagements."
+  content : "<strong>Free 30-minute Data & Compliance Audit.</strong> If we don't surface at least €100K in cost savings, compliance risk, or scaling headroom - we tell you so, and walk away. Based in Munich, available globally for BaFin-regulated, automotive, healthcare, and agentic-AI engagements."
   button:
     enable : true
-    label : "Book an Architecture Review"
+    label : "Book my free audit"
     link : "contact/"
 ---

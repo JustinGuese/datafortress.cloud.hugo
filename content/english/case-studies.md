@@ -78,4 +78,4 @@ Algorithmic trading platform with backtesting harness, live execution, and risk-
 
 ---
 
-**Reviewing us for an engagement?** [Book a free 1-hour architecture review](/contact/) - in 60 minutes I'll find €100K+ in compliance risk, cloud waste, or scaling headroom, or I tell you so and walk away.
+**Reviewing us for an engagement?** [Book a free 30-minute Data & Compliance Audit](/contact/) - in 30 minutes I'll find €100K+ in compliance risk, cloud waste, or scaling headroom, or I tell you so and walk away.

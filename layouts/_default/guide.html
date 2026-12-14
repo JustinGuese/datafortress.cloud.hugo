@@ -5,6 +5,7 @@
     <div class="row align-items-start gy-5">
       <div class="col-lg-6">
         <div class="content">
+          <a href="#guide-form" class="btn btn-primary btn-lg w-100 mb-4 d-lg-none">Get the free checklist <i class="fas fa-arrow-down ms-2"></i></a>
           {{ .Content }}
         </div>
       </div>
@@ -12,7 +13,7 @@
         {{/* data-df-event: a download is a registration, not a Lead. The funnel
              form `guide` reports the same event name server-side, and the two
              halves share an event_id (partials/df-tracking.html). */}}
-        <form method="POST" class="row g-4 contact-form-card"
+        <form method="POST" id="guide-form" class="row g-4 contact-form-card" style="scroll-margin-top: 90px;"
               action="https://ecommerce-api.datafortress.cloud/v1/forms/datafortress/guide"
               data-df-event="CompleteRegistration"
               data-df-thanks="Check your inbox. The checklist is on its way (look in spam if it is not there in a few minutes).">
