@@ -1,7 +1,7 @@
 ---
 title: "Data Platform on Kubernetes Without Vendor Lock-In: Reference Architecture and Trade-Offs"
 bg_image: "images/blog/kubernetes.jpg"
-date: 2026-12-15T11:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "How to build a portable modern data platform on Kubernetes (EKS, AKS, GKE, or OpenShift) using S3, Apache Iceberg, Trino, Prefect or Dagster, GitOps, and HashiCorp Vault—without proprietary warehouse lock-in."
 image: "images/blog/kubernetes.jpg"

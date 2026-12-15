@@ -1,7 +1,7 @@
 ---
 title: 'Onshore vs. Offshore vs. Nearshore Data Consulting: An Honest Comparison for US Teams'
 bg_image: 'images/blog/cloud.jpg'
-date: 2026-12-15T11:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: 'Justin Guese'
 description: 'An unvarnished comparison of domestic US onshore, Latin America nearshore, traditional offshore, and senior European specialist consulting for US data engineering and AI buyers.'
 image: 'images/blog/cloud.jpg'

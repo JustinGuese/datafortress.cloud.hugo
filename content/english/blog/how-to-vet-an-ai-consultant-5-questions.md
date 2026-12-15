@@ -1,7 +1,7 @@
 ---
 title: 'How to Vet an AI Consultant: 5 Technical Questions That Expose Slideware'
 bg_image: 'images/blog/artificial-intelligence.jpg'
-date: 2026-12-15T10:30:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: 'Justin Guese'
 description: 'Five specific technical questions US engineering and compliance leaders should ask before hiring an AI consultant—including red flags, data residency, evaluation harnesses, and production proof.'
 image: 'images/blog/artificial-intelligence.jpg'

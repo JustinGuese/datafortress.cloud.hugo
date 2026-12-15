@@ -1,7 +1,7 @@
 ---
 title: "HIPAA-Compliant Data Pipeline Checklist: Architecture, Encryption, and BAA Controls"
 bg_image: "images/blog/regulation.jpg"
-date: 2026-12-15T10:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "An engineering checklist for building HIPAA-ready data pipelines in AWS, GCP, Azure, or on-premises Kubernetes—covering BAA scope, PHI isolation, KMS encryption, PrivateLink networking, and audit logging."
 image: "images/blog/regulation.jpg"

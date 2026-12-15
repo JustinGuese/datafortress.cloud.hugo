@@ -1,7 +1,7 @@
 ---
 title: 'How to Choose a Data Engineering Consultant for US Teams (2026 Buyer Guide)'
 bg_image: 'images/blog/analytics.png'
-date: 2026-12-15T09:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: 'Justin Guese'
 description: 'A practical buyer guide for US engineering and data leaders evaluating data engineering consultants. Covers engagement models, compliance checks, red flags, and realistic pricing.'
 image: 'images/blog/analytics.png'

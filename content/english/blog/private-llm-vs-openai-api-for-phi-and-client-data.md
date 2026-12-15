@@ -1,7 +1,7 @@
 ---
 title: "Private LLM vs. OpenAI API for PHI and Confidential Client Data: An Engineering Trade-Off Guide"
 bg_image: "images/blog/artificial-intelligence.jpg"
-date: 2026-12-15T13:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "When regulated healthcare, legal, and financial teams should deploy a private LLM + RAG stack inside their own VPC vs. using a Zero-Data-Retention enterprise API with a BAA."
 image: "images/blog/artificial-intelligence.jpg"

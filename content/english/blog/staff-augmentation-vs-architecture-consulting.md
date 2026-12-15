@@ -1,7 +1,7 @@
 ---
 title: 'Staff Augmentation vs. Architecture Consulting: Which One Solves Your Data Bottleneck?'
 bg_image: 'images/blog/devops.png'
-date: 2026-12-15T10:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: 'Justin Guese'
 description: 'Understand when US engineering teams should hire staff augmentation vs. architecture consulting. Includes a diagnostic checklist, cost comparison, and real-world trade-offs.'
 image: 'images/blog/devops.png'

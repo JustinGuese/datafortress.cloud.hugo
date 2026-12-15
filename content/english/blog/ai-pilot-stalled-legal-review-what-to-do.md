@@ -1,7 +1,7 @@
 ---
 title: "Your AI Pilot Stalled in Legal or InfoSec Review: Exactly What to Do Next"
 bg_image: "images/blog/law.jpg"
-date: 2026-12-15T15:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "Why enterprise AI pilots stall in legal, privacy, and security review—and a concrete 2-week technical remediation plan to ship compliant, in-VPC or on-premises AI without rewriting your product."
 image: "images/blog/law.jpg"

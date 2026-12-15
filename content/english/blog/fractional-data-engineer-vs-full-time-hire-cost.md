@@ -1,7 +1,7 @@
 ---
 title: 'Fractional Data Engineer vs. Full-Time Hire: Real 12-Month Cost & ROI Breakdown (US 2026)'
 bg_image: 'images/blog/datacenter.jpg'
-date: 2026-12-15T11:30:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: 'Justin Guese'
 description: 'A candid 2026 US total cost of ownership model comparing a full-time senior data engineer hire against a fractional data engineer or fixed-price consulting sprints.'
 image: 'images/blog/datacenter.jpg'

@@ -54,7 +54,7 @@
 ## In-House Products
 
 - [AgentBureau](https://datafortress.cloud/products/agentbureau/): B2B AI agency arm - production multi-agent workflows, custom LLM fine-tuning, on-premise LLM deployments.
-- [DocumentChat](https://datafortress.cloud/products/DocumentChat/): SaaS for chatting with documents and emails.
+- [DocumentChat](https://datafortress.cloud/products/documentchat/): SaaS for chatting with documents and emails.
 - [Myopiagraph](https://datafortress.cloud/products/myopiagraph/): Healthcare software for myopia management.
 - [AI Investing Bots](https://datafortress.cloud/products/aiinvestingbots/): Algorithmic trading strategies.
 - [NaviCareNow](https://datafortress.cloud/products/navicarenow/): Healthcare patient-navigation platform.

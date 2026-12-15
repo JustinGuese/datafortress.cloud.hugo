@@ -344,7 +344,7 @@
 {{- end -}}
 
 {{- /* FAQPage schema for pages with faq front matter */ -}}
-{{- if .Params.faq -}}
+{{- if and .Params.faq (reflect.IsSlice .Params.faq) -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

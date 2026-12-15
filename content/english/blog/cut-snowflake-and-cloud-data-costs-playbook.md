@@ -1,7 +1,7 @@
 ---
 title: "The Practical Playbook to Cut Snowflake and Cloud Data Platform Costs Without Breaking SLAs"
 bg_image: "images/blog/datacenter.jpg"
-date: 2026-12-15T14:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "An actionable FinOps and data engineering playbook for cutting Snowflake, Databricks, Fivetran, and AWS data pipeline waste—from 48-hour quick wins to Trino + S3 + Iceberg migrations."
 image: "images/blog/datacenter.jpg"

@@ -1,7 +1,7 @@
 ---
 title: "Snowflake vs. Databricks vs. Trino for Mid-Size Companies: An Honest Architecture and TCO Guide"
 bg_image: "images/blog/analytics.png"
-date: 2026-12-15T12:00:00+01:00
+date: 2026-12-15T00:00:00+01:00
 author: "Justin Guese"
 description: "An unvarnished comparison of Snowflake, Databricks, and open-source Trino + Iceberg for mid-size engineering teams—covering query performance, pricing traps, ML workflows, and operational overhead."
 image: "images/blog/analytics.png"
