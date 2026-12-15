@@ -6,7 +6,7 @@
   "name": "DataFortress.cloud",
   "url": "{{ .Site.BaseURL }}",
   "logo": "{{ .Site.BaseURL }}{{ .Site.Params.logo }}",
-  "description": "{{ .Site.Params.metadata.description }}",
+  "description": {{ .Site.Params.metadata.description | jsonify }},
   "sameAs": [
     "https://www.linkedin.com/company/49084538",
     "https://github.com/JustinGuese",
@@ -29,7 +29,31 @@
     "contactType": "Customer Support",
     "telephone": "+49 160 1136770",
     "email": "info@datafortress.cloud"
-  }
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    },
+    {
+      "@type": "Country",
+      "name": "Germany"
+    }
+  ],
+  "knowsAbout": [
+    "Data Engineering",
+    "Kubernetes",
+    "OpenShift",
+    "Trino",
+    "Apache Iceberg",
+    "HIPAA-ready Data Architecture",
+    "Agentic AI",
+    "Private LLM & RAG",
+    "LangGraph",
+    "HashiCorp Vault",
+    "Istio Service Mesh",
+    "DevOps"
+  ]
 }
 </script>
 
@@ -39,14 +63,14 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "{{ .Title }}",
-  "description": "{{ .Summary | htmlEscape }}",
+  "headline": {{ .Title | jsonify }},
+  "description": {{ (.Description | default (.Summary | plainify)) | jsonify }},
   "image": "{{ with .Params.image }}{{ $.Site.BaseURL }}{{ . }}{{ end }}",
   "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}",
   "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
   "author": {
     "@type": "Person",
-    "name": "{{ .Params.author }}"
+    "name": {{ (.Params.author | default "Justin Güse") | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
@@ -226,7 +250,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "{{ .Title }}",
+      "name": {{ .Title | jsonify }},
       "item": "{{ .Permalink }}"
     }
     {{- else if eq .Type "products" }},
@@ -239,7 +263,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "{{ .Title }}",
+      "name": {{ .Title | jsonify }},
       "item": "{{ .Permalink }}"
     }
     {{- else if in .RelPermalink "/services/" }},
@@ -252,14 +276,14 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "{{ .Title }}",
+      "name": {{ .Title | jsonify }},
       "item": "{{ .Permalink }}"
     }
     {{- else }},
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "{{ .Title }}",
+      "name": {{ .Title | jsonify }},
       "item": "{{ .Permalink }}"
     }
     {{- end }}
@@ -296,19 +320,48 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "{{ .Title }}",
-  "description": "{{ .Summary | htmlEscape }}",
+  "@type": ["ProfessionalService", "Service"],
+  "name": {{ .Title | jsonify }},
+  "description": {{ (.Description | default (.Summary | plainify)) | jsonify }},
   "provider": {
     "@type": "Organization",
     "name": "DataFortress.cloud",
     "url": "{{ .Site.BaseURL }}"
   },
-  "areaServed": {
-    "@type": "Country",
-    "name": "Germany"
-  },
-  "url": "{{ .Permalink }}"
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "United States"
+    },
+    {
+      "@type": "Country",
+      "name": "Germany"
+    }
+  ],
+  "url": {{ .Permalink | jsonify }}
+}
+</script>
+{{- end -}}
+
+{{- /* FAQPage schema for pages with faq front matter */ -}}
+{{- if and .Params.faq (reflect.IsSlice .Params.faq) -}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {{- range $index, $item := .Params.faq }}
+    {{- if gt $index 0 }},{{ end }}
+    {
+      "@type": "Question",
+      "name": {{ $item.q | jsonify }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ $item.a | jsonify }}
+      }
+    }
+    {{- end }}
+  ]
 }
 </script>
 {{- end -}}
