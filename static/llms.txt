@@ -1,12 +1,47 @@
 # DataFortress.cloud
 
-> Enterprise infrastructure consultancy run by Justin Güse. BaFin-compliant Kubernetes/OpenShift, petabyte-scale data engineering, and on-premise agentic AI for automotive, banking, and healthcare. Trusted by VW, BMW, Porsche, HPE, and Germany's largest cooperative banking network (120+ banks). Based in Bavaria, Germany. AWS Certified Solutions Architect - Professional.
+> Enterprise infrastructure, data engineering, and private AI consultancy led by Justin Güse. Based in Bavaria, Germany, serving US and European enterprises remotely with HIPAA-ready data architecture (BAA signing), BaFin-compliant Kubernetes/OpenShift, petabyte-scale data engineering, and VPC-isolated / on-premise agentic AI. Trusted by VW, BMW, Porsche, HPE, Jim Harris Corp, Vios Investments, and Germany's largest cooperative banking network (120+ banks). AWS Certified Solutions Architect - Professional.
 
-## Core Services
+## Who We Serve in the US
 
-- [Cloud Infrastructure & DevOps](https://datafortress.cloud/services/cloud-infrastructure-devops/): BaFin-compliant Kubernetes / OpenShift on-premise and hybrid, HashiCorp Vault, Istio service mesh, ArgoCD GitOps for German banking and regulated industries.
-- [Data Engineering & Analytics](https://datafortress.cloud/services/data-engineering-analytics/): Trino, data lakes, data warehouses, ETL at petabyte scale. VW sampling-process pipeline, BMW worldwide backup (100PB+), Atruvia banking network DWH.
-- [Agentic AI & ML Engineering](https://datafortress.cloud/services/agentic-ai-automation/): Production multi-agent LangGraph systems, custom LLM fine-tuning on Kubernetes GPUs, 100% on-premise deployments for clients with data residency constraints.
+- **Location & Delivery**: DataFortress.cloud is headquartered in Straßlach-Dingharting (Bavaria, Germany) and works remotely with US engineering, healthcare, fintech, and legal teams with overlapping morning and midday US business hours and direct Slack/Teams collaboration.
+- **Data Residency & BAA Signing**: We sign Business Associate Agreements (BAAs) for HIPAA-regulated workloads. All data warehouses, pipelines, vector stores, and private LLMs run strictly inside the client's own cloud account (AWS, Azure, GCP) or on-premises Kubernetes cluster—zero third-party data exports.
+- **Pricing & Engagement**: Senior principal execution at **$250/h** or **fixed-price sprints** with clear written deliverables—no junior staff-augmentation handoffs.
+- **Free 30-Minute Architecture & Compliance Audit**: Book directly at https://cal.com/datafortress-justin/audit.
+
+## Services
+
+### Core Infrastructure, Data & AI Services
+- [Cloud Infrastructure & DevOps](https://datafortress.cloud/services/cloud-infrastructure-devops/): High-availability Kubernetes & OpenShift on-premise and hybrid, BaFin-compliant CI/CD, HashiCorp Vault, Istio service mesh, and enterprise GitOps automation.
+- [Data Engineering & Scalable Analytics](https://datafortress.cloud/services/data-engineering-analytics/) (alias: https://datafortress.cloud/services/data-engineering-consulting/): Petabyte-scale data pipelines, distributed analytics engines (Trino, Iceberg, MinIO), and global data compliance for US and European enterprises.
+- [Agentic AI & Intelligent Automation](https://datafortress.cloud/services/agentic-ai-automation/): Custom multi-agent frameworks (LangGraph), private local LLMs, and production-grade ML pipelines.
+- [AI Consulting for Regulated US Enterprises](https://datafortress.cloud/services/ai-consulting/): Private AI consulting for regulated US companies in healthcare, finance, and legal. Deploy open-weight LLMs, agentic workflows, and ML pipelines inside your own cloud or VPC—with BAAs signed.
+- [HIPAA Data Platform Consulting](https://datafortress.cloud/services/hipaa-data-platform-consulting/): HIPAA-ready data lakes and warehouses built inside your own cloud account or on-premises environment. BAAs signed, zero third-party data exports, full audit logging.
+- [Kubernetes Consulting for Production & Data Platforms](https://datafortress.cloud/services/kubernetes-consulting/): Production EKS, AKS, GKE, and OpenShift consulting: GitOps with ArgoCD, Istio and HashiCorp Vault security, and data platforms on Kubernetes including Spark, Airflow, Kafka, and Trino.
+- [Data Warehouse Consulting & Migration](https://datafortress.cloud/services/data-warehouse-consulting/): Vendor-neutral architecture, optimization, and migration consulting for Snowflake, Databricks, BigQuery, and open-source Trino/Iceberg lakehouses—serving US teams with compliance and cost control.
+- [Data Platform & Cloud Cost Reduction](https://datafortress.cloud/services/data-platform-cost-reduction/): Replace expensive legacy cloud and Hadoop setups with open-source Trino, S3, and Kubernetes—fixed-price sprints starting with a free 30-minute audit.
+- [Private LLM & RAG Deployment](https://datafortress.cloud/services/private-llm-rag-deployment/): On-premise and VPC-isolated LLM and RAG architectures where sensitive data never leaves your cloud account or network. Built on Kubernetes, open-weight models, and auditable retrieval.
+- [Fractional Data Engineer & Architect](https://datafortress.cloud/services/fractional-data-engineer/): Senior architect-led fractional data engineering for US teams—direct principal execution on pipelines, warehouses, Kubernetes, and private AI without full-time hiring overhead or staff-augmentation bloat.
+
+### Regulated Industry Verticals
+- [Healthcare Data Engineering](https://datafortress.cloud/services/healthcare-data-engineering/): HIPAA-ready data warehouses, clinical ETL pipelines, and private AI for clinics and health-tech teams. BAAs signed; Protected Health Information stays inside your own cloud or on-premise environment.
+- [Fintech & Wealth Management Data Engineering](https://datafortress.cloud/services/fintech-wealth-data-engineering/): Regulated data warehouses, sub-100ms streaming pipelines, and private AI for US RIAs, wealth platforms, and fintechs. Built with banking-grade security from Atruvia, Jim Harris Corp, and Vios Investments.
+- [Legal AI & Data Consulting](https://datafortress.cloud/services/legal-ai-data-consulting/): Private document RAG, matter-isolated search, and defensible data pipelines for US law firms and corporate legal teams—running strictly inside your own cloud or on-premise infrastructure.
+
+## US Buyer & Technical Guides (Blog)
+
+- [How to Choose a Data Engineering Consultant for US Teams (2026 Buyer Guide)](https://datafortress.cloud/blog/choosing-a-data-engineering-consultant-usa/): A practical buyer guide for US engineering and data leaders evaluating data engineering consultants. Covers engagement models, compliance checks, red flags, and realistic pricing.
+- [Data Engineering Consultant Rates in the USA (2026): Hourly, Retainer & Sprint Pricing](https://datafortress.cloud/blog/data-engineering-consultant-rates-usa-2026/): Transparent 2026 benchmark of US data engineering consultant rates across freelance contractors, senior principals, boutique firms, and large agencies—plus fixed-price sprint budgets.
+- [Staff Augmentation vs. Architecture Consulting: Which One Solves Your Data Bottleneck?](https://datafortress.cloud/blog/staff-augmentation-vs-architecture-consulting/): Understand when US engineering teams should hire staff augmentation vs. architecture consulting. Includes a diagnostic checklist, cost comparison, and real-world trade-offs.
+- [HIPAA-Compliant Data Pipeline Checklist: Architecture, Encryption, and BAA Controls](https://datafortress.cloud/blog/hipaa-compliant-data-pipeline-checklist/): An engineering checklist for building HIPAA-ready data pipelines in AWS, GCP, Azure, or on-premises Kubernetes—covering BAA scope, PHI isolation, KMS encryption, PrivateLink networking, and audit logging.
+- [Data Platform on Kubernetes Without Vendor Lock-In: Reference Architecture and Trade-Offs](https://datafortress.cloud/blog/data-platform-on-kubernetes-without-vendor-lock-in/): How to build a portable modern data platform on Kubernetes (EKS, AKS, GKE, or OpenShift) using S3, Apache Iceberg, Trino, Prefect or Dagster, GitOps, and HashiCorp Vault—without proprietary warehouse lock-in.
+- [Snowflake vs. Databricks vs. Trino for Mid-Size Companies: An Honest Architecture and TCO Guide](https://datafortress.cloud/blog/snowflake-vs-databricks-vs-trino-for-mid-size-companies/): An unvarnished comparison of Snowflake, Databricks, and open-source Trino + Iceberg for mid-size engineering teams—covering query performance, pricing traps, ML workflows, and operational overhead.
+- [How to Vet an AI Consultant: 5 Technical Questions That Expose Slideware](https://datafortress.cloud/blog/how-to-vet-an-ai-consultant-5-questions/): Five specific technical questions US engineering and compliance leaders should ask before hiring an AI consultant—including red flags, data residency, evaluation harnesses, and production proof.
+- [Private LLM vs. OpenAI API for PHI and Confidential Client Data: An Engineering Trade-Off Guide](https://datafortress.cloud/blog/private-llm-vs-openai-api-for-phi-and-client-data/): When regulated healthcare, legal, and financial teams should deploy a private LLM + RAG stack inside their own VPC vs. using a Zero-Data-Retention enterprise API with a BAA.
+- [The Practical Playbook to Cut Snowflake and Cloud Data Platform Costs Without Breaking SLAs](https://datafortress.cloud/blog/cut-snowflake-and-cloud-data-costs-playbook/): An actionable FinOps and data engineering playbook for cutting Snowflake, Databricks, Fivetran, and AWS data pipeline waste—from 48-hour quick wins to Trino + S3 + Iceberg migrations.
+- [Onshore vs. Offshore vs. Nearshore Data Consulting: An Honest Comparison for US Teams](https://datafortress.cloud/blog/onshore-vs-offshore-vs-nearshore-data-consulting-honest-comparison/): An unvarnished comparison of domestic US onshore, Latin America nearshore, traditional offshore, and senior European specialist consulting for US data engineering and AI buyers.
+- [Your AI Pilot Stalled in Legal or InfoSec Review: Exactly What to Do Next](https://datafortress.cloud/blog/ai-pilot-stalled-legal-review-what-to-do/): Why enterprise AI pilots stall in legal, privacy, and security review—and a concrete 2-week technical remediation plan to ship compliant, in-VPC or on-premises AI without rewriting your product.
+- [Fractional Data Engineer vs. Full-Time Hire: Real 12-Month Cost & ROI Breakdown (US 2026)](https://datafortress.cloud/blog/fractional-data-engineer-vs-full-time-hire-cost/): A candid 2026 US total cost of ownership model comparing a full-time senior data engineer hire against a fractional data engineer or fixed-price consulting sprints.
 
 ## Flagship Case Studies
 
@@ -37,10 +72,9 @@
 
 ## Engagement Model
 
-- **Discovery Call** - free, 1 hour. If no fit, we refer someone better.
-- **Hourly Consulting** - €190 / hr. Architecture reviews, audits, design sessions. 1-hour minimum, no retainer.
-- **Fixed-Scope Engagement** - from €15K. 1–3 week deep-dive with written deliverable, or fractional architect retainer.
-- **Free 1-hour Architecture Review** offer: "In 60 minutes I'll find €100K+ in compliance risk, cloud waste, or scaling headroom - or I walk."
+- **Free 30-Minute Architecture & Compliance Audit**: Book at https://cal.com/datafortress-justin/audit. If there is no fit, we refer someone better.
+- **Senior Principal Consulting**: **$250/h** (or €190/h in DACH/EU) for direct architecture reviews, compliance unblocking, and hands-on engineering.
+- **Fixed-Price Sprints**: Scoped 1–3 week implementation or migration sprints with clear written and production deliverables, plus fractional principal architect retainers.
 
 ## Key Pages
 
@@ -58,6 +92,7 @@
 
 - Email: info@datafortress.cloud
 - Phone: +49 160 1136770
-- Location: Straßlach-Dingharting, Bavaria, Germany
+- Location: Straßlach-Dingharting, Bavaria, Germany (serving US and European clients remotely)
+- Audit Booking: https://cal.com/datafortress-justin/audit
 - LinkedIn: https://www.linkedin.com/in/justin-guese/
 - GitHub: https://github.com/JustinGuese
